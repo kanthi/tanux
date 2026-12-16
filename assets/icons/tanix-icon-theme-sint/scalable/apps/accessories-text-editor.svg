@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="62" cy="115" rx="42" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Stacked pages depth beneath straight notepad -->
+    <rect x="22" y="29" width="74" height="81" rx="8" fill="#141820"/>
+    <rect x="22" y="26" width="74" height="81" rx="8" fill="#1e232e"/>
+    <!-- Main straight matte charcoal notepad -->
+    <rect x="22" y="23" width="74" height="81" rx="8" fill="url(#gDarkFront)" stroke="#556075" stroke-width="1.3"/>
+    <!-- Cobalt blue top header band -->
+    <path d="M22,31 C22,26 26,23 30,23 L88,23 C92,23 96,26 96,31 L96,38 L22,38 Z" fill="url(#gBlue)" stroke="#7cc2ff" stroke-width="0.9"/>
+    <!-- Punched holes & spiral chrome rings -->
+    <circle cx="31" cy="31" r="2.7" fill="#0d1016"/>
+    <path d="M31,31 C31,19 38,19 38,29" fill="none" stroke="url(#gMetal)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="45" cy="31" r="2.7" fill="#0d1016"/>
+    <path d="M45,31 C45,19 52,19 52,29" fill="none" stroke="url(#gMetal)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="59" cy="31" r="2.7" fill="#0d1016"/>
+    <path d="M59,31 C59,19 66,19 66,29" fill="none" stroke="url(#gMetal)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="73" cy="31" r="2.7" fill="#0d1016"/>
+    <path d="M73,31 C73,19 80,19 80,29" fill="none" stroke="url(#gMetal)" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="87" cy="31" r="2.7" fill="#0d1016"/>
+    <path d="M87,31 C87,19 94,19 94,29" fill="none" stroke="url(#gMetal)" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Straight ruled notebook lines -->
+    <line x1="32" y1="51" x2="86" y2="51" stroke="#535d70" stroke-width="1.5" stroke-opacity="0.65"/>
+    <line x1="32" y1="62" x2="86" y2="62" stroke="#535d70" stroke-width="1.5" stroke-opacity="0.65"/>
+    <line x1="32" y1="73" x2="86" y2="73" stroke="#535d70" stroke-width="1.5" stroke-opacity="0.65"/>
+    <line x1="32" y1="84" x2="86" y2="84" stroke="#535d70" stroke-width="1.5" stroke-opacity="0.65"/>
+    <!-- Pen cast shadow -->
+    <line x1="80" y1="90" x2="104" y2="48" stroke="#080a10" stroke-width="7.5" stroke-opacity="0.42"/>
+    <!-- Brushed-aluminum & obsidian stylus pen -->
+    <g transform="translate(94,63) rotate(26)">
+      <rect x="-5.5" y="-30" width="11" height="26" rx="4.5" fill="url(#gMetal)" stroke="#5b6578" stroke-width="1"/>
+      <rect x="-5.5" y="-6" width="11" height="24" rx="2" fill="url(#gDarkFront)" stroke="#4c566a" stroke-width="1"/>
+      <rect x="-5.5" y="-8" width="11" height="3.2" fill="url(#gBlue)"/>
+      <polygon points="-5.5,18 5.5,18 0,32" fill="url(#gMetal)" stroke="#5b6578" stroke-width="0.8"/>
+      <polygon points="-1.8,27 1.8,27 0,32" fill="#62b4ff"/>
+    </g>
+  </g>
+</svg>

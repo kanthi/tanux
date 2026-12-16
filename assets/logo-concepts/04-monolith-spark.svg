@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Brutalist-minimalist segmented T with coral-amber notch, no container -->
+  <!-- Left top bar -->
+  <polygon points="36,44 156,44 136,80 36,80" fill="#f8fafc"/>
+  <!-- Coral-amber precision accent cut -->
+  <polygon points="168,44 220,44 220,80 148,80" fill="#f97316"/>
+  <!-- Clean vertical monolith stem -->
+  <polygon points="108,96 148,96 148,216 108,196" fill="#f8fafc"/>
+</svg>

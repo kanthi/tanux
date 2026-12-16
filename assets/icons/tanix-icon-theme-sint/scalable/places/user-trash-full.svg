@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="gSmoked" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2b313f" stop-opacity="0.86"/>
+      <stop offset="28%" stop-color="#606a7e" stop-opacity="0.54"/>
+      <stop offset="68%" stop-color="#242a36" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#485162" stop-opacity="0.84"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="34" ry="6" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <ellipse cx="64" cy="34" rx="36" ry="12" fill="#141820"/>
+  <path d="M27,34 A37,13 0 0,1 101,34" fill="none" stroke="url(#gMetal)" stroke-width="4.5"/>
+  <g stroke="#8c98ab" stroke-width="0.9" stroke-linejoin="round">
+    <polygon points="36,36 46,19 63,24 58,40 40,41" fill="#edf2f9"/>
+    <polygon points="46,19 63,24 66,34 52,32" fill="#cfd9e8"/>
+    <polygon points="57,38 66,16 86,23 89,38 64,42" fill="#f5f8fc"/>
+    <polygon points="66,16 86,23 76,34 62,28" fill="#dbe3ef"/>
+    <polygon points="46,38 60,26 76,32 72,42 50,42" fill="#e2e9f4"/>
+  </g>
+  <path d="M35,98 C35,109 93,109 93,98 L92,104 C92,115 36,115 36,104 Z" fill="url(#gMetal)" stroke="#5b6578" stroke-width="1"/>
+  <ellipse cx="64" cy="99" rx="28" ry="9" fill="#1b202a" stroke="#5b6578" stroke-width="1"/>
+  <g opacity="0.55">
+    <polygon points="39,54 59,48 70,68 52,78 41,68" fill="#d8e2f0"/>
+    <polygon points="58,60 85,52 88,78 65,88 53,74" fill="#b8c4d6"/>
+    <polygon points="44,76 68,74 78,94 52,96 42,84" fill="#aab6c8"/>
+  </g>
+  <path d="M27,36 L35,99 C35,108 93,108 93,99 L101,36 C101,46 27,46 27,36 Z" fill="url(#gSmoked)" stroke="#6c778b" stroke-width="1.1"/>
+  <polygon points="37,45 47,46 51,101 42,100" fill="#ffffff" fill-opacity="0.18"/>
+  <path d="M26,34 C26,45 102,45 102,34 L101,42 C101,53 27,53 27,42 Z" fill="url(#gMetal)" stroke="#5b6578" stroke-width="1"/>
+  <path d="M27,34 C27,45 101,45 101,34" fill="none" stroke="#f0f5fc" stroke-width="1.4" stroke-opacity="0.75"/>
+</svg>

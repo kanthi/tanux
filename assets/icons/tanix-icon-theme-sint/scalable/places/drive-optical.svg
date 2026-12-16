@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="40" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="64" cy="63" r="46" fill="#2b313f" stroke="#4c5568" stroke-width="1"/>
+    <!-- Metallic disc body -->
+    <circle cx="64" cy="60" r="46" fill="url(#gMetal)" stroke="#6c778b" stroke-width="1.3"/>
+    <!-- Iridescent sapphire data-track sheen wedges -->
+    <path d="M64,60 L26,34 A45,45 0 0,1 64,15 Z" fill="#3584e4" fill-opacity="0.28"/>
+    <path d="M64,60 L102,86 A45,45 0 0,1 64,105 Z" fill="#3584e4" fill-opacity="0.28"/>
+    <path d="M64,60 L44,19 A45,45 0 0,1 86,21 Z" fill="#a2ddff" fill-opacity="0.34"/>
+    <!-- Precision inner clamping ring & dark spindle hole -->
+    <circle cx="64" cy="60" r="16" fill="#202531" stroke="#7c8799" stroke-width="1.2"/>
+    <circle cx="64" cy="60" r="8" fill="#101319" stroke="#9aa6ba" stroke-width="1.1"/>
+  </g>
+</svg>

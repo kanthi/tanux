@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "File System",
+    "Description": "Tanix Places dropdown menu for the top menu bar",
+    "EnabledByDefault": true,
+    "Icon": "folder-home",
+    "Id": "org.tanix.places",
+    "License": "MIT",
+    "Name": "Tanix Places",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

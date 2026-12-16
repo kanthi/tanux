@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "macOS-style Liquid Gel Control Center for KDE Plasma 6 (zero third-party dependencies)",
+    "EnabledByDefault": true,
+    "Icon": "configure",
+    "Id": "org.tanix.controlcenter",
+    "License": "MIT",
+    "Name": "Tanix Control Center",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

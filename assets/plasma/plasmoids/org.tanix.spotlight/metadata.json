@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "macOS-style Spotlight magnifying glass button that opens KRunner from the Tanix Kiwi menu bar",
+    "EnabledByDefault": true,
+    "Icon": "search",
+    "Id": "org.tanix.spotlight",
+    "License": "MIT",
+    "Name": "Tanix Spotlight",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="gGlobe" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#96dcff"/>
+      <stop offset="38%" stop-color="#3584e4"/>
+      <stop offset="80%" stop-color="#153c82"/>
+      <stop offset="100%" stop-color="#0b1f4d"/>
+    </radialGradient>
+    <linearGradient id="gFoxBody" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#ffbe3b"/>
+      <stop offset="48%" stop-color="#f7671a"/>
+      <stop offset="100%" stop-color="#c42b10"/>
+    </linearGradient>
+    <linearGradient id="gFoxTail" x1="0.1" y1="1" x2="0.9" y2="0">
+      <stop offset="0%" stop-color="#d4350f"/>
+      <stop offset="52%" stop-color="#ff8c1e"/>
+      <stop offset="100%" stop-color="#ffe878"/>
+    </linearGradient>
+    <linearGradient id="gFoxHead" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd154"/>
+      <stop offset="55%" stop-color="#ff7c1f"/>
+      <stop offset="100%" stop-color="#dd4214"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="38" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <!-- Sapphire glass globe -->
+  <circle cx="66" cy="58" r="39" fill="url(#gGlobe)" stroke="#6bc0ff" stroke-width="1.2"/>
+  <!-- Stylized continent highlights -->
+  <path d="M50,33 C63,26 79,29 87,39 C81,47 71,49 64,57 C57,63 47,57 45,47 Z" fill="#70c4ff" fill-opacity="0.34"/>
+  <path d="M73,58 C85,55 94,62 95,74 C85,82 73,82 64,74 Z" fill="#0f285e" fill-opacity="0.52"/>
+  <!-- Globe specular highlight -->
+  <ellipse cx="59" cy="34" rx="19" ry="10" fill="#ffffff" fill-opacity="0.24"/>
+  <!-- Sweeping flame tail wrapping right side -->
+  <path d="M51,107 C87,113 116,84 111,46 C108,28 96,18 81,15 C94,25 98,42 92,61 C85,82 67,94 45,92 Z" fill="url(#gFoxTail)"/>
+  <path d="M96,74 C108,56 108,35 94,22 C101,37 99,56 88,73 Z" fill="#fff3aa" fill-opacity="0.62"/>
+  <!-- Fox curved back & shoulder wrapping left/bottom -->
+  <path d="M34,34 C15,52 15,83 35,99 C51,112 75,113 93,100 C73,104 53,96 45,81 C38,68 41,52 51,44 C45,38 40,34 34,34 Z" fill="url(#gFoxBody)"/>
+  <path d="M22,66 C22,82 33,97 51,104 C36,94 28,80 28,65 Z" fill="#ffb048" fill-opacity="0.45"/>
+  <!-- Sculpted fox head, pointed ear & muzzle -->
+  <path d="M31,46 L34,23 L47,34 C53,34 60,37 65,42 C59,46 52,48 44,49 C39,54 33,53 31,46 Z" fill="url(#gFoxHead)"/>
+  <polygon points="35,29 35,41 43,36" fill="#ffbe52"/>
+  <path d="M46,44 C53,43 59,42 64,42 C59,47 51,49 45,48 Z" fill="#ffebc2" fill-opacity="0.88"/>
+  <circle cx="64" cy="42" r="1.6" fill="#2d1610"/>
+</svg>

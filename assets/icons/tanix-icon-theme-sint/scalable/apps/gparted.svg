@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="42" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Bottom 2.5D HDD chassis thickness -->
+    <rect x="22" y="18" width="84" height="92" rx="10" fill="#141821" stroke="#3c4456" stroke-width="1"/>
+    <!-- Straight upright HDD chassis plate -->
+    <rect x="22" y="14" width="84" height="92" rx="10" fill="url(#gDarkFront)" stroke="#626d82" stroke-width="1.4"/>
+    <!-- Corner screws -->
+    <circle cx="29" cy="21" r="1.8" fill="#5b6578"/>
+    <circle cx="99" cy="21" r="1.8" fill="#5b6578"/>
+    <circle cx="99" cy="99" r="1.8" fill="#5b6578"/>
+    <circle cx="29" cy="99" r="1.8" fill="#5b6578"/>
+    <!-- Recessed platter bay -->
+    <circle cx="64" cy="54" r="30.5" fill="#11151d" stroke="#485266" stroke-width="1.2"/>
+    <!-- Brushed-aluminum circular platter -->
+    <circle cx="64" cy="54" r="27" fill="url(#gMetal)" stroke="#7c8799" stroke-width="1"/>
+    <!-- Concentric partition bands (sapphire, teal, amber) -->
+    <path d="M43,54 A21,21 0 0,1 64,33" fill="none" stroke="#3584e4" stroke-width="6.5"/>
+    <path d="M68,33.4 A21,21 0 0,1 85,52" fill="none" stroke="#2dd4bf" stroke-width="6.5"/>
+    <path d="M84.4,58 A21,21 0 0,1 68,74.5" fill="none" stroke="#f59e0b" stroke-width="6.5"/>
+    <!-- Platter center spindle hub -->
+    <circle cx="64" cy="54" r="8.5" fill="url(#gMetalV)" stroke="#4c5568" stroke-width="1"/>
+    <circle cx="64" cy="54" r="3.4" fill="#232834"/>
+    <!-- Tapered titanium actuator arm -->
+    <circle cx="35" cy="86" r="7.5" fill="url(#gMetal)" stroke="#4c5568" stroke-width="1.1"/>
+    <circle cx="35" cy="86" r="3" fill="#232834"/>
+    <polygon points="33,81 40,87 56,64 53,61" fill="url(#gMetal)" stroke="#525c70" stroke-width="0.9"/>
+    <polygon points="53,61 56,64 59,58" fill="#62b4ff"/>
+  </g>
+</svg>

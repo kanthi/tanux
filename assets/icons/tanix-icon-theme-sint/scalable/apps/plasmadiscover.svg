@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="42" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Straight bag interior rim -->
+    <polygon points="31,45 97,45 93,54 35,54" fill="#131720"/>
+    <!-- Symmetric straight-facing 2.5D sapphire package block peeking out -->
+    <polygon points="44,16 84,16 88,24 40,24" fill="#90d6ff" stroke="#c8ecff" stroke-width="1"/>
+    <rect x="40" y="24" width="48" height="28" rx="3" fill="url(#gBlue)" stroke="#7cc2ff" stroke-width="1"/>
+    <!-- Subtle luminous package ribbon / emblem -->
+    <rect x="61" y="24" width="6" height="26" fill="#d8f2ff" fill-opacity="0.35"/>
+    <!-- Main symmetric straight-facing obsidian shopping bag -->
+    <path d="M29,45 L99,45 L105,101 C105,105 102,108 98,108 L30,108 C26,108 23,105 23,101 Z" fill="url(#gDarkFront)" stroke="#556075" stroke-width="1.3"/>
+    <!-- Top lip highlight -->
+    <line x1="31" y1="46.5" x2="97" y2="46.5" stroke="#8a96ab" stroke-width="1" stroke-opacity="0.5"/>
+    <!-- Diagonal frosted sheen across bag -->
+    <polygon points="29,45 64,45 46,107 24,107" fill="url(#gGlass)"/>
+    <!-- Symmetric eyelets + cord loop handle -->
+    <circle cx="48" cy="58" r="3.2" fill="#0d1016" stroke="url(#gMetal)" stroke-width="1.2"/>
+    <circle cx="80" cy="58" r="3.2" fill="#0d1016" stroke="url(#gMetal)" stroke-width="1.2"/>
+    <path d="M48,58 C48,84 80,84 80,58" fill="none" stroke="#10141c" stroke-width="5.2"/>
+    <path d="M48,58 C48,84 80,84 80,58" fill="none" stroke="url(#gMetal)" stroke-width="2.4"/>
+  </g>
+</svg>

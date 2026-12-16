@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "Windows and Tasks",
+    "Description": "macOS-style bold active application title and app menu for the Tanix Kiwi menu bar",
+    "EnabledByDefault": true,
+    "Icon": "application-menu",
+    "Id": "org.tanix.activeapp",
+    "License": "MIT",
+    "Name": "Tanix Active Application",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

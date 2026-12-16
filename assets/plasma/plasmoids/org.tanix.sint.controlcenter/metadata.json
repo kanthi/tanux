@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Matte Sint Control Center with split capsule toggles and quick sliders for KDE Plasma 6",
+    "EnabledByDefault": true,
+    "Icon": "configure",
+    "Id": "org.tanix.sint.controlcenter",
+    "License": "MIT",
+    "Name": "Tanix Sint Control Center",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

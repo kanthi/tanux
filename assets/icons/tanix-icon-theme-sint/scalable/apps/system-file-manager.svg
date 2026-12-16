@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="42" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Subtle top depth plane (straight-on perspective) -->
+    <polygon points="30,15 98,15 104,24 24,24" fill="url(#gDarkTop)" stroke="#5b6476" stroke-width="1.1"/>
+    <!-- Main straight cabinet body -->
+    <rect x="24" y="24" width="80" height="84" rx="7" fill="url(#gDarkFront)" stroke="#525c70" stroke-width="1.3"/>
+    <!-- Upper open drawer recess -->
+    <rect x="30" y="30" width="68" height="36" rx="4" fill="#0e1118" stroke="#363e4f" stroke-width="1"/>
+    <!-- Back & front cobalt hanging folders peeking out -->
+    <path d="M35,34 L50,34 L54,39 L93,39 L93,52 L35,52 Z" fill="#1d4d96" stroke="#478ae6" stroke-width="0.9"/>
+    <path d="M33,40 L53,40 L57,44 L95,44 L95,56 L33,56 Z" fill="url(#gBlue)" stroke="#82c8ff" stroke-width="1"/>
+    <!-- Slightly pulled-forward upper drawer face -->
+    <rect x="21" y="49" width="86" height="27" rx="5" fill="url(#gDarkFront)" stroke="#626e84" stroke-width="1.3"/>
+    <line x1="25" y1="51.5" x2="103" y2="51.5" stroke="#8592a8" stroke-width="1.1" stroke-opacity="0.48"/>
+    <!-- Upper drawer label plate & chrome handle -->
+    <rect x="52" y="54" width="24" height="8" rx="2" fill="#e1e8f2" stroke="#7d8799" stroke-width="1"/>
+    <line x1="57" y1="58" x2="71" y2="58" stroke="#4b5566" stroke-width="1.4"/>
+    <line x1="48" y1="68.5" x2="80" y2="68.5" stroke="url(#gMetal)" stroke-width="3.6"/>
+    <!-- Lower drawer face -->
+    <rect x="30" y="80" width="68" height="22" rx="4" fill="#232834" stroke="#424b5e" stroke-width="1.1"/>
+    <line x1="49" y1="91" x2="79" y2="91" stroke="url(#gMetal)" stroke-width="3.4"/>
+  </g>
+</svg>

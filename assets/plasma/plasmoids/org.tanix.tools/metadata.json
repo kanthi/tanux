@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanix"
+      }
+    ],
+    "Category": "System Information",
+    "Description": "Tanix Workspace & Tools quick actions menu for the top menu bar",
+    "EnabledByDefault": true,
+    "Icon": "applications-system",
+    "Id": "org.tanix.tools",
+    "License": "MIT",
+    "Name": "Tanix Actions",
+    "Version": "1.0.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

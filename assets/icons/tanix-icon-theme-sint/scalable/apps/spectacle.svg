@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="gLensGlass" cx="40%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#6be0ff" stop-opacity="0.90"/>
+      <stop offset="35%" stop-color="#2858a8"/>
+      <stop offset="72%" stop-color="#131c38"/>
+      <stop offset="100%" stop-color="#070a14"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="42" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <!-- Bottom 2.5D barrel thickness -->
+  <circle cx="64" cy="64" r="46" fill="#232834" stroke="#454e60" stroke-width="1.2"/>
+  <!-- Outer matte knurled gunmetal ring -->
+  <circle cx="64" cy="60" r="46" fill="url(#gDarkFront)" stroke="#5b6578" stroke-width="1.4"/>
+  <circle cx="64" cy="60" r="42" fill="none" stroke="#6c778b" stroke-width="2.5" stroke-dasharray="3 3"/>
+  <!-- Brushed-aluminum front bezel -->
+  <circle cx="64" cy="60" r="37" fill="url(#gMetalV)" stroke="#5c667a" stroke-width="1.3"/>
+  <!-- Sapphire anodized accent ring -->
+  <circle cx="64" cy="60" r="30.5" fill="#131722" stroke="#3584e4" stroke-width="3.2"/>
+  <!-- Multi-coated deep optical glass -->
+  <circle cx="64" cy="60" r="25" fill="url(#gLensGlass)" stroke="#62b4ff" stroke-width="1"/>
+  <circle cx="64" cy="60" r="13.5" fill="#080d1a" stroke="#3b7cd6" stroke-width="1.1"/>
+  <!-- Crisp lens specular reflections -->
+  <ellipse cx="53" cy="49" rx="8" ry="4.6" fill="#c6eeff" fill-opacity="0.78" transform="rotate(-28 53 49)"/>
+  <circle cx="74" cy="71" r="3.4" fill="#88a6ff" fill-opacity="0.60"/>
+</svg>

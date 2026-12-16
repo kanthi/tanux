@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="113" rx="46" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Straight-on 2.5D brushed-titanium top deck -->
+    <polygon points="24,34 104,34 114,76 14,76" fill="url(#gMetal)" stroke="#707b90" stroke-width="1.2"/>
+    <circle cx="30" cy="40" r="2" fill="#525c70"/>
+    <circle cx="98" cy="40" r="2" fill="#525c70"/>
+    <circle cx="22" cy="70" r="2" fill="#525c70"/>
+    <circle cx="106" cy="70" r="2" fill="#525c70"/>
+    <!-- Subtle etched center drive disc emblem on top deck -->
+    <circle cx="64" cy="55" r="14" fill="none" stroke="#6c778b" stroke-width="1.3" stroke-opacity="0.55"/>
+    <circle cx="64" cy="55" r="4.5" fill="#5b6578" fill-opacity="0.55"/>
+    <!-- Front matte-obsidian drive face -->
+    <rect x="14" y="76" width="100" height="23" rx="4.5" fill="url(#gDarkFront)" stroke="#525c70" stroke-width="1.3"/>
+    <!-- Drive vent slots & luminous sapphire status LED -->
+    <line x1="25" y1="87.5" x2="55" y2="87.5" stroke="#0b0e14" stroke-width="3.6"/>
+    <rect x="82" y="85.5" width="20" height="4" rx="2" fill="#62b8ff"/>
+  </g>
+</svg>

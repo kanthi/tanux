@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Tanux
+Description=Tanux minimal ribbon boot splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/tanux
+ScriptFile=/usr/share/plymouth/themes/tanux/tanux.script

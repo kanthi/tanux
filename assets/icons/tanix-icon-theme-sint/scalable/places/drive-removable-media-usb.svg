@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="30" ry="6" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Brushed-steel USB-A connector plug -->
+    <rect x="44" y="14" width="40" height="28" rx="3" fill="url(#gMetal)" stroke="#5b6578" stroke-width="1.3"/>
+    <rect x="50" y="21" width="9" height="8" rx="1.2" fill="#181c24"/>
+    <rect x="69" y="21" width="9" height="8" rx="1.2" fill="#181c24"/>
+    <!-- Brushed-titanium collar ring -->
+    <rect x="36" y="40" width="56" height="7" rx="2" fill="url(#gMetalV)" stroke="#525c70" stroke-width="1.1"/>
+    <!-- Main matte-obsidian chassis -->
+    <rect x="36" y="45" width="56" height="62" rx="10" fill="url(#gDarkFront)" stroke="#5c667a" stroke-width="1.4"/>
+    <!-- Subtle vertical grip plate -->
+    <rect x="44" y="54" width="40" height="36" rx="5" fill="#1b202b" stroke="#3c4456" stroke-width="1"/>
+    <!-- Luminous sapphire USB status pill -->
+    <rect x="52" y="69" width="24" height="6" rx="3" fill="url(#gBlueGlow)" stroke="#9ee0ff" stroke-width="0.9"/>
+    <!-- Lanyard loop hole -->
+    <circle cx="64" cy="98" r="3.4" fill="#0d1016" stroke="#5b6578" stroke-width="1"/>
+  </g>
+</svg>

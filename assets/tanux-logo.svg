@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="tanux-ribbon-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="tanux-ribbon-stem" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="tanux-fold-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Continuous folded ribbon T (no squircle / no container) -->
+  <!-- Top horizontal ribbon -->
+  <path d="M 32 64 C 32 50, 44 42, 58 42 L 204 42 C 218 42, 226 52, 222 66 L 214 88 C 210 96, 202 100, 192 100 L 54 100 C 40 100, 32 90, 32 76 Z" fill="url(#tanux-ribbon-top)"/>
+  <!-- Interlocking vertical folded ribbon -->
+  <path d="M 102 68 C 102 54, 114 42, 128 42 L 154 42 C 164 42, 168 50, 164 62 L 146 208 C 144 220, 134 226, 122 226 L 106 226 C 96 226, 92 218, 94 206 Z" fill="url(#tanux-ribbon-stem)"/>
+  <!-- Subtle ribbon overlap fold -->
+  <path d="M 102 68 L 160 68 L 154 100 L 98 100 Z" fill="url(#tanux-fold-shadow)"/>
+</svg>

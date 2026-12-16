@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="38" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Brushed titanium 2.5D outer chassis bottom extrusion -->
+    <rect x="26" y="18" width="76" height="92" rx="11" fill="url(#gMetalV)" stroke="#505868" stroke-width="1.2"/>
+    <!-- Main straight-facing matte obsidian calculator body -->
+    <rect x="26" y="14" width="76" height="92" rx="11" fill="url(#gDarkFront)" stroke="#707b90" stroke-width="1.3"/>
+    <!-- Recessed LCD screen -->
+    <rect x="33" y="22" width="62" height="20" rx="4" fill="#0e131b" stroke="#454f63" stroke-width="1.1"/>
+    <path d="M33,26 C33,23.5 35,22 37,22 L91,22 C93,22 95,23.5 95,26 L95,32 L33,32 Z" fill="url(#gGlass)"/>
+    <!-- Crisp glowing blue LCD digits '00' aligned inside LCD -->
+    <rect x="69" y="26" width="8" height="12" rx="2" fill="none" stroke="#62b8ff" stroke-width="2.1"/>
+    <rect x="81" y="26" width="8" height="12" rx="2" fill="none" stroke="#62b8ff" stroke-width="2.1"/>
+    <!-- Tactile keypad buttons -->
+    <rect x="33" y="49" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="39.5" cy="54.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="49" y="49" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="55.5" cy="54.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="65" y="49" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="71.5" cy="54.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="81" y="49" width="13" height="10" rx="2.5" fill="#2f3747" stroke="#5c677d" stroke-width="0.9"/>
+    <circle cx="87.5" cy="54.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="33" y="62" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="39.5" cy="67.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="49" y="62" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="55.5" cy="67.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="65" y="62" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="71.5" cy="67.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="81" y="62" width="13" height="10" rx="2.5" fill="#2f3747" stroke="#5c677d" stroke-width="0.9"/>
+    <circle cx="87.5" cy="67.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="33" y="75" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="39.5" cy="80.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="49" y="75" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="55.5" cy="80.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="65" y="75" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="71.5" cy="80.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="33" y="88" width="29" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="47.5" cy="93.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <rect x="65" y="88" width="13" height="10" rx="2.5" fill="#282e3b" stroke="#4c5568" stroke-width="0.9"/>
+    <circle cx="71.5" cy="93.0" r="1.1" fill="#8b97ab" fill-opacity="0.55"/>
+    <!-- Luminous sapphire tall '=' key -->
+    <rect x="81" y="75" width="13" height="23" rx="2.8" fill="url(#gBlue)" stroke="#8ad0ff" stroke-width="1.1"/>
+    <line x1="84.5" y1="84.2" x2="90.5" y2="84.2" stroke="#eef7ff" stroke-width="1.8"/>
+    <line x1="84.5" y1="88.8" x2="90.5" y2="88.8" stroke="#eef7ff" stroke-width="1.8"/>
+  </g>
+</svg>

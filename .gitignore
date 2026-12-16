@@ -1,0 +1,24 @@
+.DS_Store
+
+# Built images, RPMs, and build trees
+*.iso
+*.qcow2
+*.img
+*.raw
+*.vmdk
+*.tar
+*.rpm
+*.sha256
+build/
+dist/
+output/
+tmp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="gShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05080f" stop-opacity="0.36"/>
+      <stop offset="55%" stop-color="#05080f" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#05080f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gDarkTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e5769"/>
+      <stop offset="100%" stop-color="#2a303d"/>
+    </linearGradient>
+    <linearGradient id="gDarkFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#353c4c"/>
+      <stop offset="55%" stop-color="#212631"/>
+      <stop offset="100%" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="gDarkSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#252b36"/>
+      <stop offset="100%" stop-color="#10131a"/>
+    </linearGradient>
+    <linearGradient id="gMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fb"/>
+      <stop offset="35%" stop-color="#b6c0cf"/>
+      <stop offset="70%" stop-color="#7c8799"/>
+      <stop offset="100%" stop-color="#d2dae6"/>
+    </linearGradient>
+    <linearGradient id="gMetalV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7eef7"/>
+      <stop offset="48%" stop-color="#9aa5b6"/>
+      <stop offset="100%" stop-color="#5b6576"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#64b3ff"/>
+      <stop offset="45%" stop-color="#3584e4"/>
+      <stop offset="100%" stop-color="#1c57a8"/>
+    </linearGradient>
+    <linearGradient id="gBlueGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a2ddff"/>
+      <stop offset="50%" stop-color="#479eff"/>
+      <stop offset="100%" stop-color="#2568cc"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#7ec0ff" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="115" rx="44" ry="7" fill="url(#gShadow)" fill-opacity="0.94"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <!-- Top clapper arm (slightly raised at hinge, straight-facing plane) -->
+    <polygon points="22,32 103,16 105,27 24,43" fill="url(#gDarkTop)" stroke="#5a6478" stroke-width="1.1"/>
+    <polygon points="39,28.6 52,26 47,38.4 34,41" fill="url(#gBlue)"/>
+    <polygon points="69,22.7 82,20.1 77,32.5 64,35.1" fill="url(#gBlue)"/>
+    <!-- Straight horizontal clapper hinge bar -->
+    <rect x="20" y="42" width="88" height="11" rx="2" fill="#232834" stroke="#4d576b" stroke-width="1.1"/>
+    <polygon points="36,42 49,42 44,53 31,53" fill="url(#gBlue)"/>
+    <polygon points="66,42 79,42 74,53 61,53" fill="url(#gBlue)"/>
+    <!-- Metallic hinge pin -->
+    <circle cx="25" cy="44" r="2.8" fill="url(#gMetal)" stroke="#4c5568" stroke-width="0.9"/>
+    <!-- Straight clapperboard slate body -->
+    <path d="M20,53 L108,53 L108,98 C108,103 104,106 99,106 L29,106 C24,106 20,103 20,98 Z" fill="url(#gDarkFront)" stroke="#556075" stroke-width="1.2"/>
+    <line x1="34" y1="72" x2="94" y2="72" stroke="#485266" stroke-width="1.4"/>
+    <line x1="34" y1="86" x2="94" y2="86" stroke="#485266" stroke-width="1.4"/>
+    <!-- Centered straight-facing translucent beveled sapphire play prism -->
+    <path d="M43,58 C43,53 48,50 53,53 L87,73 C91,75.5 91,81.5 87,84 L53,104 C48,107 43,104 43,99 Z" fill="#184e9a" fill-opacity="0.86" stroke="#8ad0ff" stroke-width="1.6"/>
+    <path d="M46,60.5 C46,57 49.5,55 53,57 L82,74.5 C85,76.3 85,80.7 82,82.5 L53,100 C49.5,102 46,100 46,96.5 Z" fill="url(#gBlueGlow)" fill-opacity="0.72"/>
+    <polygon points="55,67 74,78.5 55,90" fill="#f0f8ff" fill-opacity="0.95"/>
+  </g>
+</svg>

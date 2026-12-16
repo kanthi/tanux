@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="wing-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="wing-right" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="spire" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <!-- Left faceted wing -->
+  <polygon points="24,52 128,74 114,104 42,84" fill="url(#wing-left)"/>
+  <!-- Right faceted wing -->
+  <polygon points="232,52 128,74 142,104 214,84" fill="url(#wing-right)"/>
+  <!-- Central tapered prism spire -->
+  <polygon points="108,82 148,82 128,224" fill="url(#spire)"/>
+  <!-- Inner highlight facet -->
+  <polygon points="128,74 148,82 128,224" fill="#ffffff" fill-opacity="0.14"/>
+</svg>
