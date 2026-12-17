@@ -1,6 +1,23 @@
-# Tanux
+<p align="center">
+  <img src="assets/tanux-logo.svg" alt="Tanux Aperture" width="180" />
+</p>
 
-A custom Linux distribution built on Fedora 45, designed for feature parity with [Tanix](../tanix/) (NixOS).
+<h1 align="center">Tanux</h1>
+
+<p align="center">
+  A custom Linux distribution built on Fedora 45, designed for feature parity with <a href="../tanix/">Tanix</a> (NixOS).
+</p>
+
+## Branding & Look
+
+Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in teal and deep ocean gradients — across Plymouth boot splash, system icon, KDE Plasma (Sint, Kiwi, and KDEKute/Skue), Hyprland, and wallpapers.
+
+| Aperture Logo | Aperture Mark |
+| :---: | :---: |
+| <img src="assets/tanux-logo.svg" alt="Tanux Aperture Logo" width="128" /> | <img src="assets/tanux-mark.svg" alt="Tanux Aperture Mark" width="64" /> |
+
+- **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
+- **Desktops:** KDE Plasma (Tanix Sint & Kiwi themes), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
 ## ISOs
 

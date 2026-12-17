@@ -1,0 +1,163 @@
+# Builds Tanux Everything and Server ISOs natively on GitHub Actions
+# (aarch64 + x86_64) inside a Fedora container and publishes them to GitHub Releases.
+#
+# - Triggered manually only (`workflow_dispatch` via the Actions tab or `gh workflow run`).
+# - Everything and Server netinst ISOs (< 2 GB) are uploaded as single `.iso` files.
+# - Any ISO exceeding 2000 MiB is automatically split into 1900 MiB `.part-*` chunks.
+name: Build & Release ISOs
+
+on:
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "Edition to build"
+        type: choice
+        default: all
+        options:
+          - all
+          - everything
+          - server
+      arch:
+        description: "Architecture to build"
+        type: choice
+        default: all
+        options:
+          - all
+          - aarch64
+          - x86_64
+      tag:
+        description: "Release tag (use 'latest' for pre-release snapshot)"
+        type: string
+        default: latest
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    name: Prepare build matrix
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - name: Filter matrix
+        id: set-matrix
+        env:
+          EDITION: ${{ inputs.edition || 'all' }}
+          ARCH: ${{ inputs.arch || 'all' }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+
+          full = [
+              {"edition": "everything", "arch": "aarch64", "runner": "ubuntu-24.04-arm"},
+              {"edition": "everything", "arch": "x86_64",  "runner": "ubuntu-24.04"},
+              {"edition": "server",     "arch": "aarch64", "runner": "ubuntu-24.04-arm"},
+              {"edition": "server",     "arch": "x86_64",  "runner": "ubuntu-24.04"},
+          ]
+
+          ed = os.environ.get("EDITION", "all")
+          ar = os.environ.get("ARCH", "all")
+          selected = [m for m in full if (ed == "all" or m["edition"] == ed) and (ar == "all" or m["arch"] == ar)]
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"matrix={json.dumps(selected)}\n")
+          PY
+
+  build:
+    needs: prepare
+    name: Build ${{ matrix.edition }} (${{ matrix.arch }})
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build RPMs, Kickstarts, and ISO in Fedora container
+        env:
+          EDITION: ${{ matrix.edition }}
+          ARCH: ${{ matrix.arch }}
+          TAG: ${{ inputs.tag || 'latest' }}
+        run: |
+          mkdir -p dist
+          docker run --rm --privileged \
+            -v "${{ github.workspace }}:/work" \
+            -w /work \
+            -e EDITION -e ARCH -e TAG \
+            quay.io/fedora/fedora:rawhide bash -lc '
+              set -euo pipefail
+              dnf install -y rpm-build createrepo_c lorax pykickstart python3 curl findutils tar gzip
+
+              mkdir -p build/tanux-repo build/sources build/generated build/upstream ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
+              tar -czf build/sources/tanux-assets.tar.gz assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma
+              tar -czf build/sources/tanux-layouts.tar.gz assets/layouts
+              tar -czf build/sources/tanux-hyprland.tar.gz assets/hyprland
+              cp build/sources/*.tar.gz ~/rpmbuild/SOURCES/
+
+              for spec in rpm/*.spec; do
+                rpmbuild -bb "$spec"
+              done
+              cp ~/rpmbuild/RPMS/noarch/*.rpm build/tanux-repo/
+              createrepo_c build/tanux-repo
+
+              python3 installer/build_configs.py --out build/generated --tanux-repo "file:///work/build/tanux-repo"
+              for ks in build/generated/ks/everything/*.ks build/generated/ks/server/*.ks; do
+                ksvalidator "$ks"
+              done
+
+              UPSTREAM_URL="https://dl.fedoraproject.org/pub/fedora/linux/development/rawhide/Everything/${ARCH}/iso/"
+              ISO_FILE=$(curl -fsSL "$UPSTREAM_URL" | grep -oE "Fedora-Everything-netinst-${ARCH}-[^\"]+\.iso" | head -n1)
+              curl -fL "${UPSTREAM_URL}${ISO_FILE}" -o "build/upstream/${ISO_FILE}"
+
+              STAGE="build/stage-${EDITION}"
+              rm -rf "$STAGE"
+              mkdir -p "${STAGE}/ks/${EDITION}" "${STAGE}/tanux-repo"
+              cp -a "build/generated/ks/${EDITION}/"*.ks "${STAGE}/ks/${EDITION}/"
+              cp -a build/tanux-repo/* "${STAGE}/tanux-repo/"
+
+              OUT_NAME="tanux-${EDITION}-${TAG}-${ARCH}.iso"
+              mkksiso --volid "TANUX-45" --add "${STAGE}/ks" --add "${STAGE}/tanux-repo" "build/upstream/${ISO_FILE}" "dist/${OUT_NAME}"
+            '
+
+          ISO_NAME="tanux-${EDITION}-${TAG}-${ARCH}.iso"
+          (cd dist && sha256sum "${ISO_NAME}" > "${ISO_NAME}.sha256")
+          ls -lh "dist/${ISO_NAME}"
+
+          SIZE_BYTES=$(stat -c%s "dist/${ISO_NAME}")
+          MAX_BYTES=$((2000 * 1024 * 1024))
+          if [ "$SIZE_BYTES" -gt "$MAX_BYTES" ]; then
+            echo "ISO exceeds 2 GB; splitting into 1900 MiB parts..."
+            (cd dist && split -b 1900M "${ISO_NAME}" "${ISO_NAME}.part-" && rm -f "${ISO_NAME}")
+          fi
+          ls -lh dist/
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ inputs.tag || 'latest' }}"
+          if [ "$TAG" = "latest" ]; then
+            TITLE="Tanux Latest Snapshot"
+            PRERELEASE_FLAG="--prerelease"
+          else
+            TITLE="Tanux ${TAG}"
+            PRERELEASE_FLAG=""
+          fi
+
+          NOTES=$(cat <<'EOF'
+          ## Tanux ISOs
+
+          - **Tanux Everything** (`tanux-everything-*`): Netinstall ISO with embedded `/tanux-repo` for KDE Plasma (Sint/Kiwi), KDEKute (Skue), Hyprland, Security Edition, and Server roles.
+          - **Tanux Server** (`tanux-server-*`): Text-only server installer ISO.
+          EOF
+          )
+
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "$TITLE" --notes "$NOTES" $PRERELEASE_FLAG || true
+          fi
+
+          gh release upload "$TAG" dist/* --clobber

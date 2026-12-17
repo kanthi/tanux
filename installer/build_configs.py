@@ -32,7 +32,7 @@ repo --name="tanux" --baseurl="file:///run/install/repo/tanux-repo"
 
 services --enabled="{svcs}"
 
-%packages
+%packages --excludeWeakdeps
 {pkgs}
 %end
 
@@ -63,7 +63,7 @@ url --mirrorlist="https://mirrors.fedoraproject.org/mirrorlist?repo=fedora-{FEDO
 repo --name="updates" --mirrorlist="https://mirrors.fedoraproject.org/mirrorlist?repo=updates-released-f{FEDORA_VERSION}&arch=$basearch"
 repo --name="tanux" --baseurl="{tanux_repo_url}"
 
-%packages
+%packages --excludeWeakdeps
 {pkgs}
 %end
 

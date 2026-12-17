@@ -68,6 +68,7 @@ build_live_iso() {
     --make-iso \
     --no-virt \
     --iso-only \
+    --compression xz \
     --iso-name "$(basename "${out_iso}")" \
     --project "Tanux" \
     --releasever "${FEDORA_VER}" \
