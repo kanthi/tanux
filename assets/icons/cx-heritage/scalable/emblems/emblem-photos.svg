@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>emblem-photos</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#d8b5cf"/><stop offset="0.5" stop-color="#85537c"/><stop offset="1" stop-color="#493567"/></linearGradient>
+  </defs>
+  <path d="M2 4h20v16H2ZM3 18l6-7 4 4 3-3 6 6M16 8h.5" fill="none" stroke="#342825" stroke-width="3.5"/>
+  <path d="M2 4h20v16H2ZM3 18l6-7 4 4 3-3 6 6M16 8h.5" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

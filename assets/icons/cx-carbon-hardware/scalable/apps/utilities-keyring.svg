@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>utilities-keyring</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffea95"/><stop offset="0.5" stop-color="#dda840"/><stop offset="1" stop-color="#784625"/></linearGradient>
+  </defs>
+  <path d="M9 10l11 11m-5-5 3-3m0 6 3-3" fill="none" stroke="url(#color)" stroke-width="3"/>
+  <circle cx="8" cy="8" r="6.5" fill="url(#color)"/>
+  <circle cx="8" cy="8" r="3" fill="#172331"/>
+</svg>

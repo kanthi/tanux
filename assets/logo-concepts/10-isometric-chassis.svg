@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>Tanux — Chassis</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#fff1d3"/><stop offset="0.500" stop-color="#cca779"/><stop offset="1.000" stop-color="#765945"/></linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#967656"/><stop offset="0.500" stop-color="#5f473d"/><stop offset="1.000" stop-color="#30243a"/></linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#594250"/><stop offset="1.000" stop-color="#30213c"/></linearGradient>
+    <linearGradient id="inside" x1="1" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#8c654f"/><stop offset="1.000" stop-color="#503542"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#fff2d7"/><stop offset="0.500" stop-color="#e5b58a"/><stop offset="1.000" stop-color="#b47464"/></linearGradient>
+    <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+  </defs>
+  <polygon points="120.0,17.0 207.0,67.0 207.0,95.0 120.0,45.0 56.0,82.0 56.0,124.0 31.0,139.0 31.0,68.0" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="31.0,139.0 56.0,124.0 56.0,154.0 120.0,191.0 184.0,154.0 184.0,116.0 209.0,102.0 209.0,169.0 120.0,221.0 31.0,169.0" fill="url(#side)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="56.0,82.0 120.0,45.0 120.0,70.0 78.0,94.0 78.0,141.0 56.0,154.0" fill="url(#dark)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,45.0 207.0,95.0 184.0,108.0 120.0,70.0" fill="url(#inside)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="78.0,108.0 132.0,77.0 155.0,90.0 135.0,102.0 169.0,122.0 169.0,147.0 114.0,179.0 91.0,166.0 144.0,135.0 112.0,116.0 101.0,122.0" fill="url(#metal)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="101.0,122.0 112.0,116.0 144.0,135.0 132.0,142.0" fill="url(#inside)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="91.0,166.0 114.0,179.0 169.0,147.0 169.0,159.0 114.0,191.0 91.0,177.0" fill="url(#dark)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+</svg>

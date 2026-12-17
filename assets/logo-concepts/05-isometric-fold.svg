@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>Tanux — Fold</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#b8d2ff"/><stop offset="0.500" stop-color="#777aff"/><stop offset="1.000" stop-color="#a775ff"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#9657e5"/><stop offset="1.000" stop-color="#4a2ea0"/></linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#5577ed"/><stop offset="1.000" stop-color="#273c9d"/></linearGradient>
+    <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+  </defs>
+  <polygon points="274.1,116.5 231.0,141.4 231.0,186.4 274.1,161.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="231.0,141.4 180.8,112.4 180.8,157.4 231.0,186.4" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="180.8,112.4 90.1,164.8 90.1,209.8 180.8,157.4" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="90.1,164.8 42.3,137.2 42.3,182.2 90.1,209.8" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="133.0,84.8 82.9,55.9 82.9,100.9 133.0,129.8" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="126.0,31.0 274.1,116.5 231.0,141.4 180.8,112.4 90.1,164.8 42.3,137.2 133.0,84.8 82.9,55.9" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+</svg>

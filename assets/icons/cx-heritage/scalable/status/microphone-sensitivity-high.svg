@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>microphone-sensitivity-high</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#fff3d6"/><stop offset="0.5" stop-color="#bea781"/><stop offset="1" stop-color="#675542"/></linearGradient>
+  </defs>
+  <path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8" fill="none" stroke="#342825" stroke-width="3.5"/>
+  <path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

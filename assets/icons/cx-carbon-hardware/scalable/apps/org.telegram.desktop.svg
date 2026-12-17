@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>org.telegram.desktop</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#99ccff"/><stop offset="0.5" stop-color="#457ed7"/><stop offset="1" stop-color="#243c77"/></linearGradient>
+  </defs>
+  <path d="M1 10 23 2 19 22 12 16 8 20 7 13Z" fill="url(#color)" stroke="#172331" stroke-width="0.4"/>
+  <path d="M7 13 20 5 10 15 8 20Z" fill="#effaff" stroke="none" stroke-width="0.4"/>
+</svg>

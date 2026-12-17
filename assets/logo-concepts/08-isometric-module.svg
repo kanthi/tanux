@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <title>Tanux — Module</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#e9f0fb"/><stop offset="1.000" stop-color="#8397b6"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#8a9bb6"/><stop offset="1.000" stop-color="#40526c"/></linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#5b7193"/><stop offset="1.000" stop-color="#293951"/></linearGradient>
+    <linearGradient id="accent" x1="1" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#e5ffb4"/><stop offset="1.000" stop-color="#8bc74c"/></linearGradient>
+    <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+  </defs>
+  <polygon points="120.0,186.0 148.6,202.5 148.6,169.5 120.0,153.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,153.0 148.6,169.5 148.6,136.5 120.0,120.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,202.5 177.2,219.0 177.2,186.0 148.6,169.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="205.7,202.5 177.2,219.0 177.2,186.0 205.7,169.5" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,21.0 148.6,37.5 120.0,54.0 91.4,37.5" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,120.0 148.6,136.5 148.6,103.5 120.0,87.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,169.5 177.2,186.0 177.2,153.0 148.6,136.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="205.7,169.5 177.2,186.0 177.2,153.0 205.7,136.5" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="91.4,37.5 120.0,54.0 91.4,70.5 62.8,54.0" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="62.8,87.0 91.4,103.5 91.4,70.5 62.8,54.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,37.5 177.2,54.0 148.6,70.5 120.0,54.0" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,136.5 177.2,153.0 177.2,120.0 148.6,103.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="205.7,136.5 177.2,153.0 177.2,120.0 205.7,103.5" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,54.0 148.6,70.5 120.0,87.0 91.4,70.5" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="91.4,103.5 120.0,120.0 120.0,87.0 91.4,70.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="177.2,54.0 205.7,70.5 177.2,87.0 148.6,70.5" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,70.5 177.2,87.0 148.6,103.5 120.0,87.0" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,120.0 148.6,136.5 148.6,103.5 120.0,87.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="205.7,70.5 234.3,87.0 205.7,103.5 177.2,87.0" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="234.3,120.0 205.7,136.5 205.7,103.5 234.3,87.0" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="177.2,87.0 205.7,103.5 177.2,120.0 148.6,103.5" fill="url(#top)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="205.7,136.5 177.2,153.0 177.2,120.0 205.7,103.5" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="177.2,186.0 148.6,202.5 148.6,169.5 177.2,153.0" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,103.5 177.2,120.0 148.6,136.5 120.0,120.0" fill="url(#accent)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,153.0 148.6,169.5 148.6,136.5 120.0,120.0" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="120.0,153.0 148.6,169.5 120.0,186.0 91.4,169.5" fill="url(#accent)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="91.4,202.5 120.0,219.0 120.0,186.0 91.4,169.5" fill="url(#right)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="177.2,153.0 148.6,169.5 148.6,136.5 177.2,120.0" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+  <polygon points="148.6,202.5 120.0,219.0 120.0,186.0 148.6,169.5" fill="url(#left)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+</svg>

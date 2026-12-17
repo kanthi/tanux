@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>application-x-cd-image</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#fff3d6"/><stop offset="0.5" stop-color="#bea781"/><stop offset="1" stop-color="#675542"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#fff5df"/><stop offset="0.25" stop-color="#d6bc96"/><stop offset="0.5" stop-color="#987455"/><stop offset="0.75" stop-color="#62462e"/><stop offset="1" stop-color="#b19872"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M4 2h11l5 5v15H4Z" fill="url(#dark)" stroke="#342825" stroke-width="0.4"/>
+  <path d="M4 1h11l5 5v15H4Z" fill="url(#color)" stroke="#cbdbe5" stroke-width="0.4"/>
+  <path d="M15 1v6h5Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
+  <g transform="translate(12 13) scale(0.61) translate(-12 -12)">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M6 10l4-4" fill="none" stroke="#fff6db" stroke-width="2"/>
+  </g>
+  <path d="M5 2V20H19" fill="none" stroke="#fff4ca" stroke-width=".35" stroke-dasharray=".5 .45"/>
+</svg>

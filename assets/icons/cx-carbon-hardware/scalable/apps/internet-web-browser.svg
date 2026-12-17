@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Browser</title>
+  <defs>
+    <radialGradient id="ocean" cx=".33" cy=".22" r=".8">
+      <stop stop-color="#a8fff1"/><stop offset=".38" stop-color="#369fbf"/>
+      <stop offset=".78" stop-color="#245594"/><stop offset="1" stop-color="#142344"/>
+    </radialGradient>
+    <linearGradient id="ring" x2=".7" y2="1">
+      <stop stop-color="#f3feff"/><stop offset=".45" stop-color="#8798ae"/>
+      <stop offset=".72" stop-color="#475672"/><stop offset="1" stop-color="#c9eee9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="19" fill="url(#ocean)" stroke="url(#ring)" stroke-width="2"/>
+  <g transform="rotate(35 24 24)">
+    <circle cx="24" cy="24" r="16" fill="none" stroke="#b8edff" stroke-opacity=".5" stroke-dasharray=".8 1.713"/>
+    <path d="M24 6 30 24 24 42 18 24Z" fill="#0d234a" opacity=".65"/>
+    <path d="M24 7 29 24H19Z" fill="#fff3cf"/>
+    <path d="M24 7 29 24H24Z" fill="#ed9960"/>
+    <path d="M24 41 29 24H19Z" fill="url(#ring)"/>
+    <circle cx="24" cy="24" r="2.5" fill="#213251" stroke="#ecf7ff"/>
+  </g>
+</svg>

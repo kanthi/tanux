@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Trash</title>
+  <defs>
+    <linearGradient id="metal">
+      <stop stop-color="#546277"/><stop offset=".23" stop-color="#d2dce2"/>
+      <stop offset=".68" stop-color="#778a9a"/><stop offset="1" stop-color="#374454"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 13H40L36 40Q35 45 24 45T12 40Z" fill="url(#metal)" stroke="#647589"/>
+  <path d="M15 18 17 39M24 19V40M33 18 31 39" stroke="#2b3c52" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="24" cy="13" rx="16" ry="4" fill="#243347" stroke="#adbecd"/>
+  <g transform="rotate(-10 24 11)">
+    <path d="M18 8V4H30V8" stroke="#91acb7" stroke-width="3" fill="none"/>
+    <rect x="5" y="7" width="38" height="6" rx="3" fill="url(#metal)" stroke="#b0cad4"/>
+  </g>
+</svg>

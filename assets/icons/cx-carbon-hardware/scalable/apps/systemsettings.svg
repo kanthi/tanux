@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 192 192">
+  <title>Settings</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#808d9c"/><stop offset=".18" stop-color="#505c6b"/><stop offset="1" stop-color="#222a35"/></linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#f0f2f7"/><stop offset=".27" stop-color="#aab8c4"/><stop offset=".55" stop-color="#46515f"/><stop offset=".77" stop-color="#c5ced7"/><stop offset="1" stop-color="#606b78"/></linearGradient>
+    <radialGradient id="knob" cx=".33" cy=".19" r=".84"><stop offset="0" stop-color="#757d88"/><stop offset=".45" stop-color="#525c68"/><stop offset="1" stop-color="#292e38"/></radialGradient>
+  </defs>
+  <g transform="translate(96 96) rotate(0) scale(1.48) translate(-89 -91)">
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(0 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(30 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(60 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(90 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(120 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(150 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(180 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(210 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(240 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(270 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(300 89 91)"/>
+    <rect x="80" y="36" width="18" height="21" rx="4" fill="url(#chrome)" stroke="none" stroke-width="1" transform="rotate(330 89 91)"/>
+    <circle cx="89" cy="91" r="48" fill="url(#panel)" stroke="#b2bfca" stroke-width="1"/>
+    <path d="M131.00 91.00l4.00 0.00" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M128.47 105.36l3.76 1.37" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M121.17 118.00l3.06 2.57" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110.00 127.37l2.00 3.46" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M96.29 132.36l0.69 3.94" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M81.71 132.36l-0.69 3.94" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M68.00 127.37l-2.00 3.46" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M56.83 118.00l-3.06 2.57" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M49.53 105.36l-3.76 1.37" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M47.00 91.00l-4.00 0.00" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M49.53 76.64l-3.76 -1.37" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M56.83 64.00l-3.06 -2.57" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M68.00 54.63l-2.00 -3.46" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M81.71 49.64l-0.69 -3.94" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M96.29 49.64l0.69 -3.94" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M110.00 54.63l2.00 -3.46" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M121.17 64.00l3.06 -2.57" fill="none" stroke="#a7b4bf" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M128.47 76.64l3.76 -1.37" fill="none" stroke="#70808b" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="89" cy="93" r="36" fill="#0b0f15" stroke="#5d6975" stroke-width="1"/>
+    <circle cx="89" cy="91" r="34" fill="url(#chrome)" stroke="#c5d4e0" stroke-width="0.6"/>
+    <circle cx="89" cy="91" r="29" fill="url(#knob)" stroke="#313945" stroke-width="0.9"/>
+    <path d="M103.16 72.88L106.24 68.94" fill="none" stroke="#fbca80" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M64 68A34 34 0 0 1 110 64" fill="none" stroke="#79fae0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

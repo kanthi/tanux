@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>accessories-dictionary</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffc684"/><stop offset="0.5" stop-color="#d77a43"/><stop offset="1" stop-color="#743734"/></linearGradient>
+  </defs>
+  <path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14" fill="url(#color)" stroke="#172331" stroke-width="0.4"/>
+  <path d="M12 5Q8 2 3 4v13q5-1 9 2 4-3 9-2V4q-5-2-9 1Z" fill="#f5e6c8" stroke="none" stroke-width="0.4"/>
+  <path d="M12 5v14M5 8l5 1m-5 2 5 1m4-3 5-1m-5 4 5-1" fill="none" stroke="#977658" stroke-width="0.75"/>
+</svg>

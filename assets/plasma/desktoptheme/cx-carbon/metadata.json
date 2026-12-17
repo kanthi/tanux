@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Description": "Dark graphite surfaces with cool mint accents",
+    "Id": "cx-carbon",
+    "Name": "CX Carbon",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API": "5.0"
+}

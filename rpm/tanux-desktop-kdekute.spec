@@ -1,6 +1,6 @@
 Name:           tanux-desktop-kdekute
 Version:        45.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Tanux KDEKute minimal KDE profile (Cutefish/macOS layout + Skue icons)
 License:        MIT
 BuildArch:      noarch

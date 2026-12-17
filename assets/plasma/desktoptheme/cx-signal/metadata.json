@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Description": "Deep navy surfaces with acid-lime accents",
+    "Id": "cx-signal",
+    "Name": "CX Signal",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API": "5.0"
+}

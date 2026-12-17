@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>system-shutdown</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffc684"/><stop offset="0.5" stop-color="#d77a43"/><stop offset="1" stop-color="#743734"/></linearGradient>
+  </defs>
+  <path d="M12 2v10M7 5a9 9 0 1 0 10 0" fill="none" stroke="#172331" stroke-width="3.5"/>
+  <path d="M12 2v10M7 5a9 9 0 1 0 10 0" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

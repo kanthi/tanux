@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>flag</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffc684"/><stop offset="0.5" stop-color="#ff7822"/><stop offset="1" stop-color="#743734"/></linearGradient>
+  </defs>
+  <path d="M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0" fill="none" stroke="#102242" stroke-width="3.5"/>
+  <path d="M5 22V3q4-2 8 0t8 0v11q-4 2-8 0t-8 0" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

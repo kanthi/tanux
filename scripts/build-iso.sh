@@ -5,7 +5,15 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 VM_NAME="${TANUX_BUILDER:-tanux-builder}"
 TARGET="${1:-everything}"
 FEDORA_VER="45"
-ARCH="aarch64"
+
+detect_arch() {
+  case "$(uname -m)" in
+    arm64|aarch64) echo "aarch64" ;;
+    x86_64|amd64)  echo "x86_64" ;;
+    *)             uname -m ;;
+  esac
+}
+ARCH="${TANUX_ARCH:-$(detect_arch)}"
 
 GEN_DIR="${ROOT_DIR}/build/generated"
 REPO_DIR="${ROOT_DIR}/build/tanux-repo"

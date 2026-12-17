@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>ark</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffc684"/><stop offset="0.5" stop-color="#d77a43"/><stop offset="1" stop-color="#743734"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M2 7 12 2 22 7v11l-10 5-10-5Z" fill="url(#color)" stroke="#172331" stroke-width="0.4"/>
+  <path d="M2 7 12 12 22 7 12 2Z" fill="#ffdb9c" stroke="none" stroke-width="0.4"/>
+  <path d="M12 12 22 7v11l-10 5Z" fill="#89442c" stroke="none" stroke-width="0.4"/>
+  <path d="M6 5 16 10v6l3-1V8.5L9 3.5Z" fill="url(#dark)" stroke="none" stroke-width="0.4"/>
+  <path d="M17 11l1-.5m-1 3 1-.5" fill="none" stroke="#effaff" stroke-width="0.55"/>
+</svg>

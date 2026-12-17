@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 192 192">
+  <title>Music</title>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#eef5fb"/><stop offset=".31" stop-color="#9ba5af"/><stop offset=".56" stop-color="#606a75"/><stop offset=".79" stop-color="#414b57"/><stop offset="1" stop-color="#79838d"/></linearGradient>
+    <radialGradient id="vinyl" cx=".33" cy=".19" r=".84"><stop offset="0" stop-color="#667088"/><stop offset=".45" stop-color="#252d3a"/><stop offset=".77" stop-color="#121823"/><stop offset="1" stop-color="#434b5d"/></radialGradient>
+    <linearGradient id="spectrum" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d6aefc"/><stop offset=".25" stop-color="#8059dc"/><stop offset=".58" stop-color="#52bcd5"/><stop offset=".78" stop-color="#86fce1"/><stop offset="1" stop-color="#637dc9"/></linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#a2e6e3"/><stop offset="1" stop-color="#6963ab"/></linearGradient>
+  </defs>
+  <g transform="translate(96 96) rotate(-9) scale(1.47) translate(-92 -88)">
+    <circle cx="88" cy="88" r="53" fill="#151922" stroke="#98a1b0" stroke-width="1"/>
+    <circle cx="88" cy="90" r="51" fill="#10151f" stroke="#738095" stroke-width="1.25"/>
+    <circle cx="88" cy="88" r="48" fill="url(#spectrum)" stroke="#b7f4f1" stroke-width="0.65"/>
+    <circle cx="88" cy="88" r="44" fill="url(#vinyl)" stroke="#172331" stroke-width="0.9"/>
+    <circle cx="88" cy="88" r="23" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="24" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="25" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="26" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="27" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="28" fill="none" stroke="#788298" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="29" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="30" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="31" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="32" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="33" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="34" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="35" fill="none" stroke="#788298" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="36" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="37" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="38" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="39" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="40" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="41" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="42" fill="none" stroke="#788298" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="43" fill="none" stroke="#101620" stroke-width="0.52"/>
+    <circle cx="88" cy="88" r="19" fill="url(#label)" stroke="#a4badb" stroke-width="1"/>
+    <circle cx="88" cy="88" r="4.2" fill="url(#steel)" stroke="#343c4c" stroke-width="0.7"/>
+    <path d="M53 65A42 42 0 0 1 103 49L96 73A17 17 0 0 0 75 77Z" fill="#9eb9d9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" opacity=".16"/>
+    <path d="M141 46v48l-20 19" fill="none" stroke="#111722" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M141 44v48l-22 19" fill="none" stroke="url(#steel)" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="141" cy="43" r="10" fill="url(#steel)" stroke="#1d2733" stroke-width="2"/>
+    <circle cx="141" cy="43" r="5" fill="#465162" stroke="#8491a1" stroke-width="0.6"/>
+    <path d="m116 108 8 7-6 7-8-7Z" fill="#9fadc0" stroke="#485363" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M53 123A50 50 0 0 1 42 67" fill="none" stroke="#b4faff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

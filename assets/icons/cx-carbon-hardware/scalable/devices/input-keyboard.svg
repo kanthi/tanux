@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>input-keyboard</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <rect x="1" y="5" width="22" height="14" rx="2" fill="url(#metal)"/>
+  <rect x="2" y="6" width="20" height="12" rx="1" fill="url(#dark)"/>
+  <rect x="3.0" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="6.1" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="9.2" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="12.3" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="15.4" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="18.5" y="7" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="3.0" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="6.1" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="9.2" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="12.3" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="15.4" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="18.5" y="10" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="3.0" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="6.1" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="9.2" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="12.3" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="15.4" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="18.5" y="13" width="2.35" height="2" rx="0.3" fill="url(#metal)"/>
+  <rect x="7" y="16" width="10" height="1" rx="0.4" fill="url(#color)"/>
+</svg>

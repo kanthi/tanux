@@ -21,7 +21,7 @@ bar.hiding = "none";
 
 var menu = bar.addWidget("org.kde.plasma.kicker");
 menu.currentConfigGroup = ["General"];
-menu.writeConfig("icon", "kiwi-menubar");
+menu.writeConfig("icon", "tanux-logo");
 menu.writeConfig("useCustomButtonImage", true);
 menu.writeConfig("customButtonImage", "kiwi-menubar");
 menu.reloadConfig();

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>internet-services</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#99ccff"/><stop offset="0.5" stop-color="#457ed7"/><stop offset="1" stop-color="#243c77"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="10.5" fill="url(#color)"/>
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18" fill="none" stroke="url(#metal)" stroke-width="1.35"/>
+</svg>

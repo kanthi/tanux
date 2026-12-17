@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>emblem-shared</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#a8e1c9"/><stop offset="0.5" stop-color="#448b78"/><stop offset="1" stop-color="#20483f"/></linearGradient>
+  </defs>
+  <path d="M12 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20a6 5 0 0 1 12 0M16 5q6 3 0 7m1 3q5 1 5 5" fill="none" stroke="#342825" stroke-width="3.5"/>
+  <path d="M12 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 20a6 5 0 0 1 12 0M16 5q6 3 0 7m1 3q5 1 5 5" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

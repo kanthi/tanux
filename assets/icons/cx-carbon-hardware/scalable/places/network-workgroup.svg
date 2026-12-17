@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>network-workgroup</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+  </defs>
+  <path d="M9 2h6v6H9ZM2 16h6v6H2ZM16 16h6v6h-6ZM12 8v4M5 16v-4h14v4" fill="none" stroke="#172331" stroke-width="3.5"/>
+  <path d="M9 2h6v6H9ZM2 16h6v6H2ZM16 16h6v6h-6ZM12 8v4M5 16v-4h14v4" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

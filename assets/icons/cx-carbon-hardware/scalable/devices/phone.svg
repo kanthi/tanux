@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>phone</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <g transform="rotate(12 12 12)">
+  <rect x="6" y="1" width="12" height="22" rx="2" fill="url(#metal)"/>
+  <rect x="6.8" y="2" width="10.4" height="20" rx="1.6" fill="url(#dark)"/>
+  <rect x="7.5" y="3" width="9" height="17" rx="1" fill="url(#color)"/>
+  <rect x="10" y="3" width="4" height="1" rx="0.5" fill="#172331"/>
+  <circle cx="12" cy="21" r="0.55" fill="#effaff"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>network-server</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <rect x="3" y="2" width="18" height="20" rx="2" fill="url(#dark)"/>
+  <rect x="4" y="3" width="16" height="5" rx="0.6" fill="url(#metal)"/>
+  <circle cx="17" cy="5.5" r="1" fill="url(#color)"/>
+  <path d="M6 5.5h7" fill="none" stroke="#172331" stroke-width="1"/>
+  <rect x="4" y="9" width="16" height="5" rx="0.6" fill="url(#metal)"/>
+  <circle cx="17" cy="11.5" r="1" fill="url(#color)"/>
+  <path d="M6 11.5h7" fill="none" stroke="#172331" stroke-width="1"/>
+  <rect x="4" y="15" width="16" height="5" rx="0.6" fill="url(#metal)"/>
+  <circle cx="17" cy="17.5" r="1" fill="url(#color)"/>
+  <path d="M6 17.5h7" fill="none" stroke="#172331" stroke-width="1"/>
+</svg>

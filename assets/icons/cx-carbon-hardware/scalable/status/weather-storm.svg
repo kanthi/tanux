@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>weather-storm</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffea95"/><stop offset="0.5" stop-color="#dda840"/><stop offset="1" stop-color="#784625"/></linearGradient>
+  </defs>
+  <path d="M14 2 4 14h7l-1 8 10-13h-7Z" fill="none" stroke="#172331" stroke-width="3.5"/>
+  <path d="M14 2 4 14h7l-1 8 10-13h-7Z" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

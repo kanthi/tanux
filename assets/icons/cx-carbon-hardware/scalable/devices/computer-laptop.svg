@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>computer-laptop</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#99ccff"/><stop offset="0.5" stop-color="#457ed7"/><stop offset="1" stop-color="#243c77"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <rect x="3" y="4" width="18" height="14" rx="1" fill="url(#metal)"/>
+  <rect x="4" y="5" width="16" height="12" rx="0.5" fill="url(#color)"/>
+  <path d="M3 17h18l2 3H1Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
+  <path d="M9 19h6" fill="none" stroke="#172331" stroke-width="0.5"/>
+</svg>

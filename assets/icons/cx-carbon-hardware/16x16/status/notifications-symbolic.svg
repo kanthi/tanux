@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>notifications</title>
+  <style id="current-color-scheme">.ColorScheme-Text { color: #232629; }</style>
+  <path class="ColorScheme-Text" d="M4 17h16l-2-4V9A6 6 0 0 0 6 9v4ZM10 20q2 3 4 0" fill="none" stroke="currentColor" stroke-width="2"/>
+</svg>

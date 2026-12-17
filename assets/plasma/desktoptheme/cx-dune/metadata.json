@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Description": "Warm mineral surfaces with terracotta accents",
+    "Id": "cx-dune",
+    "Name": "CX Dune",
+    "Version": "0.1.0"
+  },
+  "X-Plasma-API": "5.0"
+}

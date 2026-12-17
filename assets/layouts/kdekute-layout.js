@@ -13,7 +13,7 @@ bar.hiding = "none";
 
 var menu = bar.addWidget("org.kde.plasma.kicker");
 menu.currentConfigGroup = ["General"];
-menu.writeConfig("icon", "tanix");
+menu.writeConfig("icon", "tanux-logo");
 menu.reloadConfig();
 
 bar.addWidget("org.kde.plasma.appmenu");
@@ -36,7 +36,7 @@ dock.hiding = "dodgewindows";
 
 var dash = dock.addWidget("org.kde.plasma.kickerdash");
 dash.currentConfigGroup = ["General"];
-dash.writeConfig("icon", "start-here");
+dash.writeConfig("icon", "tanux-logo");
 dash.reloadConfig();
 
 var tasks = dock.addWidget("org.kde.plasma.icontasks");

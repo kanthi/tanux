@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>org.kde.kweather</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffea95"/><stop offset="0.5" stop-color="#dda840"/><stop offset="1" stop-color="#784625"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <circle cx="16" cy="8" r="7" fill="url(#color)"/>
+  <g transform="translate(0 2)">
+  <path d="M6 19a5 5 0 0 1 0-10 6 6 0 0 1 12 1 4.5 4.5 0 0 1 0 9Z" fill="url(#metal)" stroke="#172331" stroke-width="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>media-optical</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e4b8ff"/><stop offset="0.5" stop-color="#9469bf"/><stop offset="1" stop-color="#493567"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="10.6" fill="url(#metal)"/>
+  <circle cx="12" cy="12" r="9.8" fill="url(#color)"/>
+  <path d="M3 8 11 11 8 3ZM13 13 21 16 16 21Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
+  <circle cx="12" cy="12" r="4" fill="url(#metal)"/>
+  <circle cx="12" cy="12" r="2" fill="#172331"/>
+</svg>

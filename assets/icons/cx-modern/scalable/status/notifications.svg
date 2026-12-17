@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>notifications</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffea95"/><stop offset="0.5" stop-color="#fca309"/><stop offset="1" stop-color="#784625"/></linearGradient>
+  </defs>
+  <path d="M4 17h16l-2-4V9A6 6 0 0 0 6 9v4ZM10 20q2 3 4 0" fill="none" stroke="#102242" stroke-width="3.5"/>
+  <path d="M4 17h16l-2-4V9A6 6 0 0 0 6 9v4ZM10 20q2 3 4 0" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

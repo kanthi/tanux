@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>org.kde.marble.desktop</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ff9eaf"/><stop offset="0.5" stop-color="#dc506e"/><stop offset="1" stop-color="#822643"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M2 6 9 3l6 3 7-3v15l-7 3-6-3-7 3Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
+  <path d="M9 3l6 3v15l-6-3Z" fill="url(#dark)" stroke="none" stroke-width="0.4"/>
+  <path d="M13 17Q6 10 6 7a7 7 0 0 1 14 0q0 3-7 10Z" fill="url(#color)" stroke="none" stroke-width="0.4"/>
+  <circle cx="13" cy="7" r="2.5" fill="#effaff"/>
+</svg>

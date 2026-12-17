@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>accessories-calculator</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#ffc684"/><stop offset="0.5" stop-color="#d77a43"/><stop offset="1" stop-color="#743734"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <g transform="rotate(-9 12 12)">
+  <rect x="4" y="1" width="16" height="22" rx="2" fill="url(#metal)"/>
+  <rect x="5" y="2" width="14" height="20" rx="1" fill="url(#dark)"/>
+  <rect x="6" y="3" width="12" height="5" rx="0.8" fill="#a6d6c2"/>
+  <path d="M14 4h2v3h-2Z" fill="none" stroke="#172331" stroke-width="0.6"/>
+  <rect x="6.0" y="9.0" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="6.0" y="12.1" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="6.0" y="15.2" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="6.0" y="18.3" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="10.25" y="9.0" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="10.25" y="12.1" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="10.25" y="15.2" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="10.25" y="18.3" width="3.4" height="2.5" rx="0.5" fill="url(#metal)"/>
+  <rect x="14.5" y="9.0" width="3.4" height="2.5" rx="0.5" fill="url(#color)"/>
+  <rect x="14.5" y="12.1" width="3.4" height="2.5" rx="0.5" fill="url(#color)"/>
+  <rect x="14.5" y="15.2" width="3.4" height="2.5" rx="0.5" fill="url(#color)"/>
+  <rect x="14.5" y="18.3" width="3.4" height="2.5" rx="0.5" fill="url(#color)"/>
+  </g>
+</svg>

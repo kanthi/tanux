@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>input-mouse</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <g transform="rotate(18 12 12)">
+  <rect x="5" y="1" width="14" height="22" rx="7" fill="url(#metal)"/>
+  <path d="M12 2v9M5 11h14" fill="none" stroke="#172331" stroke-width="0.55"/>
+  <rect x="11" y="4" width="2" height="5" rx="1" fill="url(#dark)"/>
+  <path d="M12 5v2" fill="none" stroke="url(#color)" stroke-width="0.8"/>
+  </g>
+</svg>

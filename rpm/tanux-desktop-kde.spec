@@ -1,6 +1,6 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Tanux KDE Plasma desktop profile (Sint default + Kiwi ready)
 License:        MIT
 BuildArch:      noarch

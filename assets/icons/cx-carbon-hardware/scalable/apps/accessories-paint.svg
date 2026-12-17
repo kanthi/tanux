@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>accessories-paint</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e4b8ff"/><stop offset="0.5" stop-color="#9469bf"/><stop offset="1" stop-color="#493567"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M14 20C1 26-4 6 10 3c8-2 16 7 9 10-7 2 0 5-5 7Z" fill="url(#metal)" stroke="#172331" stroke-width="0.4"/>
+  <circle cx="5" cy="12" r="1.8" fill="#4464cb"/>
+  <circle cx="8" cy="7" r="1.8" fill="#ff9474"/>
+  <circle cx="14" cy="7" r="1.8" fill="#ffd66a"/>
+  <circle cx="8" cy="17" r="1.8" fill="#338b85"/>
+  <path d="M12 16 22 3" fill="none" stroke="url(#color)" stroke-width="2"/>
+  <path d="M13 17Q11 22 6 21L11 15Z" fill="url(#dark)" stroke="none" stroke-width="0.4"/>
+</svg>

@@ -25,7 +25,7 @@ Requires [OrbStack](https://orbstack.dev).
 
 | Path | Description |
 | --- | --- |
-| `assets/` | Option 01 ribbon logo (`tanux-logo.svg`, `tanux-mark.svg`), Plymouth theme, wallpapers, 7 icon themes, Plasma themes/plasmoids, layout scripts, and Hyprland configs |
+| `assets/` | Tanux Aperture logo (`tanux-logo.svg`, `tanux-mark.svg`), Plymouth theme, wallpapers, icon themes, Plasma themes/plasmoids, layout scripts, and Hyprland configs |
 | `rpm/` | `noarch` RPM specs (`tanux-release`, `tanux-base`, `tanux-branding`, `tanux-desktop-*`, `tanux-server`, `tanux-security`) |
 | `installer/` | Single edition table (`editions.py`) and Kickstart/GRUB generator (`build_configs.py`) for Everything, Live Desktop, and Server ISOs |
 | `scripts/` | Builder setup, RPM build, Kickstart validation, ISO build, and VM helper scripts |

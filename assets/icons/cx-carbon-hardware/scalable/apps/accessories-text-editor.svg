@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 192 192">
+  <title>Notes</title>
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#eef5fb"/><stop offset=".31" stop-color="#9ba5af"/><stop offset=".56" stop-color="#606a75"/><stop offset=".79" stop-color="#414b57"/><stop offset="1" stop-color="#79838d"/></linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#8a6674"/><stop offset=".2" stop-color="#614858"/><stop offset="1" stop-color="#392a3d"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2=".2" y2="1"><stop offset="0" stop-color="#f0e4cb"/><stop offset=".51" stop-color="#c3b79f"/><stop offset="1" stop-color="#9d8b76"/></linearGradient>
+    <linearGradient id="fold" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#796957"/><stop offset=".31" stop-color="#ede2cf"/><stop offset="1" stop-color="#9e8f7c"/></linearGradient>
+    <linearGradient id="pen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8cc9ce"/><stop offset=".37" stop-color="#58858d"/><stop offset=".58" stop-color="#2b5664"/><stop offset="1" stop-color="#234257"/></linearGradient>
+  </defs>
+  <g transform="translate(96 96) rotate(-12) scale(1.12) translate(-100 -92)">
+    <rect x="41" y="31" width="112" height="127" rx="13" fill="#17141d" stroke="none" stroke-width="1"/>
+    <rect x="40" y="28" width="112" height="127" rx="13" fill="url(#cover)" stroke="#a28491" stroke-width="1.1"/>
+    <rect x="50" y="38" width="92" height="111" rx="8" fill="#726457" stroke="#c3ab94" stroke-width="0.8"/>
+    <path d="M57 42h77q6 0 6 6v68l-23 23H57q-5 0-5-6V47q0-5 5-5Z" fill="url(#paper)" stroke="#f1e5d0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 61h62" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 71h62" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 81h62" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 91h62" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 101h62" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 111h48" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M65 121h48" fill="none" stroke="#937d6c" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M66 82h36m-36 10h47m-47 10h27" fill="none" stroke="#667686" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M117 139v-17q0-6 6-6h17Z" fill="url(#fold)" stroke="#9d8974" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <g transform="rotate(26 131 95)"><rect x="124" y="47" width="14" height="86" rx="6" fill="#171b25" stroke="none" stroke-width="1"/>
+    <rect x="122" y="44" width="14" height="84" rx="6" fill="url(#pen)" stroke="#8fb9c1" stroke-width="0.8"/>
+    <rect x="123" y="52" width="12" height="5" rx="1" fill="url(#steel)" stroke="none" stroke-width="1"/>
+    <path d="M123 123h12l-6 16Z" fill="url(#steel)" stroke="#283947" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <rect x="55" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="69" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="83" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="97" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="111" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="125" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+    <rect x="139" y="22" width="6" height="22" rx="3" fill="url(#steel)" stroke="#443542" stroke-width="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>org.qbittorrent.qBittorrent</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#d2f593"/><stop offset="0.5" stop-color="#73ad54"/><stop offset="1" stop-color="#2d5647"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <path d="M3 12v9h18v-9l-4 4H7Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
+  <path d="M12 2v12m-5-5 5 5 5-5" fill="none" stroke="url(#color)" stroke-width="3"/>
+</svg>

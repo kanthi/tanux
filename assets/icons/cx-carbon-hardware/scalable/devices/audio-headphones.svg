@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>audio-headphones</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M3 16v-5a9 9 0 0 1 18 0v5" fill="none" stroke="url(#metal)" stroke-width="2.6"/>
+  <rect x="2" y="11" width="6" height="10" rx="2" fill="url(#dark)"/>
+  <rect x="16" y="11" width="6" height="10" rx="2" fill="url(#dark)"/>
+  <path d="M6 13v6m12-6v6" fill="none" stroke="url(#color)" stroke-width="1.6"/>
+</svg>

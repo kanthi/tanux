@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>signal-desktop</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#99ccff"/><stop offset="0.5" stop-color="#457ed7"/><stop offset="1" stop-color="#243c77"/></linearGradient>
+  </defs>
+  <path d="M5 18C-6-2 31-3 20 16q-4 5-11 3l-6 3Z" fill="url(#color)" stroke="none" stroke-width="0.4"/>
+  <g transform="translate(12 11) scale(0.65) translate(-12 -12)">
+  <path d="M3 4h18v13H10l-6 4v-4H3ZM7 9h10m-10 4h6" fill="none" stroke="#effaff" stroke-width="2"/>
+  </g>
+</svg>

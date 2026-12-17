@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>utilities-search</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#7ff5dc"/><stop offset="0.5" stop-color="#27999b"/><stop offset="1" stop-color="#124053"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <path d="M15 15 22 22" fill="none" stroke="url(#dark)" stroke-width="4"/>
+  <path d="M15 15 21 21" fill="none" stroke="url(#metal)" stroke-width="2.4"/>
+  <circle cx="10" cy="10" r="8.5" fill="url(#metal)"/>
+  <circle cx="10" cy="10" r="7" fill="url(#color)"/>
+  <circle cx="10" cy="10" r="5.6" fill="url(#dark)"/>
+  <path d="M6 10Q6 6 10 6" fill="none" stroke="#effaff" stroke-width="1"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>nextcloud</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#99ccff"/><stop offset="0.5" stop-color="#457ed7"/><stop offset="1" stop-color="#243c77"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+  </defs>
+  <path d="M6 19a5 5 0 0 1 0-10 6 6 0 0 1 12 1 4.5 4.5 0 0 1 0 9Z" fill="url(#color)" stroke="url(#metal)" stroke-width="0.4"/>
+  <g transform="translate(12 13) scale(0.62) translate(-12 -12)">
+  <path d="M3 10a9 9 0 0 1 16-3l2 3h-6M21 14a9 9 0 0 1-16 3l-2-3h6" fill="none" stroke="#effaff" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>applications-science</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#d2f593"/><stop offset="0.5" stop-color="#73ad54"/><stop offset="1" stop-color="#2d5647"/></linearGradient>
+  </defs>
+  <path d="M4 20v-6h3v6ZM11 20V5h3v15ZM18 20V9h3v11Z" fill="none" stroke="#172331" stroke-width="3.5"/>
+  <path d="M4 20v-6h3v6ZM11 20V5h3v15ZM18 20V9h3v11Z" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

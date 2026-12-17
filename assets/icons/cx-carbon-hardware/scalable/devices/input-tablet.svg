@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>input-tablet</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e4b8ff"/><stop offset="0.5" stop-color="#9469bf"/><stop offset="1" stop-color="#493567"/></linearGradient>
+    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
+    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+  </defs>
+  <rect x="2" y="4" width="20" height="16" rx="1" fill="url(#metal)"/>
+  <rect x="3" y="5" width="18" height="14" rx="1" fill="url(#dark)"/>
+  <rect x="4" y="6" width="15" height="12" rx="0.3" fill="url(#color)"/>
+  <circle cx="20" cy="12" r="0.5" fill="#effaff"/>
+</svg>

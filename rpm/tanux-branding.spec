@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        1%{?dist}
+Release:        5%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, and Plasma themes
 License:        MIT
 BuildArch:      noarch
@@ -9,9 +9,9 @@ Source0:        tanux-assets.tar.gz
 BuildRequires:  librsvg2-tools
 
 %description
-Complete Tanux visual identity: Option 01 ribbon logo, Plymouth boot splash,
-photographic wallpapers, all 7 icon themes ported from Tanix, and Plasma
-desktop themes and plasmoids.
+Complete Tanux visual identity: Tanux Aperture logo, Plymouth boot splash,
+photographic wallpapers, icon and Plasma desktop themes from Tanix and
+Tanux, and Plasma widgets.
 
 %prep
 %setup -q -c -n tanux-assets
@@ -33,6 +33,7 @@ install -m 0644 assets/plymouth/tanux.script %{buildroot}%{_datadir}/plymouth/th
 install -m 0644 assets/plymouth/tanux-logo.png %{buildroot}%{_datadir}/plymouth/themes/tanux/
 
 cp -a assets/wallpapers/* %{buildroot}%{_datadir}/backgrounds/tanux/
+install -Dm0644 assets/tanux-logo.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
 cp -a assets/icons/* %{buildroot}%{_datadir}/icons/
 cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
 
@@ -41,5 +42,8 @@ cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
 %{_datadir}/pixmaps/tanux-mark.svg
 %{_datadir}/plymouth/themes/tanux/
 %{_datadir}/backgrounds/tanux/
-%{_datadir}/icons/*
+%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
+%{_datadir}/icons/cx-*
+%{_datadir}/icons/tanix-*
+%{_datadir}/icons/b2f
 %{_datadir}/plasma/*

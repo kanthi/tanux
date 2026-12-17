@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>weather-few-clouds-night</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e4b8ff"/><stop offset="0.5" stop-color="#9469bf"/><stop offset="1" stop-color="#493567"/></linearGradient>
+  </defs>
+  <path d="M19 18A9 9 0 0 1 9 3a10 10 0 0 0 10 15Z" fill="none" stroke="#172331" stroke-width="3.5"/>
+  <path d="M19 18A9 9 0 0 1 9 3a10 10 0 0 0 10 15Z" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>
