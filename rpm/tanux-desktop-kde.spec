@@ -1,14 +1,14 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        2%{?dist}
-Summary:        Tanux KDE Plasma desktop profile (Sint default + Kiwi ready)
+Release:        3%{?dist}
+Summary:        Tanux KDE Plasma desktop profile (CX Modern icons, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
 
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding
+Requires:       tanux-branding >= 45.0-5
 Requires:       plasma-desktop
 Requires:       plasma-nm
 Requires:       plasma-pa
@@ -40,7 +40,7 @@ cat > %{buildroot}%{_sysconfdir}/xdg/kdeglobals <<'EOF'
 ColorScheme=BreezeDark
 
 [Icons]
-Theme=tanix-icon-theme-sint
+Theme=cx-modern
 EOF
 
 %files

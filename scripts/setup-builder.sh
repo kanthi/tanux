@@ -20,6 +20,7 @@ orb -m "${VM_NAME}" sudo dnf5 install -y \
   lorax \
   lorax-lmc-novirt \
   pykickstart \
+  isomd5sum \
   xorriso \
   librsvg2-tools \
   python3 \

@@ -20,7 +20,7 @@ FEDORA_VERSION = "45"
 EVERYTHING_EDITIONS: List[Edition] = [
     Edition(
         id="kde",
-        title="Tanux Workstation (KDE Plasma - Sint)",
+        title="Tanux Workstation (KDE Plasma - CX Modern)",
         iso_kind="everything",
         packages=["@core", "tanux-desktop-kde"],
         services_enable=["sddm", "NetworkManager"],

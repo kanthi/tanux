@@ -85,7 +85,7 @@ def render_grub_cfg(title: str, editions: list[Edition], ks_prefix: str) -> str:
     for ed in editions:
         extra = " inst.text" if ed.text_install else ""
         entries.append(
-            f"""menuentry '{ed.title}' {{
+            f"""menuentry '{ed.title}' --class {ed.id} {{
     linux /images/pxeboot/vmlinuz inst.stage2=hd:LABEL=TANUX-{FEDORA_VERSION} inst.ks=hd:LABEL=TANUX-{FEDORA_VERSION}:/{ks_prefix}/{ed.id}.ks{extra} quiet
     initrd /images/pxeboot/initrd.img
 }}"""

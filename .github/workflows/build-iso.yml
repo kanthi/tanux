@@ -90,7 +90,7 @@ jobs:
             -e EDITION -e ARCH -e TAG \
             quay.io/fedora/fedora:rawhide bash -lc '
               set -euo pipefail
-              dnf install -y rpm-build createrepo_c lorax pykickstart python3 curl findutils tar gzip
+              dnf install -y rpm-build createrepo_c lorax pykickstart librsvg2-tools xorriso isomd5sum python3 curl findutils tar gzip
 
               mkdir -p build/tanux-repo build/sources build/generated build/upstream ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
               tar -czf build/sources/tanux-assets.tar.gz assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma
@@ -113,14 +113,17 @@ jobs:
               ISO_FILE=$(curl -fsSL "$UPSTREAM_URL" | grep -oE "Fedora-Everything-netinst-${ARCH}-[^\"]+\.iso" | head -n1)
               curl -fL "${UPSTREAM_URL}${ISO_FILE}" -o "build/upstream/${ISO_FILE}"
 
-              STAGE="build/stage-${EDITION}"
-              rm -rf "$STAGE"
-              mkdir -p "${STAGE}/ks/${EDITION}" "${STAGE}/tanux-repo"
-              cp -a "build/generated/ks/${EDITION}/"*.ks "${STAGE}/ks/${EDITION}/"
-              cp -a build/tanux-repo/* "${STAGE}/tanux-repo/"
-
               OUT_NAME="tanux-${EDITION}-${TAG}-${ARCH}.iso"
-              mkksiso --volid "TANUX-45" --add "${STAGE}/ks" --add "${STAGE}/tanux-repo" "build/upstream/${ISO_FILE}" "dist/${OUT_NAME}"
+              if [[ "$EDITION" == everything && "$ARCH" == x86_64 ]]; then
+                ./scripts/cx-boot.sh "build/upstream/${ISO_FILE}" "dist/${OUT_NAME}"
+              else
+                STAGE="build/stage-${EDITION}"
+                rm -rf "$STAGE"
+                mkdir -p "${STAGE}/ks/${EDITION}" "${STAGE}/tanux-repo"
+                cp -a "build/generated/ks/${EDITION}/"*.ks "${STAGE}/ks/${EDITION}/"
+                cp -a build/tanux-repo/* "${STAGE}/tanux-repo/"
+                mkksiso --volid "TANUX-45" --add "${STAGE}/ks" --add "${STAGE}/tanux-repo" "build/upstream/${ISO_FILE}" "dist/${OUT_NAME}"
+              fi
             '
 
           ISO_NAME="tanux-${EDITION}-${TAG}-${ARCH}.iso"

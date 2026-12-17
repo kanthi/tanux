@@ -16,7 +16,7 @@ var menu = bar.addWidget("org.kde.plasma.kicker");
 menu.currentConfigGroup = ["General"];
 menu.writeConfig("icon", "tanux-logo");
 menu.writeConfig("useCustomButtonImage", true);
-menu.writeConfig("customButtonImage", "sint-menubar");
+menu.writeConfig("customButtonImage", "tanux-logo");
 menu.reloadConfig();
 
 bar.addWidget("org.tanix.activeapp");
@@ -67,14 +67,19 @@ dock.hiding = "dodgewindows";
 
 var dash = dock.addWidget("org.kde.plasma.kickerdash");
 dash.currentConfigGroup = ["General"];
-dash.writeConfig("icon", "sint-overview");
+dash.writeConfig("icon", "applications-other");
 dash.reloadConfig();
 
 dock.addWidget("org.kde.plasma.marginsseparator");
 
 var tasks = dock.addWidget("org.kde.plasma.icontasks");
 tasks.currentConfigGroup = ["General"];
-tasks.writeConfig("launchers", @LAUNCHERS@);
+tasks.writeConfig("launchers", [
+  "applications:org.kde.dolphin.desktop",
+  "applications:firefox.desktop",
+  "applications:org.kde.konsole.desktop",
+  "applications:org.kde.kate.desktop"
+]);
 tasks.writeConfig("indicateAudioStreams", true);
 tasks.writeConfig("middleClickAction", 2);
 tasks.reloadConfig();

@@ -17,7 +17,7 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 | <img src="assets/tanux-logo.svg" alt="Tanux Aperture Logo" width="128" /> | <img src="assets/tanux-mark.svg" alt="Tanux Aperture Mark" width="64" /> |
 
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
-- **Desktops:** KDE Plasma (Tanix Sint & Kiwi themes), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
+- **Desktops:** KDE Plasma (CX Modern icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
 ## ISOs
 
@@ -47,3 +47,18 @@ Requires [OrbStack](https://orbstack.dev).
 | `installer/` | Single edition table (`editions.py`) and Kickstart/GRUB generator (`build_configs.py`) for Everything, Live Desktop, and Server ISOs |
 | `scripts/` | Builder setup, RPM build, Kickstart validation, ISO build, and VM helper scripts |
 | `build/` | Generated Kickstarts, local RPM repo, and built ISOs (gitignored) |
+
+## CX Modern boot menu (x86_64)
+
+The x86_64 Everything builds in the ISO script and GitHub Actions use this menu automatically.
+To build it separately after preparing the RPM repository and Kickstarts, run
+the following from the repository root inside a Fedora build environment
+with librsvg2-tools, xorriso and isomd5sum installed.
+
+```sh
+./scripts/cx-boot.sh build/upstream/Fedora-Everything-netinst-x86_64-45.iso build/tanux-cx-modern.iso
+```
+
+This Everything installer waits for an edition selection. GRUB uses 48 px
+renders of the CX Modern SVGs. KDE Workstation uses the SVG theme directly
+with the Sint layout.

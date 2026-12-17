@@ -45,6 +45,11 @@ build_netinst_variant() {
   local out_iso="${OUT_DIR}/tanux-${variant}-${FEDORA_VER}-${ARCH}.iso"
   local stage_dir="${ROOT_DIR}/build/stage-${variant}"
 
+  if [[ "$variant" == everything && "$ARCH" == x86_64 ]]; then
+    orb -m "$VM_NAME" "$ROOT_DIR/scripts/cx-boot.sh" "$upstream" "$out_iso"
+    return
+  fi
+
   rm -rf "${stage_dir}"
   mkdir -p "${stage_dir}/ks/${variant}" "${stage_dir}/tanux-repo"
   cp -a "${GEN_DIR}/ks/${variant}/"*.ks "${stage_dir}/ks/${variant}/"

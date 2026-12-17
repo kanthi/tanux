@@ -1,0 +1,35 @@
+desktop-color: "#101722"
+title-text: ""
++ image {
+    left = 50%-302
+    top = 50%-282
+    width = 64
+    height = 64
+    file = "aperture.png"
+}
++ label {
+    left = 50%-222
+    top = 50%-257
+    text = "TANUX    /    CX MODERN"
+    color = "#9ee6ff"
+}
++ boot_menu {
+    left = 50%-300
+    top = 50%-200
+    width = 600
+    height = 458
+    item_color = "#c9d5e2"
+    selected_item_color = "#67e5ff"
+    icon_width = 48
+    icon_height = 48
+    item_icon_space = 20
+    item_height = 50
+    item_spacing = 4
+    scrollbar = false
+}
++ label {
+    left = 50%-294
+    top = 50%+270
+    text = "Up / Down to choose      Enter to start"
+    color = "#8fabc2"
+}

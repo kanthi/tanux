@@ -23,7 +23,7 @@ var menu = bar.addWidget("org.kde.plasma.kicker");
 menu.currentConfigGroup = ["General"];
 menu.writeConfig("icon", "tanux-logo");
 menu.writeConfig("useCustomButtonImage", true);
-menu.writeConfig("customButtonImage", "kiwi-menubar");
+menu.writeConfig("customButtonImage", "tanux-logo");
 menu.reloadConfig();
 
 bar.addWidget("org.tanix.activeapp");
@@ -73,7 +73,7 @@ dock.hiding = "dodgewindows";
 
 var dash = dock.addWidget("org.kde.plasma.kickerdash");
 dash.currentConfigGroup = ["General"];
-dash.writeConfig("icon", "com.system76.CosmicAppLibrary");
+dash.writeConfig("icon", "applications-other");
 dash.reloadConfig();
 
 var tasks = dock.addWidget("org.kde.plasma.icontasks");
