@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
   <title>x-office-spreadsheet</title>
   <defs>
-    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#d2f593"/><stop offset="0.5" stop-color="#29bf6d"/><stop offset="1" stop-color="#2d5647"/></linearGradient>
-    <linearGradient id="metal" x2=".22" y2="1"><stop offset="0" stop-color="#f4faff"/><stop offset="0.25" stop-color="#b5c3d0"/><stop offset="0.5" stop-color="#738397"/><stop offset="0.75" stop-color="#435063"/><stop offset="1" stop-color="#8795a3"/></linearGradient>
-    <linearGradient id="dark" x2=".22" y2="1"><stop offset="0" stop-color="#596879"/><stop offset="0.5" stop-color="#354354"/><stop offset="1" stop-color="#172332"/></linearGradient>
+    <linearGradient id="page" x2=".15" y2="1"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#f4f9ff"/><stop offset="1.00" stop-color="#c2d7ef"/></linearGradient>
+    <linearGradient id="binding" x2=".15" y2="1"><stop offset="0.00" stop-color="#d2f593"/><stop offset="0.50" stop-color="#29bf6d"/><stop offset="1.00" stop-color="#2d5647"/></linearGradient>
+    <linearGradient id="fold" x2=".15" y2="1"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#cbdcef"/><stop offset="1.00" stop-color="#879cb7"/></linearGradient>
   </defs>
-  <path d="M4 2h11l5 5v15H4Z" fill="url(#dark)" stroke="#102242" stroke-width="0.4"/>
-  <path d="M4 1h11l5 5v15H4Z" fill="url(#color)" stroke="#cbdbe5" stroke-width="0.4"/>
-  <path d="M15 1v6h5Z" fill="url(#metal)" stroke="none" stroke-width="0.4"/>
-  <g transform="translate(12 13) scale(0.61) translate(-12 -12)">
-  <path d="M3 4h18v16H3ZM3 9h18M3 14h18M9 4v16" fill="none" stroke="#effaff" stroke-width="2"/>
+  <path d="M5 1.5H15L20.7 7.2V21Q20.7 22.6 19.3 22.6H5Q3.2 22.6 3.2 21V3Q3.2 1.5 5 1.5Z" fill="url(#page)" stroke="#879cb7" stroke-width=".36"/>
+  <path d="M6.25 1.4V22.6H4.9Q3.1 22.6 3.1 21V3Q3.1 1.4 4.9 1.4Z" fill="url(#binding)"/>
+  <path d="M4.6 2.5V21" stroke="#fff" opacity=".55" stroke-width=".3"/>
+  <path d="M14.7 1.9V6.5Q14.7 8 16.3 8H20.4Z" fill="#382a23" opacity=".2"/>
+  <path d="M15 1.5V6Q15 7.2 16.3 7.2H20.7Z" fill="url(#fold)"/>
+  <g transform="translate(13.4 13.8) scale(.54) translate(-12 -12)">
+    <path d="M3 4h18v16H3ZM3 9h18M3 14h18M9 4v16" fill="none" stroke="#1b7e48" stroke-width="2"/>
   </g>
-  <path d="M4 2H14V7H19V9Q10 7 4 14Z" fill="#fff" opacity=".16"/>
 </svg>

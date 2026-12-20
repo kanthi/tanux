@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>network-wireless-signal-good</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#88fff6"/><stop offset="0.5" stop-color="#00bfbc"/><stop offset="1" stop-color="#035893"/></linearGradient>
+  </defs>
+  <path d="M12 20h.15M8 16q4-4 8 0M5 12q7-6 14 0" fill="none" stroke="#102242" stroke-width="3.5"/>
+  <path d="M12 20h.15M8 16q4-4 8 0M5 12q7-6 14 0" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

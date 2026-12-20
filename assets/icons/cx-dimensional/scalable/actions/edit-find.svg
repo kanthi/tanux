@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>edit-find</title>
+  <defs>
+    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#b1eaff"/><stop offset="0.5" stop-color="#217eff"/><stop offset="1" stop-color="#163bc2"/></linearGradient>
+  </defs>
+  <path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l7 7" fill="none" stroke="#102242" stroke-width="3.5"/>
+  <path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l7 7" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+</svg>

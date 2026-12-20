@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
-  <defs><linearGradient id="face" x2="0" y2="1"><stop stop-color="#8dcaff"/><stop offset="1" stop-color="#2265d8"/></linearGradient></defs>
-  <path d="M3 6Q3 4 5 4H10L12 6H20Q22 6 22 8V19Q22 21 20 21H4Q2 21 2 19Z" fill="url(#face)"/>
-  <path d="M4 7H20V17H4Z" fill="#fff3d9"/>
-  <path d="M1 11Q1 9 3 9H10L12 8H21Q23 8 23 10L22 19Q22 21 20 21H4Q2 21 2 19Z" fill="url(#face)" stroke="#bad4e6" stroke-width=".25"/>
-  <path d="M2 10H10L12 9H22L21 13Q8 10 2 16Z" fill="white" opacity=".14"/>
-  <path transform="translate(12 15) scale(.42) translate(-12 -12)" d="M2 5h20v14H2ZM6 5v14M18 5v14M2 10h4m12 0h4M2 14h4m12 0h4" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>folder-videos</title>
+  <defs>
+    <linearGradient id="face" x2=".15" y2="1"><stop offset="0.00" stop-color="#94e6ff"/><stop offset="0.33" stop-color="#539afa"/><stop offset="0.67" stop-color="#2964ce"/><stop offset="1.00" stop-color="#184bb0"/></linearGradient>
+    <linearGradient id="paper" x2=".15" y2="1"><stop offset="0.00" stop-color="#ffffff"/><stop offset="0.50" stop-color="#f4f9ff"/><stop offset="1.00" stop-color="#c2d7ef"/></linearGradient>
+  </defs>
+  <path d="M2 18V5Q2 3 4 3H9Q10 3 11 4L12 5H20Q22 5 22 7V18Z" fill="url(#face)" stroke="#2454ae" stroke-width=".3"/>
+  <rect x="3.4" y="6.15" width="17.2" height="10" rx=".8" fill="url(#paper)"/>
+  <path d="M3 9V8.3Q3 7.4 4 7.4H20Q21 7.4 21 8.3V10" fill="url(#paper)" stroke="#aeaa95" stroke-width=".15"/>
+  <path d="M1 11Q.8 9 3 9H21Q23.2 9 23 11L22 19Q21.8 21 20 21H4Q2.2 21 2 19Z" fill="url(#face)" stroke="#2454ae" stroke-width=".35"/>
+  <path d="M1.6 10.6Q1.6 9.45 3.3 9.45H20.7Q22.4 9.45 22.4 10.6" fill="none" stroke="white" opacity=".55" stroke-width=".3"/>
+  <path d="M1.65 11Q1.55 9.55 3.2 9.55H20.8Q22.45 9.55 22.35 11L22.2 12Q11 10.4 2.1 15.5Z" fill="#fff" opacity=".17"/>
+  <path d="M3.7 20.3H20.3" stroke="#66eeff" stroke-width=".42"/>
+  <g transform="translate(12 15) scale(.43) translate(-12 -12)" fill="none">
+    <path d="M2 5h20v14H2ZM6 5v14M18 5v14M2 10h4m12 0h4M2 14h4m12 0h4" stroke="#08254b" opacity=".45" stroke-width="2.8" transform="translate(0 .65)"/>
+    <path d="M2 5h20v14H2ZM6 5v14M18 5v14M2 10h4m12 0h4M2 14h4m12 0h4" stroke="#f5fdff" stroke-width="2.25"/>
+  </g>
 </svg>

@@ -19,6 +19,12 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
 - **Desktops:** KDE Plasma (CX Modern icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
+### CX Dimensional
+
+Choose **CX Dimensional** in Plasma’s **System Settings → Colors & Themes → Icons**. The branding RPM includes [the theme](assets/icons/cx-dimensional/index.theme) alongside the default CX Modern.
+
+The theme uses scalable SVGs with transparent backgrounds. Front-facing miniatures, leather folders and paper documents share the set with standalone symbols adapted from CX Modern. Missing names fall back to CX Modern, Breeze and hicolor.
+
 ## ISOs
 
 - **Tanux Everything ISO** (`./scripts/build-iso.sh everything`): Netinstall ISO with GRUB menu for KDE Plasma (Sint/Kiwi), KDEKute (Skue), Hyprland, Security Edition, and Server roles (Minimal, Web/Caddy, Containers/Podman, Database/PostgreSQL), using an embedded `/tanux-repo` RPM repository.

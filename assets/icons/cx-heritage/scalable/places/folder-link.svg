@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
-  <defs><linearGradient id="face" x2="0" y2="1"><stop stop-color="#668db0"/><stop offset="1" stop-color="#143c68"/></linearGradient></defs>
-  <path d="M3 6Q3 4 5 4H10L12 6H20Q22 6 22 8V19Q22 21 20 21H4Q2 21 2 19Z" fill="url(#face)"/>
-  <path d="M4 7H20V17H4Z" fill="#fff3d9"/>
-  <path d="M1 9H23L21 21H3Z" fill="url(#face)" stroke="#bad4e6" stroke-width=".25"/>
-  <path d="M2 10H22L20.4 20H3.6Z" fill="none" stroke="#d5c4a0" stroke-width=".23" stroke-dasharray=".45 .35"/>
-  <path transform="translate(12 15) scale(.42) translate(-12 -12)" d="M10 8l4-4a4 4 0 0 1 6 6l-4 4M8 10l-4 4a4 4 0 0 0 6 6l4-4M8 16l8-8" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+  <title>folder-link</title>
+  <defs>
+    <linearGradient id="face" x2=".15" y2="1"><stop offset="0.00" stop-color="#6389a3"/><stop offset="0.33" stop-color="#295477"/><stop offset="0.67" stop-color="#1a3d5c"/><stop offset="1.00" stop-color="#112c47"/></linearGradient>
+    <linearGradient id="paper" x2=".15" y2="1"><stop offset="0.00" stop-color="#fff8df"/><stop offset="0.50" stop-color="#f6e6c4"/><stop offset="1.00" stop-color="#e2c592"/></linearGradient>
+  </defs>
+  <path d="M2 18V5Q2 3 4 3H9Q10 3 11 4L12 5H20Q22 5 22 7V18Z" fill="url(#face)" stroke="#112d44" stroke-width=".3"/>
+  <rect x="3.4" y="6.15" width="17.2" height="10" rx=".8" fill="url(#paper)"/>
+  <path d="M3 9V8.3Q3 7.4 4 7.4H20Q21 7.4 21 8.3V10" fill="url(#paper)" stroke="#aeaa95" stroke-width=".15"/>
+  <path d="M1 11Q.8 9 3 9H21Q23.2 9 23 11L22 19Q21.8 21 20 21H4Q2.2 21 2 19Z" fill="url(#face)" stroke="#112d44" stroke-width=".35"/>
+  <path d="M1.6 10.6Q1.6 9.45 3.3 9.45H20.7Q22.4 9.45 22.4 10.6" fill="none" stroke="white" opacity=".55" stroke-width=".3"/>
+  <path d="M2.2 10.1H21.8L20.9 19.1Q20.8 20 19.9 20H4.1Q3.2 20 3.1 19.1Z" fill="none" stroke="#f1cc86" stroke-width=".19" stroke-dasharray=".45 .44"/>
+  <path d="M3.1 8.8H20.9" stroke="#b99557" stroke-width=".45"/>
+  <g transform="translate(12 15) scale(.43) translate(-12 -12)" fill="none">
+    <path d="M10 8l4-4a4 4 0 0 1 6 6l-4 4M8 10l-4 4a4 4 0 0 0 6 6l4-4M8 16l8-8" stroke="#08254b" opacity=".45" stroke-width="2.8" transform="translate(0 .65)"/>
+    <path d="M10 8l4-4a4 4 0 0 1 6 6l-4 4M8 10l-4 4a4 4 0 0 0 6 6l4-4M8 16l8-8" stroke="#ffedc4" stroke-width="2.25"/>
+  </g>
 </svg>
