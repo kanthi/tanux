@@ -1,0 +1,106 @@
+#!/usr/bin/env bash
+# Boot and test a Tanux x86_64 ISO or installed disk in QEMU/KVM (UEFI).
+#
+#   ./scripts/x86/kvm-vm.sh          # new 30G disk, boot newest x86_64 ISO
+#                                    # (or TANUX_ISO=/path/to.iso)
+#   ./scripts/x86/kvm-vm.sh disk     # keep disk, boot installed system
+#   ./scripts/x86/kvm-vm.sh stop     # power off the running VM
+set -euo pipefail
+
+OUT="${TANUX_OUT:-$HOME/Workspace/KVM/tanux}"
+VM_DIR="$OUT/vm${TANUX_VM_SUFFIX:+-$TANUX_VM_SUFFIX}"
+DISK="$VM_DIR/tanux-test.qcow2"
+VARS="$VM_DIR/OVMF_VARS.fd"
+PIDFILE="$VM_DIR/qemu.pid"
+MODE="${1:-iso}"
+
+CPUS="${TANUX_VM_CPUS:-4}"
+RAM="${TANUX_VM_RAM:-4096}"
+DISK_SIZE="${TANUX_VM_DISK_SIZE:-30G}"
+VNC_PORT="${TANUX_VM_VNC_PORT:-}"
+
+OVMF_CODE=""
+for p in /usr/share/edk2/x64/OVMF_CODE.4m.fd /usr/share/OVMF/OVMF_CODE_4M.fd /usr/share/OVMF/OVMF_CODE.fd; do
+  [ -f "$p" ] && OVMF_CODE="$p" && break
+done
+OVMF_VARS_SRC=""
+for p in /usr/share/edk2/x64/OVMF_VARS.4m.fd /usr/share/OVMF/OVMF_VARS_4M.fd /usr/share/OVMF/OVMF_VARS.fd; do
+  [ -f "$p" ] && OVMF_VARS_SRC="$p" && break
+done
+
+if [ -z "$OVMF_CODE" ] || [ -z "$OVMF_VARS_SRC" ]; then
+  echo "Error: OVMF UEFI firmware not found (install edk2-ovmf)." >&2
+  exit 1
+fi
+
+stop_vm() {
+  if [ -f "$PIDFILE" ]; then
+    local pid
+    pid=$(cat "$PIDFILE")
+    if kill -0 "$pid" 2>/dev/null; then
+      kill "$pid" 2>/dev/null || true
+      sleep 1
+      kill -9 "$pid" 2>/dev/null || true
+    fi
+    rm -f "$PIDFILE"
+  fi
+}
+
+if [ "$MODE" = stop ]; then
+  stop_vm
+  echo "Stopped."
+  exit 0
+fi
+
+stop_vm
+
+EXTRA_ARGS=()
+if [ "$MODE" = iso ]; then
+  ISO="${TANUX_ISO:-$(ls -t "$OUT"/tanux-*x86_64*.iso "$OUT"/tanux-*.iso 2>/dev/null | head -1 || true)}"
+  if [ -z "$ISO" ] || [ ! -f "$ISO" ]; then
+    echo "Error: No Tanux ISO found in $OUT. Run ./scripts/x86/build-iso.sh first or set TANUX_ISO." >&2
+    exit 1
+  fi
+  rm -rf "$VM_DIR"
+  mkdir -p "$VM_DIR"
+  qemu-img create -f qcow2 "$DISK" "$DISK_SIZE" >/dev/null
+  cp "$OVMF_VARS_SRC" "$VARS"
+  EXTRA_ARGS+=(-drive "file=$ISO,media=cdrom,readonly=on")
+  echo "Booting ISO: $ISO"
+elif [ "$MODE" = disk ]; then
+  if [ ! -f "$DISK" ]; then
+    echo "Error: No existing disk at $DISK. Run '$0 iso' first." >&2
+    exit 1
+  fi
+  echo "Booting installed disk: $DISK"
+else
+  echo "usage: $0 [iso|disk|stop]" >&2
+  exit 1
+fi
+
+DISPLAY_ARGS=(-display gtk,gl=on -device virtio-vga-gl)
+if [ -n "$VNC_PORT" ]; then
+  VNC_NUM=$((VNC_PORT - 5900))
+  VNC_BIND="${TANUX_VM_VNC_BIND:-127.0.0.1}"
+  DISPLAY_ARGS=(-display none -vnc "${VNC_BIND}:${VNC_NUM}" -device VGA)
+fi
+
+qemu-system-x86_64 \
+  -enable-kvm \
+  -machine q35,accel=kvm \
+  -cpu host \
+  -smp "$CPUS" \
+  -m "$RAM" \
+  -drive "if=pflash,format=raw,readonly=on,file=$OVMF_CODE" \
+  -drive "if=pflash,format=raw,file=$VARS" \
+  -drive "file=$DISK,if=virtio,format=qcow2" \
+  -netdev user,id=net0 \
+  -device virtio-net-pci,netdev=net0 \
+  -device qemu-xhci \
+  -device usb-tablet \
+  "${DISPLAY_ARGS[@]}" \
+  "${EXTRA_ARGS[@]}" \
+  -pidfile "$PIDFILE" \
+  -daemonize
+
+echo "Started Tanux KVM VM (PID $(cat "$PIDFILE")). Stop with: $0 stop"

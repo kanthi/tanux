@@ -2,6 +2,7 @@
 """Generate Kickstarts and GRUB menus for Everything, Live Desktop, and Server ISOs."""
 
 import argparse
+import platform
 from pathlib import Path
 from editions import (
     EVERYTHING_EDITIONS,
@@ -43,8 +44,30 @@ plymouth-set-default-theme tanux || true
 """
 
 
-def render_live_ks(ed: Edition, tanux_repo_url: str) -> str:
-    pkgs = "\n".join(ed.packages)
+def detect_arch() -> str:
+    machine = platform.machine().lower()
+    if machine in ("arm64", "aarch64"):
+        return "aarch64"
+    if machine in ("x86_64", "amd64"):
+        return "x86_64"
+    return machine
+
+
+def live_packages_for_arch(packages: list[str], arch: str) -> list[str]:
+    if arch == "x86_64":
+        mapped = [
+            p.replace("grub2-efi-aa64", "grub2-efi-x64").replace("shim-aa64", "shim-x64")
+            for p in packages
+        ]
+        for extra in ("grub2-efi-x64-cdboot", "grub2-pc-modules"):
+            if extra not in mapped:
+                mapped.append(extra)
+        return mapped
+    return packages
+
+
+def render_live_ks(ed: Edition, tanux_repo_url: str, arch: str = "aarch64") -> str:
+    pkgs = "\n".join(live_packages_for_arch(ed.packages, arch))
     svcs = ",".join(ed.services_enable)
     return f"""# Generated Live Desktop Kickstart for {ed.title}
 lang en_US.UTF-8
@@ -105,6 +128,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--tanux-repo", default="file:///tmp/tanux-repo")
+    parser.add_argument("--arch", default=detect_arch())
     args = parser.parse_args()
 
     ks_everything = args.out / "ks" / "everything"
@@ -121,7 +145,7 @@ def main() -> None:
         (ks_server / f"{ed.id}.ks").write_text(render_netinstall_ks(ed))
 
     (ks_live / "tanux-live-kde.ks").write_text(
-        render_live_ks(LIVE_EDITION, args.tanux_repo)
+        render_live_ks(LIVE_EDITION, args.tanux_repo, args.arch)
     )
 
     (grub_dir / "grub-everything.cfg").write_text(

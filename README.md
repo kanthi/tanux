@@ -17,11 +17,11 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 | <img src="assets/tanux-logo.svg" alt="Tanux Aperture Logo" width="128" /> | <img src="assets/tanux-mark.svg" alt="Tanux Aperture Mark" width="64" /> |
 
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
-- **Desktops:** KDE Plasma (CX Modern icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
+- **Desktops:** KDE Plasma (CX Dimensional icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
 ### CX Dimensional
 
-Choose **CX Dimensional** in Plasma’s **System Settings → Colors & Themes → Icons**. The branding RPM includes [the theme](assets/icons/cx-dimensional/index.theme) alongside the default CX Modern.
+**CX Dimensional** is the default icon theme for KDE Plasma, the Live Desktop, and the x86_64 Everything boot menu. The branding RPM includes [the theme](assets/icons/cx-dimensional/index.theme) alongside CX Modern.
 
 The theme uses scalable SVGs with transparent backgrounds. Front-facing miniatures, leather folders and paper documents share the set with standalone symbols adapted from CX Modern. Missing names fall back to CX Modern, Breeze and hicolor.
 
@@ -54,7 +54,7 @@ Requires [OrbStack](https://orbstack.dev).
 | `scripts/` | Builder setup, RPM build, Kickstart validation, ISO build, and VM helper scripts |
 | `build/` | Generated Kickstarts, local RPM repo, and built ISOs (gitignored) |
 
-## CX Modern boot menu (x86_64)
+## CX Dimensional boot menu (x86_64)
 
 The x86_64 Everything builds in the ISO script and GitHub Actions use this menu automatically.
 To build it separately after preparing the RPM repository and Kickstarts, run
@@ -62,9 +62,9 @@ the following from the repository root inside a Fedora build environment
 with librsvg2-tools, xorriso and isomd5sum installed.
 
 ```sh
-./scripts/cx-boot.sh build/upstream/Fedora-Everything-netinst-x86_64-45.iso build/tanux-cx-modern.iso
+./scripts/cx-boot.sh build/upstream/Fedora-Everything-netinst-x86_64-45.iso build/tanux-cx-dimensional.iso
 ```
 
 This Everything installer waits for an edition selection. GRUB uses 48 px
-renders of the CX Modern SVGs. KDE Workstation uses the SVG theme directly
+renders of the CX Dimensional SVGs. KDE Workstation uses the SVG theme directly
 with the Sint layout.

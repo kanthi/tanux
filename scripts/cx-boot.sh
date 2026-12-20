@@ -17,7 +17,7 @@ mkdir -p "$dir/cx/icons"
 cp assets/grub/theme.txt "$dir/cx/"
 rsvg-convert -w 64 assets/tanux-logo.svg -o "$dir/cx/aperture.png"
 while read -r id icon; do
-  rsvg-convert -w 48 -h 48 "assets/icons/cx-modern/scalable/$icon.svg" -o "$dir/cx/icons/$id.png"
+  rsvg-convert -w 48 -h 48 "assets/icons/cx-dimensional/scalable/$icon.svg" -o "$dir/cx/icons/$id.png"
 done <<'ICONS'
 kde apps/system-file-manager
 kdekute apps/systemsettings

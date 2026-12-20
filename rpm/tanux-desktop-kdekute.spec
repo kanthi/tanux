@@ -12,7 +12,10 @@ Requires:       tanux-branding
 Requires:       plasma-desktop
 Requires:       plasma-nm
 Requires:       plasma-pa
+Requires:       libglvnd-gles
+Requires:       mesa-dri-drivers
 Requires:       sddm
+Requires:       sddm-wayland-plasma
 Requires:       konsole
 Requires:       dolphin
 

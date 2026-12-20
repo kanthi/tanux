@@ -80,7 +80,7 @@ var tasks = dock.addWidget("org.kde.plasma.icontasks");
 tasks.currentConfigGroup = ["General"];
 tasks.writeConfig("launchers", [
   "applications:org.kde.dolphin.desktop",
-  "applications:firefox.desktop",
+  "applications:org.mozilla.firefox.desktop",
   "applications:org.kde.konsole.desktop",
   "applications:org.kde.kate.desktop",
   "applications:org.kde.discover.desktop",
