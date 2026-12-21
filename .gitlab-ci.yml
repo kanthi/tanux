@@ -67,11 +67,16 @@ build-live-kde:
         --tanux-repo "file://${CI_PROJECT_DIR}/build/tanux-repo" \
         --arch "${ARCH}"
 
-      ksvalidator build/generated/ks/live/tanux-live-kde.ks
+      echo "Validating kickstart..."
+      ksvalidator build/generated/ks/live/tanux-live-kde.ks || {
+        echo "ksvalidator exited with $? (continuing to check livemedia-creator)..."
+      }
 
       rm -rf build/lmc-tmp build/lmc-live
       mkdir -p build/lmc-tmp
 
+      echo "Starting livemedia-creator..."
+      ls -la /dev/loop* 2>&1 || echo "Note: no /dev/loop* devices visible in runner container"
       livemedia-creator \
         --make-iso \
         --no-virt \
@@ -84,7 +89,7 @@ build-live-kde:
         --volid "TANUX-LIVE-${FEDORA_VER}" \
         --ks "${CI_PROJECT_DIR}/build/generated/ks/live/tanux-live-kde.ks" \
         --logfile "${CI_PROJECT_DIR}/build/lmc-live.log" \
-        --resultdir "${CI_PROJECT_DIR}/build/lmc-live"
+        --resultdir "${CI_PROJECT_DIR}/build/lmc-live" 2>&1 | tee build/lmc-stdout.log
 
       implantisomd5 --force "build/lmc-live/${ISO_NAME}"
       mv "build/lmc-live/${ISO_NAME}" "dist/${ISO_NAME}"

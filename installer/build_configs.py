@@ -86,7 +86,7 @@ url --mirrorlist="https://mirrors.fedoraproject.org/mirrorlist?repo=fedora-{FEDO
 repo --name="updates" --mirrorlist="https://mirrors.fedoraproject.org/mirrorlist?repo=updates-released-f{FEDORA_VERSION}&arch=$basearch"
 repo --name="tanux" --baseurl="{tanux_repo_url}"
 
-%packages --excludeWeakdeps
+%packages
 {pkgs}
 %end
 
