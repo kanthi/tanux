@@ -76,8 +76,9 @@ build-live-kde:
       mkdir -p build/lmc-tmp
 
       echo "Starting livemedia-creator..."
+      df -h
       ls -la /dev/loop* 2>&1 || echo "Note: no /dev/loop* devices visible in runner container"
-      livemedia-creator \
+      if ! livemedia-creator \
         --make-iso \
         --no-virt \
         --iso-only \
@@ -89,7 +90,19 @@ build-live-kde:
         --volid "TANUX-LIVE-${FEDORA_VER}" \
         --ks "${CI_PROJECT_DIR}/build/generated/ks/live/tanux-live-kde.ks" \
         --logfile "${CI_PROJECT_DIR}/build/lmc-live.log" \
-        --resultdir "${CI_PROJECT_DIR}/build/lmc-live" 2>&1 | tee build/lmc-stdout.log
+        --resultdir "${CI_PROJECT_DIR}/build/lmc-live" 2>&1 | tee build/lmc-stdout.log; then
+        echo "=== anaconda / packaging errors ===" >&2
+        for log in build/anaconda/packaging.log build/anaconda/anaconda.log build/anaconda/dnf.log build/anaconda/program.log /tmp/packaging.log /tmp/anaconda.log; do
+          if [ -f "$log" ]; then
+            echo "--- $log (matching errors) ---" >&2
+            grep -iE 'error|fail|conflict|cannot|traceback|exception|transaction|denied|no space|gpg|signature|digest|missing' "$log" | tail -n 50 >&2 || true
+            echo "--- $log (last 20 lines) ---" >&2
+            tail -n 20 "$log" >&2 || true
+          fi
+        done
+        df -h >&2
+        exit 1
+      fi
 
       implantisomd5 --force "build/lmc-live/${ISO_NAME}"
       mv "build/lmc-live/${ISO_NAME}" "dist/${ISO_NAME}"
