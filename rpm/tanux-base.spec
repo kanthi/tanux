@@ -28,10 +28,10 @@ Shared base layer installed on every Tanux Workstation and Server system:
 everyday CLI tools, zsh defaults, and zram swap configuration.
 
 %install
-mkdir -p %{buildroot}%{_datadir}/tanux
+mkdir -p %{buildroot}%{_sysconfdir}/skel
 mkdir -p %{buildroot}%{_sysconfdir}/systemd/zram-generator.conf.d
 
-cat > %{buildroot}%{_datadir}/tanux/zshrc <<'EOF'
+cat > %{buildroot}%{_sysconfdir}/skel/.zshrc <<'EOF'
 # Tanux default zsh configuration
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
@@ -53,11 +53,6 @@ zram-size = min(ram / 2, 8192)
 compression-algorithm = zstd
 EOF
 
-%posttrans
-if [ -d %{_sysconfdir}/skel ]; then
-  install -m 0644 %{_datadir}/tanux/zshrc %{_sysconfdir}/skel/.zshrc
-fi
-
 %files
-%{_datadir}/tanux/zshrc
+%config(noreplace) %{_sysconfdir}/skel/.zshrc
 %config(noreplace) %{_sysconfdir}/systemd/zram-generator.conf.d/50-tanux.conf
