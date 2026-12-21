@@ -1,0 +1,132 @@
+# Builds Tanux Live Desktop (KDE Plasma) ISO — and any other >1.5 GB image —
+# natively on GitLab and publishes it to the Generic Package Registry + Release.
+#
+# Features in the Live KDE ISO (configured in installer/build_configs.py & editions.py):
+# - Full Tanux Aperture Plymouth boot splash (with plymouth-plugin-script + initrd rebuild)
+# - Default dark theme (BreezeDark + org.kde.breezedark.desktop)
+# - CX Dimensional icon theme by default
+# - Tanux Sint Plasma desktop theme, arctic-aurora wallpaper, and Sint top bar + floating dock
+#
+# Trigger:
+# - Manual run from GitLab CI/CD -> Pipelines -> Run pipeline (or push a git tag).
+# - NOTE: `livemedia-creator --no-virt` requires a privileged Docker runner
+#   (loop mounts). Use a self-hosted privileged runner (e.g., on your lab VM)
+#   if GitLab SaaS shared runners block loop devices.
+
+workflow:
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "web"'
+    - if: '$CI_PIPELINE_SOURCE == "api"'
+    - if: '$CI_COMMIT_TAG'
+    - when: never
+
+stages:
+  - build
+  - release
+
+variables:
+  FEDORA_VER: "45"
+  FEDORA_IMAGE: "registry.fedoraproject.org/fedora:45"
+  ARCH: "x86_64"
+  LIVE_COMP: "zstd"
+  RELEASE_TAG: "latest"
+
+build-live-kde:
+  stage: build
+  image: $FEDORA_IMAGE
+  timeout: 2h
+  script:
+    - |
+      set -euo pipefail
+      TAG="${CI_COMMIT_TAG:-$RELEASE_TAG}"
+      ISO_NAME="tanux-live-kde-${TAG}-${ARCH}.iso"
+      echo "TAG=${TAG}" > release.env
+      echo "ISO_NAME=${ISO_NAME}" >> release.env
+
+      dnf -y install rpm-build createrepo_c lorax-lmc-novirt pykickstart \
+        policycoreutils librsvg2-tools isomd5sum python3 curl findutils tar gzip
+
+      mkdir -p build/tanux-repo build/sources build/generated dist \
+        ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
+
+      tar -czf build/sources/tanux-assets.tar.gz \
+        assets/tanux-logo.svg assets/tanux-mark.svg \
+        assets/plymouth assets/wallpapers assets/icons assets/plasma
+      tar -czf build/sources/tanux-layouts.tar.gz assets/layouts
+      tar -czf build/sources/tanux-hyprland.tar.gz assets/hyprland
+      cp build/sources/*.tar.gz ~/rpmbuild/SOURCES/
+
+      for spec in rpm/*.spec; do
+        rpmbuild -bb "$spec"
+      done
+      cp ~/rpmbuild/RPMS/noarch/*.rpm build/tanux-repo/
+      createrepo_c build/tanux-repo
+
+      python3 installer/build_configs.py \
+        --out build/generated \
+        --tanux-repo "file://${CI_PROJECT_DIR}/build/tanux-repo" \
+        --arch "${ARCH}"
+
+      ksvalidator build/generated/ks/live/tanux-live-kde.ks
+
+      rm -rf build/lmc-tmp build/lmc-live
+      mkdir -p build/lmc-tmp
+
+      livemedia-creator \
+        --make-iso \
+        --no-virt \
+        --iso-only \
+        --compression "${LIVE_COMP}" \
+        --tmp "${CI_PROJECT_DIR}/build/lmc-tmp" \
+        --iso-name "${ISO_NAME}" \
+        --project "Tanux" \
+        --releasever "${FEDORA_VER}" \
+        --volid "TANUX-LIVE-${FEDORA_VER}" \
+        --ks "${CI_PROJECT_DIR}/build/generated/ks/live/tanux-live-kde.ks" \
+        --logfile "${CI_PROJECT_DIR}/build/lmc-live.log" \
+        --resultdir "${CI_PROJECT_DIR}/build/lmc-live"
+
+      implantisomd5 --force "build/lmc-live/${ISO_NAME}"
+      mv "build/lmc-live/${ISO_NAME}" "dist/${ISO_NAME}"
+      (cd dist && sha256sum "${ISO_NAME}" > "${ISO_NAME}.sha256")
+      ls -lh dist/
+
+      # Upload directly to GitLab Generic Package Registry (5 GB/file limit)
+      PKG_BASE="${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/tanux-iso/${TAG}"
+      for f in "dist/${ISO_NAME}" "dist/${ISO_NAME}.sha256"; do
+        fname="$(basename "$f")"
+        echo "Uploading ${fname} to Generic Package Registry..."
+        curl --fail --show-error \
+          --header "JOB-TOKEN: ${CI_JOB_TOKEN}" \
+          --upload-file "$f" \
+          "${PKG_BASE}/${fname}"
+      done
+  artifacts:
+    reports:
+      dotenv: release.env
+    paths:
+      - build/lmc-live.log
+    when: always
+    expire_in: 1 week
+
+publish-release:
+  stage: release
+  image: registry.gitlab.com/gitlab-org/release-cli:latest
+  needs:
+    - job: build-live-kde
+      artifacts: true
+  script:
+    - |
+      set -euo pipefail
+      PKG_BASE="${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/tanux-iso/${TAG}"
+      if [ "${TAG}" = "latest" ]; then
+        NAME="Tanux Live Desktop (Latest)"
+      else
+        NAME="Tanux ${TAG}"
+      fi
+      release-cli create \
+        --name "${NAME}" \
+        --tag-name "${TAG}" \
+        --description "Tanux Live Desktop KDE Plasma ISO with full Tanux Aperture Plymouth splash, BreezeDark default theme, CX Dimensional icons, and Sint layout." \
+        --assets-link "{\"name\":\"${ISO_NAME}\",\"url\":\"${PKG_BASE}/${ISO_NAME}\",\"link_type\":\"package\"}" \
+        --assets-link "{\"name\":\"${ISO_NAME}.sha256\",\"url\":\"${PKG_BASE}/${ISO_NAME}.sha256\",\"link_type\":\"other\"}"

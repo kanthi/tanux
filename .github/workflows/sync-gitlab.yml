@@ -1,0 +1,36 @@
+# Mirrors pushes to `main` and tags from GitHub (source of truth) to GitLab.
+# Requires repository secret `GITLAB_TOKEN` (a GitLab PAT with `write_repository` scope).
+name: Sync to GitLab
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "*"
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    name: Push mirror to gitlab.com/kanthi/tanux
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full history and tags
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          if [ -z "${GITLAB_TOKEN}" ]; then
+            echo "::warning::GITLAB_TOKEN secret is not set; skipping GitLab mirror push. Add a GitLab PAT with write_repository scope as GITLAB_TOKEN in GitHub repo secrets."
+            exit 0
+          fi
+
+          git remote add gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/kanthi/tanux.git" || \
+            git remote set-url gitlab "https://oauth2:${GITLAB_TOKEN}@gitlab.com/kanthi/tanux.git"
+
+          git push --force gitlab "HEAD:refs/heads/main"
+          git push --force gitlab --tags

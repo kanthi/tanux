@@ -92,13 +92,88 @@ repo --name="tanux" --baseurl="{tanux_repo_url}"
 
 %post --log=/root/tanux-live-post.log
 systemctl set-default graphical.target
-plymouth-set-default-theme tanux || true
-mkdir -p /etc/sddm.conf.d
+
+# Complete Tanux Aperture Plymouth boot splash
+plymouth-set-default-theme -R tanux || plymouth-set-default-theme tanux || true
+
+# System-wide dark theme, CX Dimensional icons, and Tanux Sint Plasma theme
+mkdir -p /etc/xdg /etc/xdg/autostart /usr/local/bin /etc/sddm.conf.d
+cat > /etc/xdg/kdeglobals <<'EOF'
+[General]
+ColorScheme=BreezeDark
+TerminalApplication=konsole
+
+[Icons]
+Theme=cx-dimensional
+
+[KDE]
+LookAndFeelPackage=org.kde.breezedark.desktop
+widgetStyle=Breeze
+EOF
+
+cat > /etc/xdg/plasmarc <<'EOF'
+[Theme]
+name=tanix-sint
+EOF
+
 cat > /etc/sddm.conf.d/autologin.conf <<'EOF'
 [Autologin]
 User=liveuser
 Session=plasma
 EOF
+
+cat > /etc/sddm.conf.d/tanux-theme.conf <<'EOF'
+[Theme]
+Current=breeze
+EOF
+
+# First-login Live Plasma setup: dark scheme, CX Dimensional icons, Sint layout, wallpaper
+cat > /usr/local/bin/tanux-live-setup <<'EOF'
+#!/usr/bin/env bash
+set -euo pipefail
+stamp="${{XDG_STATE_HOME:-$HOME/.local/state}}/tanux/live-setup-done"
+[ -e "$stamp" ] && exit 0
+
+for _ in $(seq 1 30); do
+  sleep 2
+  if command -v plasma-apply-colorscheme >/dev/null 2>&1; then
+    plasma-apply-colorscheme BreezeDark || true
+  fi
+  if command -v plasma-apply-desktoptheme >/dev/null 2>&1; then
+    plasma-apply-desktoptheme tanix-sint || true
+  fi
+  if [ -x /usr/libexec/plasma-changeicons ]; then
+    /usr/libexec/plasma-changeicons cx-dimensional || true
+  fi
+  if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg >/dev/null 2>&1; then
+    if [ -r /usr/share/tanux/layouts/sint-layout.js ]; then
+      busctl --user call org.kde.plasmashell /PlasmaShell \
+        org.kde.PlasmaShell evaluateScript s "$(cat /usr/share/tanux/layouts/sint-layout.js)" || true
+    fi
+    plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg || true
+    mkdir -p "$(dirname "$stamp")"
+    touch "$stamp"
+    exit 0
+  fi
+done
+exit 0
+EOF
+chmod 0755 /usr/local/bin/tanux-live-setup
+
+cat > /etc/xdg/autostart/tanux-live-setup.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=Tanux Live Desktop Setup
+Exec=/usr/local/bin/tanux-live-setup
+OnlyShowIn=KDE;
+NoDisplay=true
+X-KDE-autostart-phase=2
+EOF
+
+# Mark Tanux identity in /etc/tanux-release without breaking Fedora DNF $releasever
+if [ -r /usr/share/tanux/release ]; then
+  cp /usr/share/tanux/release /etc/tanux-release
+fi
 %end
 """
 

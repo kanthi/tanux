@@ -1,9 +1,11 @@
 # Builds Tanux Everything and Server ISOs natively on GitHub Actions
-# (aarch64 + x86_64) inside a Fedora container and publishes them to GitHub Releases.
+# (aarch64 + x86_64) inside a Fedora container.
 #
 # - Triggered manually only (`workflow_dispatch` via the Actions tab or `gh workflow run`).
-# - Everything and Server netinst ISOs (< 2 GB) are uploaded as single `.iso` files.
-# - Any ISO exceeding 2000 MiB is automatically split into 1900 MiB `.part-*` chunks.
+# - ISOs <= 1.5 GB (1500 MiB) are published to GitHub Releases.
+# - ISOs > 1.5 GB are uploaded to the GitLab Generic Package Registry + Release
+#   (requires `GITLAB_TOKEN` secret with `api` scope).
+# - The Live KDE ISO (> 1.5 GB) is built natively on GitLab CI (`.gitlab-ci.yml`).
 name: Build & Release ISOs
 
 on:
@@ -128,17 +130,22 @@ jobs:
 
           ISO_NAME="tanux-${EDITION}-${TAG}-${ARCH}.iso"
           (cd dist && sha256sum "${ISO_NAME}" > "${ISO_NAME}.sha256")
-          ls -lh "dist/${ISO_NAME}"
-
-          SIZE_BYTES=$(stat -c%s "dist/${ISO_NAME}")
-          MAX_BYTES=$((2000 * 1024 * 1024))
-          if [ "$SIZE_BYTES" -gt "$MAX_BYTES" ]; then
-            echo "ISO exceeds 2 GB; splitting into 1900 MiB parts..."
-            (cd dist && split -b 1900M "${ISO_NAME}" "${ISO_NAME}.part-" && rm -f "${ISO_NAME}")
-          fi
           ls -lh dist/
 
-      - name: Publish to GitHub Release
+          SIZE_BYTES=$(stat -c%s "dist/${ISO_NAME}")
+          THRESHOLD_BYTES=$((1500 * 1024 * 1024))
+          if [ "$SIZE_BYTES" -gt "$THRESHOLD_BYTES" ]; then
+            echo "target=gitlab" >> "$GITHUB_OUTPUT"
+            echo "ISO is > 1.5 GB (${SIZE_BYTES} bytes); routing release to GitLab."
+          else
+            echo "target=github" >> "$GITHUB_OUTPUT"
+            echo "ISO is <= 1.5 GB (${SIZE_BYTES} bytes); routing release to GitHub."
+          fi
+          echo "iso_name=${ISO_NAME}" >> "$GITHUB_OUTPUT"
+        id: check_size
+
+      - name: Publish to GitHub Release (<= 1.5 GB)
+        if: steps.check_size.outputs.target == 'github'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -152,10 +159,12 @@ jobs:
           fi
 
           NOTES=$(cat <<'EOF'
-          ## Tanux ISOs
+          ## Tanux ISOs (<= 1.5 GB)
 
-          - **Tanux Everything** (`tanux-everything-*`): Netinstall ISO with embedded `/tanux-repo` for KDE Plasma (Sint/Kiwi), KDEKute (Skue), Hyprland, Security Edition, and Server roles.
+          - **Tanux Everything** (`tanux-everything-*`): Netinstall ISO with embedded `/tanux-repo` for KDE Plasma (CX Dimensional / Sint / Kiwi), KDEKute (Skue), Hyprland, Security Edition, and Server roles.
           - **Tanux Server** (`tanux-server-*`): Text-only server installer ISO.
+
+          Larger images (> 1.5 GB, such as the Live KDE Desktop ISO) are published on GitLab: https://gitlab.com/kanthi/tanux/-/releases
           EOF
           )
 
@@ -164,3 +173,43 @@ jobs:
           fi
 
           gh release upload "$TAG" dist/* --clobber
+
+      - name: Publish to GitLab Generic Package Registry & Release (> 1.5 GB)
+        if: steps.check_size.outputs.target == 'gitlab'
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_PROJECT: "kanthi%2Ftanux"
+          TAG: ${{ inputs.tag || 'latest' }}
+          ISO_NAME: ${{ steps.check_size.outputs.iso_name }}
+        run: |
+          if [ -z "${GITLAB_TOKEN}" ]; then
+            echo "::error::ISO exceeds 1.5 GB and requires GITLAB_TOKEN (with api scope) to publish to GitLab."
+            exit 1
+          fi
+
+          PKG_BASE="https://gitlab.com/api/v4/projects/${GITLAB_PROJECT}/packages/generic/tanux-iso/${TAG}"
+          for f in "dist/${ISO_NAME}" "dist/${ISO_NAME}.sha256"; do
+            fname="$(basename "$f")"
+            echo "Uploading ${fname} to GitLab Generic Package Registry..."
+            curl --fail --show-error \
+              --header "PRIVATE-TOKEN: ${GITLAB_TOKEN}" \
+              --upload-file "$f" \
+              "${PKG_BASE}/${fname}"
+          done
+
+          REL_API="https://gitlab.com/api/v4/projects/${GITLAB_PROJECT}/releases"
+          if ! curl --fail --silent --header "PRIVATE-TOKEN: ${GITLAB_TOKEN}" "${REL_API}/${TAG}" >/dev/null 2>&1; then
+            curl --fail --show-error --request POST \
+              --header "PRIVATE-TOKEN: ${GITLAB_TOKEN}" \
+              --header "Content-Type: application/json" \
+              --data "{\"name\":\"Tanux ${TAG}\",\"tag_name\":\"${TAG}\",\"ref\":\"main\",\"description\":\"Tanux ISOs (> 1.5 GB) hosted via GitLab Generic Package Registry.\"}" \
+              "${REL_API}"
+          fi
+
+          for fname in "${ISO_NAME}" "${ISO_NAME}.sha256"; do
+            curl --fail --show-error --request POST \
+              --header "PRIVATE-TOKEN: ${GITLAB_TOKEN}" \
+              --header "Content-Type: application/json" \
+              --data "{\"name\":\"${fname}\",\"url\":\"${PKG_BASE}/${fname}\",\"link_type\":\"package\"}" \
+              "${REL_API}/${TAG}/assets/links" || true
+          done
