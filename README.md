@@ -68,3 +68,23 @@ with librsvg2-tools, xorriso and isomd5sum installed.
 This Everything installer waits for an edition selection. GRUB uses 48 px
 renders of the CX Dimensional SVGs. KDE Workstation uses the SVG theme directly
 with the Sint layout.
+
+## CI, Mirroring & Releases
+
+GitHub (`github.com/kanthi/tanux`) is the source of truth; GitLab (`gitlab.com/kanthi/tanux`) acts as the mirror and hosts ISOs larger than **1.5 GB** via the Generic Package Registry (5 GB single-file limit, no `.part-*` splitting).
+
+| Artifact | Size | Built On | Published To |
+| --- | --- | --- | --- |
+| Everything & Server netinst ISOs | ≤ 1.5 GB | GitHub Actions (`.github/workflows/build-iso.yml`) | GitHub Releases |
+| Any ISO exceeding 1.5 GB (e.g., Live KDE) | > 1.5 GB | GitLab CI (`.gitlab-ci.yml`) or routed from GitHub Actions | [GitLab Releases](https://gitlab.com/kanthi/tanux/-/releases) (Generic Package Registry) |
+
+### Mirroring & Auth
+- `.github/workflows/sync-gitlab.yml` mirrors pushes to `main` and all tags from GitHub to GitLab using the `GITLAB_TOKEN` GitHub Actions secret.
+- `GITLAB_TOKEN` is a **Project Access Token** scoped to `kanthi/tanux` (`Maintainer` role, `api` and `write_repository` scopes).
+- GitLab's `main` branch protection has `allow_force_push: false`. Fast-forward pushes mirror normally; if `main` is ever force-pushed or rebased on GitHub, enable **Allow force push** in GitLab [Protected Branches settings](https://gitlab.com/kanthi/tanux/-/settings/repository#js-protected-branches-settings).
+
+### Live KDE ISO on GitLab CI
+- `.gitlab-ci.yml` runs manually (`web`/`api`) or on git tags to avoid burning CI minutes on code mirrors.
+- The Live KDE ISO includes the full Tanux rebrand: Aperture Plymouth splash (`plymouth-plugin-script` + initrd rebuild), `BreezeDark` default theme, `cx-dimensional` icons, `tanix-sint` Plasma desktop theme, `arctic-aurora.jpg` wallpaper, and the Sint top bar + floating dock.
+- `livemedia-creator --no-virt` requires loop-device access (privileged Docker runner). If GitLab shared runners block loop mounts, attach a privileged self-hosted runner (e.g., on `ubulabs`) in [CI/CD Runner settings](https://gitlab.com/kanthi/tanux/-/settings/ci_cd#js-runners-settings).
+- Trigger builds at [GitLab Pipelines](https://gitlab.com/kanthi/tanux/-/pipelines/new).
