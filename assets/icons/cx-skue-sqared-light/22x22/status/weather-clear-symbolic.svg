@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" stroke-linejoin="round" stroke-linecap="round">
+  <title>weather-clear</title>
+  <style id="current-color-scheme">.ColorScheme-Text { color: #292d36; }</style>
+<g transform="translate(3 3) scale(0.6666667)">
+  <path class="ColorScheme-Text" d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1" fill="none" stroke="currentColor" stroke-width="2"/>
+</g>
+</svg>

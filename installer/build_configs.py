@@ -96,24 +96,24 @@ systemctl set-default graphical.target
 # Complete Tanux Aperture Plymouth boot splash
 plymouth-set-default-theme -R tanux || plymouth-set-default-theme tanux || true
 
-# System-wide dark theme, CX Dimensional icons, and Tanux Sint Plasma theme
+# System-wide dark theme, CX-Skeu Squared icons, and CX-Skeu Plasma theme
 mkdir -p /etc/xdg /etc/xdg/autostart /usr/local/bin /etc/sddm.conf.d
 cat > /etc/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=BreezeDark
+ColorScheme=CXSkeuDark
 TerminalApplication=konsole
 
 [Icons]
-Theme=cx-dimensional
+Theme=cx-skue-sqared-dark
 
 [KDE]
-LookAndFeelPackage=org.kde.breezedark.desktop
+LookAndFeelPackage=org.tanux.cx-skue-sqared-dark
 widgetStyle=Breeze
 EOF
 
 cat > /etc/xdg/plasmarc <<'EOF'
 [Theme]
-name=tanix-sint
+name=cx-skeu-dark
 EOF
 
 cat > /etc/sddm.conf.d/autologin.conf <<'EOF'
@@ -127,7 +127,7 @@ cat > /etc/sddm.conf.d/tanux-theme.conf <<'EOF'
 Current=breeze
 EOF
 
-# First-login Live Plasma setup: dark scheme, CX Dimensional icons, Sint layout, wallpaper
+# First-login Live Plasma setup: dark scheme, CX-Skeu Squared icons, Sint layout, wallpaper
 cat > /usr/local/bin/tanux-live-setup <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
@@ -137,13 +137,13 @@ stamp="${{XDG_STATE_HOME:-$HOME/.local/state}}/tanux/live-setup-done"
 for _ in $(seq 1 30); do
   sleep 2
   if command -v plasma-apply-colorscheme >/dev/null 2>&1; then
-    plasma-apply-colorscheme BreezeDark || true
+    plasma-apply-colorscheme CXSkeuDark || true
   fi
   if command -v plasma-apply-desktoptheme >/dev/null 2>&1; then
-    plasma-apply-desktoptheme tanix-sint || true
+    plasma-apply-desktoptheme cx-skeu-dark || true
   fi
   if [ -x /usr/libexec/plasma-changeicons ]; then
-    /usr/libexec/plasma-changeicons cx-dimensional || true
+    /usr/libexec/plasma-changeicons cx-skue-sqared-dark || true
   fi
   if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg >/dev/null 2>&1; then
     if [ -r /usr/share/tanux/layouts/sint-layout.js ]; then

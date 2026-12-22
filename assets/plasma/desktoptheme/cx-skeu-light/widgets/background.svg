@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">
+  <g opacity=".96" fill="#EEF1F6">
+    <rect id="center" x="5" y="5" width="20" height="20"/>
+    <g id="top"><rect x="5" y="2" width="20" height="3"/><path d="M5 2.5h20" stroke="#FFFFFF"/></g>
+    <g id="bottom"><rect x="5" y="25" width="20" height="3"/><path d="M5 27.5h20" stroke="#BAC4D2"/></g>
+    <g id="left"><rect x="2" y="5" width="3" height="20"/><path d="M2.5 5v20" stroke="#BAC4D2"/></g>
+    <g id="right"><rect x="25" y="5" width="3" height="20"/><path d="M27.5 5v20" stroke="#BAC4D2"/></g>
+    <g id="topleft"><path d="M2 5A3 3 0 0 1 5 2v3Z"/><path d="M2.5 5A2.5 2.5 0 0 1 5 2.5" fill="none" stroke="#BAC4D2"/></g>
+    <g id="topright"><path d="M25 2A3 3 0 0 1 28 5h-3Z"/><path d="M25 2.5A2.5 2.5 0 0 1 27.5 5" fill="none" stroke="#BAC4D2"/></g>
+    <g id="bottomleft"><path d="M5 28A3 3 0 0 1 2 25h3Z"/><path d="M2.5 25A2.5 2.5 0 0 0 5 27.5" fill="none" stroke="#BAC4D2"/></g>
+    <g id="bottomright"><path d="M28 25A3 3 0 0 1 25 28v-3Z"/><path d="M27.5 25A2.5 2.5 0 0 1 25 27.5" fill="none" stroke="#BAC4D2"/></g>
+  </g>
+  <rect opacity="0" id="hint-top-margin" x="5" y="2" width="2" height="4"/>
+  <rect opacity="0" id="hint-bottom-margin" x="5" y="24" width="2" height="4"/>
+  <rect opacity="0" id="hint-left-margin" x="2" y="5" width="5" height="2"/>
+  <rect opacity="0" id="hint-right-margin" x="23" y="5" width="5" height="2"/>
+</svg>

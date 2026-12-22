@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linejoin="round" stroke-linecap="round">
+<title>display-brightness</title>
+<style id="current-color-scheme">.ColorScheme-Text { color: #eef3fa; }</style>
+<g transform="translate(2 2) scale(0.5000000)">
+<g class="ColorScheme-Text" color="#eef3fa" fill="currentColor">
+<path d="M5 12H19A7 7 0 0 1 5 12" opacity="0.35"/><path d="M5 12a7 7 0 0 1 14 0" stroke="currentColor" fill="none" stroke-width="2" opacity="0.55"/><path d="M12 2V5M2 12H5M19 12H22M5 5L7 7M17 7L19 5" stroke="currentColor" fill="none" stroke-width="2" opacity="1"/></g>
+</g>
+</svg>

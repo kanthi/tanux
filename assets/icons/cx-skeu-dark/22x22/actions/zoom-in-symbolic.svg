@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" stroke-linejoin="round" stroke-linecap="round">
+  <title>zoom-in</title>
+  <style id="current-color-scheme">.ColorScheme-Text { color: #eef3fa; }</style>
+<g transform="translate(3 3) scale(0.6666667)">
+  <path class="ColorScheme-Text" d="M15 9a6 6 0 1 1-12 0 6 6 0 1 1 12 0M14 14l8 8M6 9h6M9 6v6" fill="none" stroke="currentColor" stroke-width="2"/>
+</g>
+</svg>

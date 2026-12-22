@@ -1,0 +1,88 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6 -6 112 112" stroke-linejoin="round" stroke-linecap="round">
+<title>audio-input-microphone-app</title>
+<defs>
+<linearGradient id="case" x2=".18" y2="1"><stop offset="0.000" stop-color="#41434b" stop-opacity="1.000"/><stop offset="0.500" stop-color="#1b1c22" stop-opacity="1.000"/><stop offset="1.000" stop-color="#08090e" stop-opacity="1.000"/></linearGradient>
+<linearGradient id="rim" x2=".7" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="0.933"/><stop offset="0.333" stop-color="#ffffff" stop-opacity="0.133"/><stop offset="0.667" stop-color="#000927" stop-opacity="0.267"/><stop offset="1.000" stop-color="#ffffff" stop-opacity="0.533"/></linearGradient>
+<radialGradient id="shine" cx=".16" cy="0" r=".73"><stop offset="0.000" stop-color="#ffffff" stop-opacity="0.659"/><stop offset="0.500" stop-color="#ffffff" stop-opacity="0.110"/><stop offset="1.000" stop-color="#ffffff" stop-opacity="0.000"/></radialGradient>
+<radialGradient id="glint" cx=".65" cy="1.14" r=".46"><stop offset="0.000" stop-color="#caffff" stop-opacity="0.522"/><stop offset="1.000" stop-color="#73baff" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="ivory" x2=".18" y2="1"><stop offset="0.000" stop-color="#fffdf8" stop-opacity="1.000"/><stop offset="0.500" stop-color="#ece7dd" stop-opacity="1.000"/><stop offset="1.000" stop-color="#d1c9bd" stop-opacity="1.000"/></linearGradient>
+<linearGradient id="black" x2=".18" y2="1"><stop offset="0.000" stop-color="#41434b" stop-opacity="1.000"/><stop offset="0.500" stop-color="#1b1c22" stop-opacity="1.000"/><stop offset="1.000" stop-color="#08090e" stop-opacity="1.000"/></linearGradient>
+<linearGradient id="metal" x2=".18" y2="1"><stop offset="0.000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.333" stop-color="#dedfe5" stop-opacity="1.000"/><stop offset="0.667" stop-color="#a0a6b1" stop-opacity="1.000"/><stop offset="1.000" stop-color="#696e7a" stop-opacity="1.000"/></linearGradient>
+<linearGradient id="red" x2=".18" y2="1"><stop offset="0.000" stop-color="#ff9173" stop-opacity="1.000"/><stop offset="0.500" stop-color="#f13f35" stop-opacity="1.000"/><stop offset="1.000" stop-color="#b01326" stop-opacity="1.000"/></linearGradient>
+<linearGradient id="bevel" x2=".63" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.18" stop-color="#ffffff" stop-opacity="0.612"/><stop offset="0.42" stop-color="#a3b4d9" stop-opacity="0.251"/><stop offset="0.69" stop-color="#132542" stop-opacity="0.267"/><stop offset="0.9" stop-color="#040a24" stop-opacity="0.565"/><stop offset="1" stop-color="#b1d4ff" stop-opacity="0.600"/></linearGradient>
+<linearGradient id="studio" x2=".34" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.600"/><stop offset="0.17" stop-color="#ffffff" stop-opacity="0.141"/><stop offset="0.46" stop-color="#ffffff" stop-opacity="0.000"/><stop offset="0.8" stop-color="#06182c" stop-opacity="0.063"/><stop offset="1" stop-color="#060f27" stop-opacity="0.231"/></linearGradient>
+<linearGradient id="chrome" x2=".68" y2="1"><stop offset="0" stop-color="#fcffff" stop-opacity="1.000"/><stop offset="0.13" stop-color="#aab0be" stop-opacity="1.000"/><stop offset="0.32" stop-color="#fbfcff" stop-opacity="1.000"/><stop offset="0.53" stop-color="#868d9a" stop-opacity="1.000"/><stop offset="0.74" stop-color="#4b515e" stop-opacity="1.000"/><stop offset="0.9" stop-color="#acb8ca" stop-opacity="1.000"/><stop offset="1" stop-color="#dfefff" stop-opacity="1.000"/></linearGradient>
+<radialGradient id="occlusion" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#060c26" stop-opacity="0.816"/><stop offset="0.65" stop-color="#050820" stop-opacity="0.584"/><stop offset="1" stop-color="#040918" stop-opacity="0.000"/></radialGradient>
+<path id="profile" d="M17.75 6.25Q18.5 6 19.5 6Q20.5 6 21.5 6Q22.5 6 23.5 6Q24.5 6 25.5 6Q26.5 6 27.5 6Q28.5 6 29.5 6Q30.5 6 31.5 6Q32.5 6 33.5 6Q34.5 6 35.5 6Q36.5 6 37.5 6Q38.5 6 39.5 6Q40.5 6 41.5 6Q42.5 6 43.5 6Q44.5 6 45.5 6Q46.5 6 47.5 6Q48.5 6 49.5 6Q50.5 6 51.5 6Q52.5 6 53.5 6Q54.5 6 55.5 6Q56.5 6 57.5 6Q58.5 6 59.5 6Q60.5 6 61.5 6Q62.5 6 63.5 6Q64.5 6 65.5 6Q66.5 6 67.5 6Q68.5 6 69.5 6Q70.5 6 71.5 6Q72.5 6 73.5 6Q74.5 6 75.5 6Q76.5 6 77.5 6Q78.5 6 79.5 6Q80.5 6 81.25 6.25Q82 6.5 82.75 6.75Q83.5 7 84.25 7.25Q85 7.5 85.75 7.75Q86.5 8 87 8.5Q87.5 9 88.25 9.25Q89 9.5 89.5 10Q90 10.5 90.5 11Q91 11.5 91.25 12.25Q91.5 13 92 13.5Q92.5 14 92.75 14.75Q93 15.5 93.25 16.25Q93.5 17 93.75 17.75Q94 18.5 94 19.5Q94 20.5 94 21.5Q94 22.5 94 23.5Q94 24.5 94 25.5Q94 26.5 94 27.5Q94 28.5 94 29.5Q94 30.5 94 31.5Q94 32.5 94 33.5Q94 34.5 94 35.5Q94 36.5 94 37.5Q94 38.5 94 39.5Q94 40.5 94 41.5Q94 42.5 94 43.5Q94 44.5 94 45.5Q94 46.5 94 47.5Q94 48.5 94 49.5Q94 50.5 94 51.5Q94 52.5 94 53.5Q94 54.5 94 55.5Q94 56.5 94 57.5Q94 58.5 94 59.5Q94 60.5 94 61.5Q94 62.5 94 63.5Q94 64.5 94 65.5Q94 66.5 94 67.5Q94 68.5 94 69.5Q94 70.5 94 71.5Q94 72.5 94 73.5Q94 74.5 94 75.5Q94 76.5 94 77.5Q94 78.5 94 79.5Q94 80.5 93.75 81.25Q93.5 82 93.25 82.75Q93 83.5 92.75 84.25Q92.5 85 92.25 85.75Q92 86.5 91.5 87Q91 87.5 90.75 88.25Q90.5 89 90 89.5Q89.5 90 89 90.5Q88.5 91 87.75 91.25Q87 91.5 86.5 92Q86 92.5 85.25 92.75Q84.5 93 83.75 93.25Q83 93.5 82.25 93.75Q81.5 94 80.5 94Q79.5 94 78.5 94Q77.5 94 76.5 94Q75.5 94 74.5 94Q73.5 94 72.5 94Q71.5 94 70.5 94Q69.5 94 68.5 94Q67.5 94 66.5 94Q65.5 94 64.5 94Q63.5 94 62.5 94Q61.5 94 60.5 94Q59.5 94 58.5 94Q57.5 94 56.5 94Q55.5 94 54.5 94Q53.5 94 52.5 94Q51.5 94 50.5 94Q49.5 94 48.5 94Q47.5 94 46.5 94Q45.5 94 44.5 94Q43.5 94 42.5 94Q41.5 94 40.5 94Q39.5 94 38.5 94Q37.5 94 36.5 94Q35.5 94 34.5 94Q33.5 94 32.5 94Q31.5 94 30.5 94Q29.5 94 28.5 94Q27.5 94 26.5 94Q25.5 94 24.5 94Q23.5 94 22.5 94Q21.5 94 20.5 94Q19.5 94 18.75 93.75Q18 93.5 17.25 93.25Q16.5 93 15.75 92.75Q15 92.5 14.25 92.25Q13.5 92 13 91.5Q12.5 91 11.75 90.75Q11 90.5 10.5 90Q10 89.5 9.5 89Q9 88.5 8.75 87.75Q8.5 87 8 86.5Q7.5 86 7.25 85.25Q7 84.5 6.75 83.75Q6.5 83 6.25 82.25Q6 81.5 6 80.5Q6 79.5 6 78.5Q6 77.5 6 76.5Q6 75.5 6 74.5Q6 73.5 6 72.5Q6 71.5 6 70.5Q6 69.5 6 68.5Q6 67.5 6 66.5Q6 65.5 6 64.5Q6 63.5 6 62.5Q6 61.5 6 60.5Q6 59.5 6 58.5Q6 57.5 6 56.5Q6 55.5 6 54.5Q6 53.5 6 52.5Q6 51.5 6 50.5Q6 49.5 6 48.5Q6 47.5 6 46.5Q6 45.5 6 44.5Q6 43.5 6 42.5Q6 41.5 6 40.5Q6 39.5 6 38.5Q6 37.5 6 36.5Q6 35.5 6 34.5Q6 33.5 6 32.5Q6 31.5 6 30.5Q6 29.5 6 28.5Q6 27.5 6 26.5Q6 25.5 6 24.5Q6 23.5 6 22.5Q6 21.5 6 20.5Q6 19.5 6.25 18.75Q6.5 18 6.75 17.25Q7 16.5 7.25 15.75Q7.5 15 7.75 14.25Q8 13.5 8.5 13Q9 12.5 9.25 11.75Q9.5 11 10 10.5Q10.5 10 11 9.5Q11.5 9 12.25 8.75Q13 8.5 13.5 8Q14 7.5 14.75 7.25Q15.5 7 16.25 6.75Q17 6.5 17.75 6.25Z"/>
+</defs>
+<g transform="translate(50 49.5) scale(.977) translate(-50 -50)">
+<use xlink:href="#profile" transform="translate(0.29 1.05)" stroke="#03091c" stroke-width="1" opacity="0.14" fill="#03091c"/>
+<use xlink:href="#profile" transform="translate(0.17 0.6)" stroke="#03091c" stroke-width="0.6" opacity="0.15" fill="#03091c"/>
+
+<rect x="6" y="6" width="88" height="88" rx="15" fill="url(#black)" />
+<rect x="10" y="10" width="80" height="79" rx="11" fill="url(#metal)" />
+<rect x="15" y="16" width="70" height="39" rx="7" fill="url(#black)" />
+<rect x="20" y="20" width="60" height="9" rx="2" fill="url(#ivory)" />
+<rect x="43" y="37" width="14" height="7" rx="1" fill="#7e492e" />
+<circle cx="33" cy="41" r="7" fill="url(#metal)" />
+<circle cx="33" cy="41" r="4" fill="url(#black)" />
+<path d="M33 36v4" fill="none" stroke="#e6dfca" stroke-width="1.6" transform="rotate(0.0 33 41)"/>
+<path d="M33 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(60.0 33 41)"/>
+<path d="M33 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(120.0 33 41)"/>
+<path d="M33 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(180.0 33 41)"/>
+<path d="M33 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(240.0 33 41)"/>
+<path d="M33 36v4" fill="none" stroke="#e6dfca" stroke-width="1.6" transform="rotate(300.0 33 41)"/>
+<circle cx="67" cy="41" r="7" fill="url(#metal)" />
+<circle cx="67" cy="41" r="4" fill="url(#black)" />
+<path d="M67 36v4" fill="none" stroke="#e6dfca" stroke-width="1.6" transform="rotate(0.0 67 41)"/>
+<path d="M67 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(60.0 67 41)"/>
+<path d="M67 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(120.0 67 41)"/>
+<path d="M67 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(180.0 67 41)"/>
+<path d="M67 36v2" fill="none" stroke="#e6dfca" stroke-width="0.65" transform="rotate(240.0 67 41)"/>
+<path d="M67 36v4" fill="none" stroke="#e6dfca" stroke-width="1.6" transform="rotate(300.0 67 41)"/>
+<rect x="17.0" y="70" width="12.6" height="14" rx="2" fill="url(#red)" />
+<rect x="30.35" y="70" width="12.6" height="14" rx="2" fill="url(#black)" />
+<rect x="43.7" y="70" width="12.6" height="14" rx="2" fill="url(#black)" />
+<rect x="57.05" y="70" width="12.6" height="14" rx="2" fill="url(#black)" />
+<rect x="70.4" y="70" width="12.6" height="14" rx="2" fill="url(#black)" />
+<rect x="58" y="59" width="24" height="7" rx="2" fill="url(#black)" />
+<circle cx="20.0" cy="60.0" r="1" fill="#25262b" />
+<circle cx="23.4" cy="60.0" r="1" fill="#25262b" />
+<circle cx="26.8" cy="60.0" r="1" fill="#25262b" />
+<circle cx="30.2" cy="60.0" r="1" fill="#25262b" />
+<circle cx="33.6" cy="60.0" r="1" fill="#25262b" />
+<circle cx="37.0" cy="60.0" r="1" fill="#25262b" />
+<circle cx="40.4" cy="60.0" r="1" fill="#25262b" />
+<circle cx="43.8" cy="60.0" r="1" fill="#25262b" />
+<circle cx="47.2" cy="60.0" r="1" fill="#25262b" />
+<circle cx="50.599999999999994" cy="60.0" r="1" fill="#25262b" />
+<circle cx="20.0" cy="63.5" r="1" fill="#25262b" />
+<circle cx="23.4" cy="63.5" r="1" fill="#25262b" />
+<circle cx="26.8" cy="63.5" r="1" fill="#25262b" />
+<circle cx="30.2" cy="63.5" r="1" fill="#25262b" />
+<circle cx="33.6" cy="63.5" r="1" fill="#25262b" />
+<circle cx="37.0" cy="63.5" r="1" fill="#25262b" />
+<circle cx="40.4" cy="63.5" r="1" fill="#25262b" />
+<circle cx="43.8" cy="63.5" r="1" fill="#25262b" />
+<circle cx="47.2" cy="63.5" r="1" fill="#25262b" />
+<circle cx="50.599999999999994" cy="63.5" r="1" fill="#25262b" />
+<rect x="27" y="6" width="46" height="4" rx="2" fill="url(#black)" />
+<circle cx="33" cy="41" r="7" fill="none" stroke="url(#bevel)" stroke-width="1.1" opacity="0.9"/>
+<circle cx="33" cy="41" r="6" fill="none" stroke="url(#bevel)" stroke-width="1.7" opacity="0.32"/>
+<circle cx="67" cy="41" r="7" fill="none" stroke="url(#bevel)" stroke-width="1.1" opacity="0.9"/>
+<circle cx="67" cy="41" r="6" fill="none" stroke="url(#bevel)" stroke-width="1.7" opacity="0.32"/>
+<path d="M19.0 72h8" stroke="#fff" stroke-width="0.65" opacity="0.64" fill="none"/>
+<path d="M19.0 82h8" stroke="#000" stroke-width="1" opacity="0.72" fill="none"/>
+<path d="M32.35 72h8" stroke="#fff" stroke-width="0.65" opacity="0.64" fill="none"/>
+<path d="M32.35 82h8" stroke="#000" stroke-width="1" opacity="0.72" fill="none"/>
+<path d="M45.7 72h8" stroke="#fff" stroke-width="0.65" opacity="0.64" fill="none"/>
+<path d="M45.7 82h8" stroke="#000" stroke-width="1" opacity="0.72" fill="none"/>
+<path d="M59.05 72h8" stroke="#fff" stroke-width="0.65" opacity="0.64" fill="none"/>
+<path d="M59.05 82h8" stroke="#000" stroke-width="1" opacity="0.72" fill="none"/>
+<path d="M72.4 72h8" stroke="#fff" stroke-width="0.65" opacity="0.64" fill="none"/>
+<path d="M72.4 82h8" stroke="#000" stroke-width="1" opacity="0.72" fill="none"/>
+<path d="M60 62h4m2 0h5m2 0h3" stroke="#8ef3ce" stroke-width="0.75" opacity="0.9" fill="none"/>
+<use xlink:href="#profile" fill="url(#studio)" opacity=".46"/>
+<use xlink:href="#profile" fill="none" stroke="url(#bevel)" stroke-width="1.1" opacity=".78"/>
+</g>
+</svg>

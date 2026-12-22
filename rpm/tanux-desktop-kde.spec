@@ -1,14 +1,14 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        5%{?dist}
-Summary:        Tanux KDE Plasma desktop profile (CX Dimensional icons, Sint and Kiwi layouts)
+Release:        6%{?dist}
+Summary:        Tanux KDE Plasma desktop profile (CX-Skeu Squared icons, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
 
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-6
+Requires:       tanux-branding >= 45.0-7
 Requires:       plasma-desktop
 Requires:       plasma-nm
 Requires:       plasma-pa
@@ -37,13 +37,22 @@ install -m 0644 assets/layouts/kiwi-layout.js %{buildroot}%{_datadir}/tanux/layo
 
 cat > %{buildroot}%{_sysconfdir}/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=BreezeDark
+ColorScheme=CXSkeuDark
 
 [Icons]
-Theme=cx-dimensional
+Theme=cx-skue-sqared-dark
+
+[KDE]
+LookAndFeelPackage=org.tanux.cx-skue-sqared-dark
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/plasmarc <<'EOF'
+[Theme]
+name=cx-skeu-dark
 EOF
 
 %files
 %{_datadir}/tanux/layouts/sint-layout.js
 %{_datadir}/tanux/layouts/kiwi-layout.js
 %config(noreplace) %{_sysconfdir}/xdg/kdeglobals
+%config(noreplace) %{_sysconfdir}/xdg/plasmarc

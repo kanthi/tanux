@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>mail-unread</title>
+<style id="current-color-scheme">.ColorScheme-Text { color: #292d36; }</style>
+<g class="ColorScheme-Text" color="#292d36" fill="currentColor">
+<rect x="2" y="5" width="20" height="15" rx="4" opacity=".32"/><path d="M3 7l9 7 9-7" stroke="currentColor" fill="none" stroke-width="2" opacity="1"/><circle cx="19" cy="5" r="4" fill="#ff4257" />
+</g>
+</svg>

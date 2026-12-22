@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Name": "CX-Skeu Dark",
+    "Version": "1.0.0",
+    "License": "MIT",
+    "Description": "Satin glass panels, instrument-inspired launchers and layered tray icons",
+    "Id": "org.tanux.cx-skeu-dark"
+  },
+  "KPackageStructure": "Plasma/LookAndFeel"
+}

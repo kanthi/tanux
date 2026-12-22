@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="-1 -1 26 26" stroke-linejoin="round" stroke-linecap="round">
+<title>text-x-cmake</title>
+<style id="current-color-scheme">.ColorScheme-Text { color: #292d36; }</style>
+<g class="ColorScheme-Text" color="#292d36" fill="currentColor">
+<path d="M6 1H14V6Q14 9 17 9H21V20Q21 23 18 23H6Q3 23 3 20V4Q3 1 6 1Z" fill="#a5bed8" opacity=".36"/>
+<path d="M16 1L22 7H17Q16 7 16 6Z" fill="#a5bed8" />
+<g transform="translate(5.6 7.4) scale(.54)">
+    <path d="M14 3a6 6 0 0 0-5 8l-7 7 4 4 7-7a6 6 0 0 0 8-7l-4 3-4-4 3-4Z" fill="none" stroke="#6b7c8c" stroke-width="2"/>
+  </g></g>
+</svg>

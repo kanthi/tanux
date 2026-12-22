@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Name": "CX-Skeu Squared Light",
+    "Version": "1.0.0",
+    "License": "MIT",
+    "Description": "Satin glass panels, rounded-square launchers and layered tray icons",
+    "Id": "org.tanux.cx-skue-sqared-light"
+  },
+  "KPackageStructure": "Plasma/LookAndFeel"
+}

@@ -1,0 +1,8 @@
+[kdeglobals][General]
+ColorScheme=CXSkeuLight
+
+[kdeglobals][Icons]
+Theme=cx-skeu-light
+
+[plasmarc][Theme]
+name=cx-skeu-light

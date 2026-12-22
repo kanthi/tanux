@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        6%{?dist}
+Release:        7%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, and Plasma themes
 License:        MIT
 BuildArch:      noarch
@@ -36,6 +36,8 @@ cp -a assets/wallpapers/* %{buildroot}%{_datadir}/backgrounds/tanux/
 install -Dm0644 assets/tanux-logo.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
 cp -a assets/icons/* %{buildroot}%{_datadir}/icons/
 cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
+install -Dm0644 assets/plasma/desktoptheme/cx-skeu-light/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuDark.colors
 
 %files
 %{_datadir}/pixmaps/tanux-logo.svg
@@ -47,3 +49,5 @@ cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
 %{_datadir}/icons/tanix-*
 %{_datadir}/icons/b2f
 %{_datadir}/plasma/*
+%{_datadir}/color-schemes/CXSkeuLight.colors
+%{_datadir}/color-schemes/CXSkeuDark.colors

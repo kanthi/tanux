@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" stroke-linejoin="round" stroke-linecap="round">
+<title>audio-volume-medium</title>
+<style id="current-color-scheme">.ColorScheme-Text { color: #eef3fa; }</style>
+<g transform="translate(3 3) scale(0.6666667)">
+<g class="ColorScheme-Text" color="#eef3fa" fill="currentColor">
+<rect x="1" y="8" width="8" height="8" rx="2" opacity=".34"/><path d="M5 9L11 4Q13 3 13 5V19Q13 21 11 20L5 15Z" opacity="0.82"/><path d="M15.5 10q2 2 0 4" stroke="currentColor" fill="none" stroke-width="1.8" opacity="1"/><path d="M18 7.5q4 4.5 0 9" stroke="currentColor" fill="none" stroke-width="1.8" opacity="1"/><path d="M20.5 5q5 7 0 14" stroke="currentColor" fill="none" stroke-width="1.8" opacity="0.2"/></g>
+</g>
+</svg>
