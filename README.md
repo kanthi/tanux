@@ -96,7 +96,7 @@ GitHub (`github.com/kanthi/tanux`) is the source of truth; GitLab (`gitlab.com/k
 - GitLab's `main` branch protection has `allow_force_push: false`. Fast-forward pushes mirror normally; if `main` is ever force-pushed or rebased on GitHub, enable **Allow force push** in GitLab [Protected Branches settings](https://gitlab.com/kanthi/tanux/-/settings/repository#js-protected-branches-settings).
 
 ### Live KDE ISO on GitLab CI
-- `.gitlab-ci.yml` runs manually (`web`/`api`) or on git tags to avoid burning CI minutes on code mirrors.
+- `.gitlab-ci.yml` is manual-only (triggered via **GitLab UI → Pipelines → Run pipeline**); automatic tag/API triggers are disabled to avoid burning CI minutes on mirrors or releases.
 - The Live KDE ISO includes the full Tanux rebrand: Aperture Plymouth splash (`plymouth-plugin-script` + initrd rebuild), `CXSkeuDark` default colors, `cx-skue-sqared-dark` icons, `cx-skeu-dark` Plasma desktop theme, `arctic-aurora.jpg` wallpaper, and the Sint top bar + floating dock.
 - `livemedia-creator --no-virt` requires loop-device access (privileged Docker runner). If GitLab shared runners block loop mounts, attach a privileged self-hosted runner (e.g., on `ubulabs`) in [CI/CD Runner settings](https://gitlab.com/kanthi/tanux/-/settings/ci_cd#js-runners-settings).
 - Trigger builds at [GitLab Pipelines](https://gitlab.com/kanthi/tanux/-/pipelines/new).

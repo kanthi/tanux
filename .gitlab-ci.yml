@@ -8,7 +8,7 @@
 # - Tanux Sint Plasma desktop theme, arctic-aurora wallpaper, and Sint top bar + floating dock
 #
 # Trigger:
-# - Manual run from GitLab CI/CD -> Pipelines -> Run pipeline (or push a git tag).
+# - Manual run only from GitLab CI/CD -> Pipelines -> Run pipeline.
 # - NOTE: `livemedia-creator --no-virt` requires a privileged Docker runner
 #   (loop mounts). Use a self-hosted privileged runner (e.g., on your lab VM)
 #   if GitLab SaaS shared runners block loop devices.
@@ -16,8 +16,6 @@
 workflow:
   rules:
     - if: '$CI_PIPELINE_SOURCE == "web"'
-    - if: '$CI_PIPELINE_SOURCE == "api"'
-    - if: '$CI_COMMIT_TAG'
     - when: never
 
 stages:
