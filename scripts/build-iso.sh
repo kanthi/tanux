@@ -69,7 +69,18 @@ build_live_iso() {
   rm -rf "${lmc_out}"
 
   echo "Building Tanux Live Desktop ISO (KDE Plasma) -> ${out_iso}"
-  orb -m "${VM_NAME}" sudo livemedia-creator \
+  # OrbStack boots ARM without EFI. Expose the target firmware marker only
+  # inside this build so Anaconda selects its Aarch64EFI platform.
+  orb -m "${VM_NAME}" sudo unshare --mount --propagation private bash -ec '
+    cd "$1"
+    shift
+    if [[ $(uname -m) == aarch64 && ! -d /sys/firmware/efi ]]; then
+      mount -t tmpfs tmpfs /sys/firmware
+      mkdir /sys/firmware/efi
+    fi
+    exec livemedia-creator "$@"
+  ' tanux-live "${OUT_DIR}" \
+    --nomacboot \
     --make-iso \
     --no-virt \
     --iso-only \

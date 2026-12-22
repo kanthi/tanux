@@ -158,6 +158,8 @@ LIVE_EDITION = Edition(
         "livesys-scripts",
         "kernel",
         "grub2-efi-aa64",
+        "grub2-efi-aa64-cdboot",
+        "open-vm-tools",
         "shim-aa64",
     ],
     services_enable=["sddm", "NetworkManager", "livesys"],
