@@ -155,6 +155,7 @@ LIVE_EDITION = Edition(
         "mesa-dri-drivers",
         "anaconda-live",
         "dracut-live",
+        "isomd5sum",
         "livesys-scripts",
         "kernel",
         "grub2-efi-aa64",
