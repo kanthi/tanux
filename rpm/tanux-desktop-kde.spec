@@ -1,6 +1,6 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        9%{?dist}
+Release:        10%{?dist}
 Summary:        Tanux KDE Plasma desktop profile (CX Simple Dark theme, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
@@ -8,7 +8,8 @@ BuildArch:      noarch
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-10
+Requires:       tanux-branding >= 45.0-11
+Requires:       xdg-user-dirs
 Requires:       plasma-desktop
 Requires:       plasma-nm
 Requires:       plasma-pa
@@ -178,7 +179,19 @@ color=#1e1e1e
 background=/usr/share/backgrounds/tanux/arctic-aurora.jpg
 EOF
 
+install -Dm0755 assets/layouts/tanux-projects-icon.sh %{buildroot}%{_libexecdir}/tanux-projects-icon
+mkdir -p %{buildroot}%{_sysconfdir}/xdg/autostart
+cat > %{buildroot}%{_sysconfdir}/xdg/autostart/tanux-projects-icon.desktop <<'EOF'
+[Desktop Entry]
+Type=Application
+Name=Tanux Projects Folder Icon
+Exec=%{_libexecdir}/tanux-projects-icon
+OnlyShowIn=KDE;
+EOF
+
 %files
+%{_libexecdir}/tanux-projects-icon
+%{_sysconfdir}/xdg/autostart/tanux-projects-icon.desktop
 %{_datadir}/tanux/layouts/sint-layout.js
 %{_datadir}/tanux/layouts/kiwi-layout.js
 %config(noreplace) %{_sysconfdir}/xdg/kdeglobals

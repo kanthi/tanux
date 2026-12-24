@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        10%{?dist}
+Release:        11%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, Plasma themes, and Aurorae window decorations
 License:        MIT
 BuildArch:      noarch

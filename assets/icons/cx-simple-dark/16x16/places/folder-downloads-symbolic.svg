@@ -1,7 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-<title>folder-downloads</title>
-<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
-<g class="ColorScheme-Text" color="#edf2fb">
-<path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
-<g transform="translate(6 7) scale(0.5)"><path d="M12 2V15L6 9M12 15L18 9M3 17V21H21V17" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/></g></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round"><title>folder-downloads</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style><g class="ColorScheme-Text" color="#edf2fb"><path d="M1 6Q1 4 3 4H9L12 7H21Q23 7 23 9V19Q23 21 21 21H3Q1 21 1 19Z" opacity=".28" fill="currentColor"/><g transform="translate(4.8 6.3) scale(.60)"><g fill="currentColor"><path d="M12 2V15M6 9L12 15L18 9M3 16V20Q3 21 5 21H19Q21 21 21 19V16" fill="none" stroke="currentColor" stroke-width="2.6"/></g></g></g></svg>
