@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=CX-Skeu Dark macOS
+Comment=Authentic macOS Dark Mode window decoration with traffic-light controls and hairline borders
+Encoding=UTF-8
+X-KDE-PluginInfo-Author=Tanux
+X-KDE-PluginInfo-Email=dev@tanux.org
+X-KDE-PluginInfo-Name=cx-skeu-dark-macos
+X-KDE-PluginInfo-Version=1.0.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true

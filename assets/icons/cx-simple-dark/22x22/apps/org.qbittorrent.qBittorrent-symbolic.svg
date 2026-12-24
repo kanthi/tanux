@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>org.qbittorrent.qBittorrent</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
+<g class="ColorScheme-Text" color="#edf2fb">
+<path d="M12 2A10 10 0 1 0 22 12Q22 2 12 2" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M14 19V7M14 12a4 4 0 1 0 -8 0a4 4 0 1 0 8 0" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

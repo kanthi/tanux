@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>security-medium</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M12 2L21 5Q21 18 12 22Q3 18 3 5Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M12 8V13M12 17V17.1" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

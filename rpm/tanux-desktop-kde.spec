@@ -1,18 +1,24 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        6%{?dist}
-Summary:        Tanux KDE Plasma desktop profile (CX-Skeu Squared icons, Sint and Kiwi layouts)
+Release:        9%{?dist}
+Summary:        Tanux KDE Plasma desktop profile (CX Simple Dark theme, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
 
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-7
+Requires:       tanux-branding >= 45.0-10
 Requires:       plasma-desktop
 Requires:       plasma-nm
 Requires:       plasma-pa
 Requires:       plasma-workspace
+Requires:       aurorae
+Requires:       kscreen
+Requires:       breeze-gtk
+Requires:       kde-gtk-config
+Requires:       rsms-inter-fonts
+Requires:       google-noto-sans-fonts
 Requires:       sddm
 Requires:       sddm-breeze
 Requires:       konsole
@@ -23,8 +29,10 @@ Requires:       spectacle
 Requires:       firefox
 
 %description
-Tanux KDE Plasma desktop profile with top menu bar and bottom dock (Sint default)
-and Kiwi layout script available in /usr/share/tanux/layouts.
+Tanux KDE Plasma 6 desktop profile configured with CX Simple Dark, stock KDE
+Breeze window decorations, 26px translucent top global menu bar, and centered
+floating dock built strictly from stock KDE Plasma 6 components, with Sint
+(default) and Kiwi layout scripts in /usr/share/tanux/layouts.
 
 %prep
 %setup -q -c -n tanux-layouts
@@ -32,23 +40,142 @@ and Kiwi layout script available in /usr/share/tanux/layouts.
 %install
 mkdir -p %{buildroot}%{_datadir}/tanux/layouts
 mkdir -p %{buildroot}%{_sysconfdir}/xdg
+mkdir -p %{buildroot}%{_sysconfdir}/gtk-3.0
+mkdir -p %{buildroot}%{_sysconfdir}/gtk-4.0
+mkdir -p %{buildroot}%{_sysconfdir}/sddm.conf.d
+mkdir -p %{buildroot}%{_datadir}/sddm/themes/breeze
+
 install -m 0644 assets/layouts/sint-layout.js %{buildroot}%{_datadir}/tanux/layouts/
 install -m 0644 assets/layouts/kiwi-layout.js %{buildroot}%{_datadir}/tanux/layouts/
 
 cat > %{buildroot}%{_sysconfdir}/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=CXSkeuDark
+ColorScheme=BreezeDark
+TerminalApplication=konsole
+XftAntialias=true
+XftHintStyle=hintslight
+XftSubPixel=rgb
+font=Inter,10,-1,5,400,0,0,0,0,0
+menuFont=Inter,10,-1,5,500,0,0,0,0,0
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
+toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=cx-skue-sqared-dark
+Theme=cx-simple-dark
 
 [KDE]
-LookAndFeelPackage=org.tanux.cx-skue-sqared-dark
+AnimationDurationFactor=1
+LookAndFeelPackage=org.tanux.cx-simple-dark
+DefaultLightLookAndFeel=org.tanux.cx-simple-light
+DefaultDarkLookAndFeel=org.tanux.cx-simple-dark
+ScrollbarLeftClickNavigatesByPage=false
+SingleClick=false
+widgetStyle=Breeze
+
+[WM]
+activeFont=Inter,10,-1,5,600,0,0,0,0,0
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/plasmarc <<'EOF'
 [Theme]
-name=cx-skeu-dark
+name=default
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/kwinrc <<'EOF'
+[Compositing]
+AnimationSpeed=3
+
+[Effect-blur]
+BlurStrength=10
+NoiseStrength=2
+
+[Plugins]
+blurEnabled=true
+magiclampEnabled=true
+overviewEnabled=true
+scaleEnabled=true
+slideEnabled=true
+wobblywindowsEnabled=false
+
+[Windows]
+AutoRaise=false
+BorderlessMaximizedWindows=false
+ElectricBorderMaximize=true
+ElectricBorderTiling=true
+FocusPolicy=ClickToFocus
+Placement=Centered
+
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/breezerc <<'EOF'
+[Common]
+ShadowSize=ShadowMedium
+ShadowStrength=140
+
+[Style]
+MenuOpacity=94
+ScrollBarAddLineButtons=0
+ScrollBarSubLineButtons=0
+SplitterProxyEnabled=true
+ToolBarDrawItemSeparator=false
+ViewDrawFocusIndicator=false
+WindowDragMode=WD_FULL
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/kded6rc <<'EOF'
+[Module-appmenu]
+autoload=true
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/kscreenlockerrc <<'EOF'
+[Greeter][Wallpaper][org.kde.image][General]
+Image=/usr/share/backgrounds/tanux/arctic-aurora.jpg
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/ksplashrc <<'EOF'
+[KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-simple-dark
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/gtk-3.0/settings.ini <<'EOF'
+[Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=Breeze-Dark
+gtk-icon-theme-name=cx-simple-dark
+gtk-font-name=Inter 10
+gtk-decoration-layout=:minimize,maximize,close
+gtk-cursor-theme-name=breeze_cursors
+gtk-enable-animations=true
+gtk-overlay-scrolling=true
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/gtk-4.0/settings.ini <<'EOF'
+[Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=Breeze-Dark
+gtk-icon-theme-name=cx-simple-dark
+gtk-font-name=Inter 10
+gtk-decoration-layout=:minimize,maximize,close
+gtk-cursor-theme-name=breeze_cursors
+gtk-enable-animations=true
+gtk-overlay-scrolling=true
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/sddm.conf.d/tanux-theme.conf <<'EOF'
+[Theme]
+Current=breeze
+CursorTheme=breeze_cursors
+EOF
+
+cat > %{buildroot}%{_datadir}/sddm/themes/breeze/theme.conf.user <<'EOF'
+[General]
+type=image
+color=#1e1e1e
+background=/usr/share/backgrounds/tanux/arctic-aurora.jpg
 EOF
 
 %files
@@ -56,3 +183,12 @@ EOF
 %{_datadir}/tanux/layouts/kiwi-layout.js
 %config(noreplace) %{_sysconfdir}/xdg/kdeglobals
 %config(noreplace) %{_sysconfdir}/xdg/plasmarc
+%config(noreplace) %{_sysconfdir}/xdg/kwinrc
+%config(noreplace) %{_sysconfdir}/xdg/breezerc
+%config(noreplace) %{_sysconfdir}/xdg/kded6rc
+%config(noreplace) %{_sysconfdir}/xdg/kscreenlockerrc
+%config(noreplace) %{_sysconfdir}/xdg/ksplashrc
+%config(noreplace) %{_sysconfdir}/gtk-3.0/settings.ini
+%config(noreplace) %{_sysconfdir}/gtk-4.0/settings.ini
+%config(noreplace) %{_sysconfdir}/sddm.conf.d/tanux-theme.conf
+%config(noreplace) %{_datadir}/sddm/themes/breeze/theme.conf.user

@@ -17,13 +17,19 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 | <img src="assets/tanux-logo.svg" alt="Tanux Aperture Logo" width="128" /> | <img src="assets/tanux-mark.svg" alt="Tanux Aperture Mark" width="64" /> |
 
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
-- **Desktops:** KDE Plasma (CX-Skeu Squared icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
+- **Desktops:** KDE Plasma (CX Simple icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
 ### CX Dimensional
 
 **CX Dimensional** is used by the x86_64 Everything boot menu. The branding RPM includes [the theme](assets/icons/cx-dimensional/index.theme) alongside CX Modern.
 
 The theme uses scalable SVGs with transparent backgrounds. Front-facing miniatures, leather folders and paper documents share the set with standalone symbols adapted from CX Modern. Missing names fall back to CX Modern, Breeze and hicolor.
+
+### CX Simple
+
+New KDE profiles and the live session start in **CX Simple Dark**. Select **CX Simple Light** under Global Theme to switch the palette, Plasma style and icons together.
+
+Choose **CX Simple Light** or **CX Simple Dark** in Plasma’s Global Theme settings to pair the icon set with Breeze colors and the Tanux startup splash. To switch icons alone, select **CX Simple** or **CX Simple Dark** under Icons. The [light](assets/icons/cx-simple/index.theme) and [dark](assets/icons/cx-simple-dark/index.theme) variants use the same names, with compact symbols for toolbars and status indicators.
 
 ### CX-Skeu
 
@@ -33,14 +39,12 @@ The [light](assets/icons/cx-skeu-light/index.theme) and [dark](assets/icons/cx-s
 
 ### CX-Skeu Squared
 
-New KDE profiles and the live session start in **CX-Skeu Squared Dark**. Select **CX-Skeu Squared Light** under Global Theme to switch the palette, Plasma style and icons together.
-
 Select **CX-Skeu Squared Light** or **CX-Skeu Squared Dark** in Global Theme for rounded-square launchers, devices, categories and places. The presets share CX-Skeu’s panel styles, application colors, compact controls and tray symbols. The installed icon theme IDs are `cx-skue-sqared-light` and `cx-skue-sqared-dark`.
 
 ## ISOs
 
 - **Tanux Everything ISO** (`./scripts/build-iso.sh everything`): Netinstall ISO with GRUB menu for KDE Plasma (Sint/Kiwi), KDEKute (Skue), Hyprland, Security Edition, and Server roles (Minimal, Web/Caddy, Containers/Podman, Database/PostgreSQL), using an embedded `/tanux-repo` RPM repository.
-- **Tanux Live Desktop ISO** (`./scripts/build-iso.sh live`): Boots directly into a KDE Plasma live session with Tanux branding, CX-Skeu Squared Dark, and Anaconda Live installer.
+- **Tanux Live Desktop ISO** (`./scripts/build-iso.sh live`): Boots directly into a KDE Plasma live session with Tanux branding, CX Simple Dark, and Anaconda Live installer.
 - **Tanux Server ISO** (`./scripts/build-iso.sh server`): Text-only server installer offering Minimal (SSH keys only), Web (Caddy), FTP (vsftpd), Containers (Podman), Database (PostgreSQL), and Custom roles with `fail2ban` and nightly automatic updates.
 
 ## Build (macOS, Apple Silicon)
@@ -78,7 +82,7 @@ with librsvg2-tools, xorriso and isomd5sum installed.
 ```
 
 This Everything installer waits for an edition selection. GRUB uses 48 px
-renders of the CX Dimensional SVGs. KDE Workstation uses CX-Skeu Squared
+renders of the CX Dimensional SVGs. KDE Workstation uses CX Simple
 with the Sint layout.
 
 ## CI, Mirroring & Releases
@@ -97,6 +101,6 @@ GitHub (`github.com/kanthi/tanux`) is the source of truth; GitLab (`gitlab.com/k
 
 ### Live KDE ISO on GitLab CI
 - `.gitlab-ci.yml` is manual-only (triggered via **GitLab UI → Pipelines → Run pipeline**); automatic tag/API triggers are disabled to avoid burning CI minutes on mirrors or releases.
-- The Live KDE ISO includes the full Tanux rebrand: Aperture Plymouth splash (`plymouth-plugin-script` + initrd rebuild), `CXSkeuDark` default colors, `cx-skue-sqared-dark` icons, `cx-skeu-dark` Plasma desktop theme, `arctic-aurora.jpg` wallpaper, and the Sint top bar + floating dock.
+- The Live KDE ISO includes the full Tanux rebrand: Aperture Plymouth splash (`plymouth-plugin-script` + initrd rebuild), `BreezeDark` default colors, `cx-simple-dark` icons, Breeze Plasma desktop theme, `arctic-aurora.jpg` wallpaper, and the Sint top bar + floating dock.
 - `livemedia-creator --no-virt` requires loop-device access (privileged Docker runner). If GitLab shared runners block loop mounts, attach a privileged self-hosted runner (e.g., on `ubulabs`) in [CI/CD Runner settings](https://gitlab.com/kanthi/tanux/-/settings/ci_cd#js-runners-settings).
 - Trigger builds at [GitLab Pipelines](https://gitlab.com/kanthi/tanux/-/pipelines/new).

@@ -33,13 +33,15 @@ repo --name="tanux" --baseurl="file:///run/install/repo/tanux-repo"
 
 services --enabled="{svcs}"
 
-%packages --excludeWeakdeps
+%packages
 {pkgs}
 %end
 
 %post --log=/root/tanux-post.log
 systemctl set-default {target}
-plymouth-set-default-theme tanux || true
+if [ -f /usr/share/plymouth/themes/tanux/tanux.plymouth ]; then
+  plymouth-set-default-theme -R tanux
+fi
 %end
 """
 
@@ -94,27 +96,178 @@ repo --name="tanux" --baseurl="{tanux_repo_url}"
 systemctl set-default graphical.target
 
 # Complete Tanux Aperture Plymouth boot splash
+mkdir -p /etc/plymouth
+cat > /etc/plymouth/plymouthd.conf <<'EOF'
+[Daemon]
+Theme=tanux
+ShowDelay=0
+EOF
 plymouth-set-default-theme -R tanux || plymouth-set-default-theme tanux || true
 
-# System-wide dark theme, CX-Skeu Squared icons, and CX-Skeu Plasma theme
-mkdir -p /etc/xdg /etc/xdg/autostart /usr/local/bin /etc/sddm.conf.d
+# System-wide CX Simple Dark Plasma 6, stock KDE Breeze window decorations, and GTK defaults
+mkdir -p /etc/xdg /etc/xdg/autostart /etc/gtk-3.0 /etc/gtk-4.0 /usr/local/bin /etc/sddm.conf.d /usr/share/sddm/themes/breeze
 cat > /etc/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=CXSkeuDark
+ColorScheme=BreezeDark
 TerminalApplication=konsole
+XftAntialias=true
+XftHintStyle=hintslight
+XftSubPixel=rgb
+font=Inter,10,-1,5,400,0,0,0,0,0
+menuFont=Inter,10,-1,5,500,0,0,0,0,0
+smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
+toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=cx-skue-sqared-dark
+Theme=cx-simple-dark
 
 [KDE]
-LookAndFeelPackage=org.tanux.cx-skue-sqared-dark
+AnimationDurationFactor=1
+LookAndFeelPackage=org.tanux.cx-simple-dark
+DefaultLightLookAndFeel=org.tanux.cx-simple-light
+DefaultDarkLookAndFeel=org.tanux.cx-simple-dark
+ScrollbarLeftClickNavigatesByPage=false
+SingleClick=false
 widgetStyle=Breeze
+
+[WM]
+activeFont=Inter,10,-1,5,600,0,0,0,0,0
 EOF
 
 cat > /etc/xdg/plasmarc <<'EOF'
 [Theme]
-name=cx-skeu-dark
+name=default
 EOF
+
+cat > /etc/xdg/kwinrc <<'EOF'
+[Compositing]
+AnimationSpeed=3
+
+[Effect-blur]
+BlurStrength=10
+NoiseStrength=2
+
+[Plugins]
+blurEnabled=true
+magiclampEnabled=true
+overviewEnabled=true
+scaleEnabled=true
+slideEnabled=true
+wobblywindowsEnabled=false
+
+[Windows]
+AutoRaise=false
+BorderlessMaximizedWindows=false
+ElectricBorderMaximize=true
+ElectricBorderTiling=true
+FocusPolicy=ClickToFocus
+Placement=Centered
+
+[org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+EOF
+
+cat > /etc/xdg/breezerc <<'EOF'
+[Common]
+ShadowSize=ShadowMedium
+ShadowStrength=140
+
+[Style]
+MenuOpacity=94
+ScrollBarAddLineButtons=0
+ScrollBarSubLineButtons=0
+SplitterProxyEnabled=true
+ToolBarDrawItemSeparator=false
+ViewDrawFocusIndicator=false
+WindowDragMode=WD_FULL
+EOF
+
+cat > /etc/xdg/kded6rc <<'EOF'
+[Module-appmenu]
+autoload=true
+EOF
+
+cat > /etc/gtk-3.0/settings.ini <<'EOF'
+[Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=Breeze-Dark
+gtk-icon-theme-name=cx-simple-dark
+gtk-font-name=Inter 10
+gtk-decoration-layout=:minimize,maximize,close
+gtk-cursor-theme-name=breeze_cursors
+gtk-enable-animations=true
+gtk-overlay-scrolling=true
+EOF
+
+cat > /etc/gtk-4.0/settings.ini <<'EOF'
+[Settings]
+gtk-application-prefer-dark-theme=true
+gtk-theme-name=Breeze-Dark
+gtk-icon-theme-name=cx-simple-dark
+gtk-font-name=Inter 10
+gtk-decoration-layout=:minimize,maximize,close
+gtk-cursor-theme-name=breeze_cursors
+gtk-enable-animations=true
+gtk-overlay-scrolling=true
+EOF
+
+# About This System branding (Tanux Aperture logo + Tanux 45)
+cat > /etc/xdg/kcm-about-distrorc <<'EOF'
+[General]
+LogoPath=/usr/share/pixmaps/tanux-logo.svg
+Website=https://github.com/kanthi/tanux
+Variant=Live Desktop
+UseOSReleaseVersion=true
+EOF
+
+# Lock screen wallpaper matching Tanux desktop
+cat > /etc/xdg/kscreenlockerrc <<'EOF'
+[Greeter][Wallpaper][org.kde.image][General]
+Image=/usr/share/backgrounds/tanux/arctic-aurora.jpg
+EOF
+
+# Tanux KDE Plasma startup splash screen (replaces default KDE gear splash)
+cat > /etc/xdg/ksplashrc <<'EOF'
+[KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-simple-dark
+EOF
+if id liveuser >/dev/null 2>&1; then
+  mkdir -p /home/liveuser/.config
+  cp /etc/xdg/ksplashrc /home/liveuser/.config/ksplashrc
+  chown -R liveuser:liveuser /home/liveuser/.config
+fi
+
+# Suppress Fedora / KDE Plasma Welcome wizard on live boot
+cat > /etc/xdg/plasma-welcomerc <<'EOF'
+[General]
+ShouldShow=false
+EOF
+cat > /etc/xdg/autostart/org.kde.plasma-welcome.desktop <<'EOF'
+[Desktop Entry]
+Hidden=true
+EOF
+
+# Rebrand SDDM greeter background to Tanux
+cat > /usr/share/sddm/themes/breeze/theme.conf.user <<'EOF'
+[General]
+type=image
+color=#1e1e1e
+background=/usr/share/backgrounds/tanux/arctic-aurora.jpg
+EOF
+
+# Replace upstream Fedora logo pixmaps with Tanux Aperture logo
+for img in /usr/share/pixmaps/fedora-logo*.svg /usr/share/pixmaps/system-logo*.svg; do
+  [ -e "$img" ] || continue
+  ln -sf /usr/share/pixmaps/tanux-logo.svg "$img"
+done
+for img in /usr/share/pixmaps/fedora-logo*.png /usr/share/pixmaps/system-logo*.png; do
+  [ -e "$img" ] || continue
+  if [ -r /usr/share/plymouth/themes/tanux/tanux-logo.png ]; then
+    ln -sf /usr/share/plymouth/themes/tanux/tanux-logo.png "$img"
+  fi
+done
 
 cat > /etc/sddm.conf.d/autologin.conf <<'EOF'
 [Autologin]
@@ -125,26 +278,35 @@ EOF
 cat > /etc/sddm.conf.d/tanux-theme.conf <<'EOF'
 [Theme]
 Current=breeze
+CursorTheme=breeze_cursors
 EOF
 
-# First-login Live Plasma setup: dark scheme, CX-Skeu Squared icons, Sint layout, wallpaper
+# First-login Live Plasma setup: CX Simple Dark scheme/icons/theme, stock Breeze KWin, Sint layout, wallpaper
 cat > /usr/local/bin/tanux-live-setup <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
 stamp="${{XDG_STATE_HOME:-$HOME/.local/state}}/tanux/live-setup-done"
 [ -e "$stamp" ] && exit 0
 
+mkdir -p "${{XDG_CONFIG_HOME:-$HOME/.config}}"
+cat > "${{XDG_CONFIG_HOME:-$HOME/.config}}/ksplashrc" <<'KSPLASH_EOF'
+[KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-simple-dark
+KSPLASH_EOF
+
 for _ in $(seq 1 30); do
   sleep 2
   if command -v plasma-apply-colorscheme >/dev/null 2>&1; then
-    plasma-apply-colorscheme CXSkeuDark || true
+    plasma-apply-colorscheme BreezeDark || true
   fi
   if command -v plasma-apply-desktoptheme >/dev/null 2>&1; then
-    plasma-apply-desktoptheme cx-skeu-dark || true
+    plasma-apply-desktoptheme default || true
   fi
   if [ -x /usr/libexec/plasma-changeicons ]; then
-    /usr/libexec/plasma-changeicons cx-skue-sqared-dark || true
+    /usr/libexec/plasma-changeicons cx-simple-dark || true
   fi
+  busctl --user call org.kde.KWin /KWin org.kde.KWin reconfigure >/dev/null 2>&1 || true
   if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg >/dev/null 2>&1; then
     if [ -r /usr/share/tanux/layouts/sint-layout.js ]; then
       busctl --user call org.kde.plasmashell /PlasmaShell \
@@ -170,10 +332,17 @@ NoDisplay=true
 X-KDE-autostart-phase=2
 EOF
 
-# Mark Tanux identity in /etc/tanux-release without breaking Fedora DNF $releasever
+# Rebrand OS identity everywhere (keep VERSION_ID=45 so DNF $releasever stays 45)
 if [ -r /usr/share/tanux/release ]; then
   cp /usr/share/tanux/release /etc/tanux-release
+  rm -f /etc/os-release
+  cp /usr/share/tanux/release /etc/os-release
 fi
+printf 'tanux\n' > /etc/hostname
+printf 'Tanux release {FEDORA_VERSION}\n' > /etc/system-release
+printf 'cpe:/o:tanux:tanux:{FEDORA_VERSION}\n' > /etc/system-release-cpe
+printf 'Tanux {FEDORA_VERSION}\nKernel \\r on an \\m (\\l)\n\n' > /etc/issue
+printf 'Tanux {FEDORA_VERSION}\nKernel \\r on an \\m (\\l)\n\n' > /etc/issue.net
 %end
 """
 

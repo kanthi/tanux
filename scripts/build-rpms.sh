@@ -9,7 +9,7 @@ mkdir -p "${OUT_REPO}" "${ROOT_DIR}/build/sources"
 
 echo "Packaging asset tarballs..."
 tar -czf "${ROOT_DIR}/build/sources/tanux-assets.tar.gz" -C "${ROOT_DIR}" \
-  assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma
+  assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma assets/aurorae
 tar -czf "${ROOT_DIR}/build/sources/tanux-layouts.tar.gz" -C "${ROOT_DIR}" assets/layouts
 tar -czf "${ROOT_DIR}/build/sources/tanux-hyprland.tar.gz" -C "${ROOT_DIR}" assets/hyprland
 
@@ -17,13 +17,14 @@ echo "Building Tanux noarch RPMs inside '${VM_NAME}'..."
 orb -m "${VM_NAME}" bash -lc "
   set -euo pipefail
   mkdir -p ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
+  output=\$(mktemp -d)
   cp '${ROOT_DIR}/build/sources/'*.tar.gz ~/rpmbuild/SOURCES/
   for spec in '${ROOT_DIR}/rpm/'*.spec; do
     echo '--> Building' \$(basename \"\$spec\")
-    rpmbuild -bb \"\$spec\"
+    rpmbuild --define \"_rpmdir \$output\" -bb \"\$spec\"
   done
   rm -rf '${OUT_REPO}'/*
-  cp ~/rpmbuild/RPMS/noarch/*.rpm '${OUT_REPO}/'
+  cp \"\$output\"/noarch/*.rpm '${OUT_REPO}/'
   createrepo_c '${OUT_REPO}'
 "
 

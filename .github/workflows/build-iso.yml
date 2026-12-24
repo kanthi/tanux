@@ -95,7 +95,7 @@ jobs:
               dnf install -y rpm-build createrepo_c lorax pykickstart librsvg2-tools xorriso isomd5sum python3 curl findutils tar gzip
 
               mkdir -p build/tanux-repo build/sources build/generated build/upstream ~/rpmbuild/{BUILD,RPMS,SOURCES,SPECS,SRPMS}
-              tar -czf build/sources/tanux-assets.tar.gz assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma
+              tar -czf build/sources/tanux-assets.tar.gz assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma assets/aurorae
               tar -czf build/sources/tanux-layouts.tar.gz assets/layouts
               tar -czf build/sources/tanux-hyprland.tar.gz assets/hyprland
               cp build/sources/*.tar.gz ~/rpmbuild/SOURCES/

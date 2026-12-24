@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 149 43" width="149" height="43">
+  <title>Tanux Plymouth Watermark (Fedora-matched 149x43)</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#c8ffec"/><stop offset="1.000" stop-color="#5aceb5"/></linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#299e9c"/><stop offset="1.000" stop-color="#0f4658"/></linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#388c9e"/><stop offset="1.000" stop-color="#12394f"/></linearGradient>
+    <linearGradient id="crown" x1="1" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#90efdf"/><stop offset="1.000" stop-color="#52b9c7"/></linearGradient>
+    <linearGradient id="wellA" x1="0" y1="0" x2="1" y2="1"><stop offset="0.000" stop-color="#114349"/><stop offset="1.000" stop-color="#1f7c79"/></linearGradient>
+    <linearGradient id="wellB" x1="0" y1="0" x2="1" y2="0"><stop offset="0.000" stop-color="#33547e"/><stop offset="1.000" stop-color="#6fc0d0"/></linearGradient>
+    <linearGradient id="wellC" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#1a7071"/><stop offset="1.000" stop-color="#134955"/></linearGradient>
+    <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+  </defs>
+
+  <!-- Tanux Aperture mark (36x36 centered vertically at x=2..38) -->
+  <g transform="translate(2, 3.5) scale(0.15)">
+    <polygon points="120.0,59.0 172.8,89.5 157.2,98.5 120.0,77.0" fill="url(#wellA)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="120.0,18.0 208.3,69.0 172.8,89.5 120.0,59.0" fill="url(#top)"/>
+    <polygon points="172.8,89.5 172.8,150.5 157.2,141.5 157.2,98.5" fill="url(#wellA)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="208.3,69.0 208.3,171.0 172.8,150.5 172.8,89.5" fill="url(#right)"/>
+    <polygon points="172.8,150.5 120.0,181.0 120.0,163.0 157.2,141.5" fill="url(#wellB)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="208.3,171.0 120.0,222.0 120.0,181.0 172.8,150.5" fill="url(#right)"/>
+    <polygon points="120.0,181.0 67.2,150.5 82.8,141.5 120.0,163.0" fill="url(#wellB)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="120.0,222.0 31.7,171.0 67.2,150.5 120.0,181.0" fill="url(#left)"/>
+    <polygon points="67.2,150.5 67.2,89.5 82.8,98.5 82.8,141.5" fill="url(#wellC)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="31.7,171.0 31.7,69.0 67.2,89.5 67.2,150.5" fill="url(#left)"/>
+    <polygon points="67.2,89.5 120.0,59.0 120.0,77.0 82.8,98.5" fill="url(#wellC)" stroke="url(#edge)" stroke-width=".85" stroke-linejoin="round"/>
+    <polygon points="31.7,69.0 120.0,18.0 120.0,59.0 67.2,89.5" fill="url(#top)"/>
+    <polygon points="120.0,18.0 208.3,69.0 172.8,89.5 120.0,59.0" fill="url(#crown)"/>
+    <polygon points="31.7,69.0 120.0,18.0 120.0,59.0 67.2,89.5" fill="url(#top)"/>
+    <polygon points="208.3,69.0 208.3,171.0 172.8,150.5 172.8,89.5" fill="url(#right)"/>
+    <polygon points="31.7,171.0 31.7,69.0 67.2,89.5 67.2,150.5" fill="url(#left)"/>
+    <polygon points="120.0,18.0 208.3,69.0 208.3,171.0 120.0,222.0 31.7,171.0 31.7,69.0" fill="none" stroke="url(#edge)" stroke-width="1.3" stroke-linejoin="round"/>
+    <polygon points="120.0,59.0 172.8,89.5 172.8,150.5 120.0,181.0 67.2,150.5 67.2,89.5" fill="none" stroke="url(#edge)" stroke-width="1" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Pure vector lowercase "tanux" geometric sans wordmark (font-independent, Fedora watermark proportion) -->
+  <g fill="none" stroke="#f2f4f8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- t -->
+    <path d="M 52.5 10.0 L 52.5 27.2 C 52.5 30.2 54.4 31.5 57.2 31.5 L 59.0 31.5"/>
+    <path d="M 48.2 15.6 L 58.4 15.6"/>
+    <!-- a -->
+    <ellipse cx="71.2" cy="23.5" rx="6.6" ry="7.8"/>
+    <path d="M 77.8 15.7 L 77.8 31.3"/>
+    <!-- n -->
+    <path d="M 85.4 31.3 L 85.4 15.7"/>
+    <path d="M 85.4 21.8 C 85.4 17.4 88.6 15.5 92.2 15.5 C 96.0 15.5 98.4 17.8 98.4 21.8 L 98.4 31.3"/>
+    <!-- u -->
+    <path d="M 105.6 15.7 L 105.6 25.4 C 105.6 29.4 108.0 31.5 111.8 31.5 C 115.4 31.5 118.4 29.5 118.4 25.4 L 118.4 15.7"/>
+    <path d="M 118.4 25.0 L 118.4 31.3"/>
+    <!-- x -->
+    <path d="M 126.2 15.8 L 139.6 31.2"/>
+    <path d="M 139.6 15.8 L 126.2 31.2"/>
+  </g>
+</svg>

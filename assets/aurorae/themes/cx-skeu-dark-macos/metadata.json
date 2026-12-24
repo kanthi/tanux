@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Description": "Authentic macOS Dark Mode window decoration with traffic-light controls and hairline borders",
+    "EnabledByDefault": true,
+    "Id": "cx-skeu-dark-macos",
+    "License": "MIT",
+    "Name": "CX-Skeu Dark macOS",
+    "Version": "1.0.0"
+  }
+}

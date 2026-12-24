@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>user-trash-full</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
+<g class="ColorScheme-Text" color="#edf2fb">
+<path d="M4 7H20L18 22H6Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M3 7H21M7 7L8 3L13 5L17 2L19 7M9 12L15 18M15 12L9 18" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

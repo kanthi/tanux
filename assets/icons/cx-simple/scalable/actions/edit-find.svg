@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>edit-find</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M15 15L21 21" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

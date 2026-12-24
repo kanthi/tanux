@@ -22,8 +22,14 @@ OUT_DIR="${ROOT_DIR}/build"
 
 mkdir -p "${GEN_DIR}" "${ISO_CACHE}" "${OUT_DIR}"
 
+# Always stop the OrbStack builder VM after building to free resources for test VMs.
+trap 'orb stop "${VM_NAME}" >/dev/null 2>&1 || true' EXIT
+
 # Ensure RPMs and Kickstarts are fresh
-"${ROOT_DIR}/scripts/build-rpms.sh"
+if [[ "${TANUX_SKIP_RPMS:-0}" != "1" ]]; then
+  "${ROOT_DIR}/scripts/build-rpms.sh"
+fi
+rm -rf "${GEN_DIR}/ks"
 python3 "${ROOT_DIR}/installer/build_configs.py" \
   --out "${GEN_DIR}" \
   --tanux-repo "file://${REPO_DIR}"
@@ -78,7 +84,16 @@ build_live_iso() {
       mount -t tmpfs tmpfs /sys/firmware
       mkdir /sys/firmware/efi
     fi
-    exec livemedia-creator "$@"
+    tmpl_dir="$(mktemp -d)"
+    trap "rm -rf \"${tmpl_dir}\"" EXIT
+    cp -a /usr/share/lorax/templates.d/99-generic/. "${tmpl_dir}/"
+    sed -i -e "s/^set default=\"1\"\$/set default=\"0\"/" \
+      -e "s/^set timeout=60\$/set timeout=5\nset color_normal=light-gray\/black\nset color_highlight=black\/light-cyan/" \
+      -e "s/--class red/--class tanux/g" \
+      -e "s/--class fedora/--class tanux/g" \
+      -e "s/Install @PRODUCT@ @VERSION@ in basic graphics mode/Start @PRODUCT@ @VERSION@ in basic graphics mode/g" \
+      "${tmpl_dir}"/live/config_files/*/grub2-*.cfg
+    livemedia-creator --lorax-templates "${tmpl_dir}" "$@" < /dev/null
   ' tanux-live "${OUT_DIR}" \
     --nomacboot \
     --make-iso \

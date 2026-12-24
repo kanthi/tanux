@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>application-vnd.oasis.opendocument.spreadsheet</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M5 2H14L20 8V22H5Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M6 10H19M6 15H19M11 10V21" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

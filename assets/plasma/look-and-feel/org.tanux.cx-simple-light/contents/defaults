@@ -1,0 +1,12 @@
+[kdeglobals][General]
+ColorScheme=BreezeLight
+
+[kdeglobals][Icons]
+Theme=cx-simple
+
+[plasmarc][Theme]
+name=default
+
+[ksplashrc][KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-simple-light

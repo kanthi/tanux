@@ -1,3 +1,6 @@
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
 [kdeglobals][General]
 ColorScheme=CXSkeuDark
 
@@ -6,3 +9,14 @@ Theme=cx-skeu-dark
 
 [plasmarc][Theme]
 name=cx-skeu-dark
+
+[kwinrc][org.kde.kdecoration2]
+library=org.kde.breeze
+theme=Breeze
+
+[ksplashrc][KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-skeu-dark
+
+[Wallpaper]
+Image=file:///usr/share/backgrounds/tanux/arctic-aurora.jpg

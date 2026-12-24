@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" stroke-linecap="round" stroke-linejoin="round">
+<title>signal-desktop</title>
+<defs>
+<linearGradient id="hardware" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#6395e5"/>
+<stop offset="0.500" stop-color="#25539d"/>
+<stop offset="1.000" stop-color="#123365"/>
+</linearGradient>
+<linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#3579f6"/>
+<stop offset="0.500" stop-color="#244dea"/>
+<stop offset="1.000" stop-color="#163679"/>
+</linearGradient>
+<linearGradient id="enamel" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#e2efff"/>
+<stop offset="0.500" stop-color="#a9d3ff"/>
+<stop offset="1.000" stop-color="#72aaff"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#56b6fd"/>
+<stop offset="0.500" stop-color="#3579f6"/>
+<stop offset="1.000" stop-color="#244dea"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#ffffff"/>
+<stop offset="0.500" stop-color="#c5daf6"/>
+<stop offset="1.000" stop-color="#8298bf"/>
+</linearGradient>
+<linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.000" stop-color="#c2cadc"/>
+<stop offset="0.500" stop-color="#464d5e"/>
+<stop offset="1.000" stop-color="#0a0e16"/>
+</linearGradient>
+</defs>
+<path d="M50 2 C72 2 82 2 90 10 S98 28 98 50 S98 82 90 90 S72 98 50 98 S18 98 10 90 S2 72 2 50 S2 18 10 10 S28 2 50 2Z" fill="url(#base)" stroke="url(#lip)" stroke-width="0.56" opacity="1"/>
+<g transform="translate(10.4 10.4) scale(3.3)">
+<g transform="translate(0 1.26) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="1.26" opacity="0.015"/>
+</g>
+<g transform="translate(0 1.05) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="1.05" opacity="0.018"/>
+</g>
+<g transform="translate(0 0.84) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="0.84" opacity="0.0225"/>
+</g>
+<g transform="translate(0 0.63) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="0.63" opacity="0.03"/>
+</g>
+<g transform="translate(0 0.42) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="0.42" opacity="0.045"/>
+</g>
+<g transform="translate(0 0.21) scale(1)">
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="#071431" stroke="#071431" stroke-width="0.21" opacity="0.09"/>
+</g>
+<path d="M5 18C-6 3 20 -5 22 10Q23 23 10 20L3 22Z" fill="url(#enamel)" stroke="url(#edge)" stroke-width="0.62" opacity="1"/>
+<path d="M6 8Q12 2 18 8M6 14Q12 20 18 14" fill="none" stroke="#163679" stroke-width="1.65" opacity="1"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>org.kde.kwalletmanager</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M2 5H22V21H2Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M3 6L17 2V5M21 11H15V16H21" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-remote</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
+<g class="ColorScheme-Text" color="#edf2fb">
+<path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<g transform="translate(6 7) scale(0.5)"><path d="M2 14H22V21H2Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/><path d="M7 17H7.1M12 17H12.1M12 14V6M7 6H17" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/></g></g>
+</svg>

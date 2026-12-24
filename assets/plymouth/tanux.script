@@ -1,24 +1,158 @@
-Window.SetBackgroundTopColor(0.059, 0.067, 0.090);
-Window.SetBackgroundBottomColor(0.059, 0.067, 0.090);
+// Tanux Plymouth theme: Fedora-style pure black boot screen with
+// 32x32 circular spinner (y=0.70), smooth boot progress bar, and
+// Fedora-proportioned 149x43 [mark] tanux bottom watermark (y=0.96).
 
-logo.image = Image("tanux-logo.png");
-logo.sprite = Sprite(logo.image);
-logo.sprite.SetX(Window.GetWidth() / 2 - logo.image.GetWidth() / 2);
-logo.sprite.SetY(Window.GetHeight() / 2 - logo.image.GetHeight() / 2 - 24);
-logo.sprite.SetOpacity(1);
+Window.SetBackgroundTopColor(0.0, 0.0, 0.0);
+Window.SetBackgroundBottomColor(0.0, 0.0, 0.0);
 
-progress = 0;
+screen_w = Window.GetWidth();
+screen_h = Window.GetHeight();
+
+// 1. Bottom-center watermark (149x43, matching Fedora's default watermark size & alignment)
+watermark.image = Image("tanux-watermark.png");
+watermark.sprite = Sprite(watermark.image);
+watermark.sprite.SetX(Math.Int(screen_w / 2 - watermark.image.GetWidth() / 2));
+watermark.sprite.SetY(Math.Int(screen_h * 0.96 - watermark.image.GetHeight()));
+watermark.sprite.SetZ(10);
+watermark.sprite.SetOpacity(1);
+
+// 2. Fedora-style 32x32 animated spinner centered at y = 0.70
+spinner_base = Image("spinner.png");
+spinner_frames_count = 36;
+for (i = 0; i < spinner_frames_count; i++) {
+  angle = (i * 2.0 * 3.14159265358979) / spinner_frames_count;
+  spinner_frames[i] = spinner_base.Rotate(angle);
+}
+
+spinner.sprite = Sprite(spinner_frames[0]);
+spinner.sprite.SetX(Math.Int(screen_w / 2 - spinner_base.GetWidth() / 2));
+spinner.sprite.SetY(Math.Int(screen_h * 0.70 - spinner_base.GetHeight() / 2));
+spinner.sprite.SetZ(20);
+spinner.sprite.SetOpacity(1);
+
+// 3. Smooth boot progress bar just below the spinner (track #606060, fill #ffffff)
+bar_track.image = Image("progress-track.png");
+bar_fill_base = Image("progress-fill.png");
+bar_w = bar_track.image.GetWidth();
+bar_h = bar_track.image.GetHeight();
+bar_x = Math.Int(screen_w / 2 - bar_w / 2);
+bar_y = Math.Int(screen_h * 0.70 + spinner_base.GetHeight() / 2 + 22);
+
+bar_track.sprite = Sprite(bar_track.image);
+bar_track.sprite.SetX(bar_x);
+bar_track.sprite.SetY(bar_y);
+bar_track.sprite.SetZ(15);
+bar_track.sprite.SetOpacity(1);
+
+bar_fill.sprite = Sprite();
+bar_fill.sprite.SetX(bar_x);
+bar_fill.sprite.SetY(bar_y);
+bar_fill.sprite.SetZ(16);
+bar_fill.sprite.SetOpacity(1);
+
+current_progress = 0.0;
+target_progress = 0.04;
+has_real_progress = 0;
+last_fill_w = -1;
+frame_tick = 0;
+
+fun update_progress_bar(frac) {
+  if (frac < 0.04) frac = 0.04;
+  if (frac > 1.0) frac = 1.0;
+  fill_w = Math.Int(bar_w * frac);
+  if (fill_w < 4) fill_w = 4;
+  if (fill_w != last_fill_w) {
+    bar_fill.sprite.SetImage(bar_fill_base.Scale(fill_w, bar_h));
+    global.last_fill_w = fill_w;
+  }
+}
+
+update_progress_bar(target_progress);
+
 fun refresh_callback() {
-  progress++;
-  pulse = 0.85 + 0.15 * Math.Sin(progress * 0.06);
-  logo.sprite.SetOpacity(pulse);
+  global.frame_tick = global.frame_tick + 1;
+  idx = Math.Int(frame_tick * 0.75) % spinner_frames_count;
+  spinner.sprite.SetImage(spinner_frames[idx]);
+
+  // On live boots without cached boot-duration, gently creep progress up to 88%
+  // while real boot_progress callbacks take over smoothly whenever reported.
+  if (has_real_progress == 0) {
+    synthetic = 0.04 + 0.84 * (1.0 - 1.0 / (1.0 + frame_tick * 0.0025));
+    if (synthetic > target_progress) {
+      global.target_progress = synthetic;
+    }
+  }
+
+  if (current_progress < target_progress) {
+    global.current_progress = current_progress + (target_progress - current_progress) * 0.12;
+    if (target_progress - current_progress < 0.002) {
+      global.current_progress = target_progress;
+    }
+    update_progress_bar(current_progress);
+  }
 }
 Plymouth.SetRefreshFunction(refresh_callback);
 
+fun boot_progress_callback(duration, progress) {
+  if (progress > 0.0) {
+    global.has_real_progress = 1;
+    if (progress > target_progress) {
+      global.target_progress = progress;
+    }
+  }
+}
+Plymouth.SetBootProgressFunction(boot_progress_callback);
+
+// 4. Centered status/boot message above watermark
 message_sprite = Sprite();
-message_sprite.SetPosition(10, Window.GetHeight() - 32, 10000);
+message_sprite.SetZ(30);
 fun message_callback(text) {
-  my_image = Image.Text(text, 0.78, 0.82, 0.90);
-  message_sprite.SetImage(my_image);
+  if (text == "") {
+    message_sprite.SetOpacity(0);
+    return;
+  }
+  msg_img = Image.Text(text, 0.78, 0.80, 0.84, 1.0, "Sans 11");
+  message_sprite.SetImage(msg_img);
+  message_sprite.SetX(Math.Int(screen_w / 2 - msg_img.GetWidth() / 2));
+  message_sprite.SetY(Math.Int(screen_h * 0.96 - watermark.image.GetHeight() - msg_img.GetHeight() - 16));
+  message_sprite.SetOpacity(1);
 }
 Plymouth.SetMessageFunction(message_callback);
+
+// 5. Clean password prompt handling (e.g., LUKS disk unlock)
+prompt_sprite = Sprite();
+prompt_sprite.SetZ(40);
+bullets_sprite = Sprite();
+bullets_sprite.SetZ(40);
+
+fun display_normal_callback() {
+  prompt_sprite.SetOpacity(0);
+  bullets_sprite.SetOpacity(0);
+  spinner.sprite.SetOpacity(1);
+  bar_track.sprite.SetOpacity(1);
+  bar_fill.sprite.SetOpacity(1);
+}
+Plymouth.SetDisplayNormalFunction(display_normal_callback);
+
+fun display_password_callback(prompt, bullets) {
+  spinner.sprite.SetOpacity(0);
+  bar_track.sprite.SetOpacity(0);
+  bar_fill.sprite.SetOpacity(0);
+
+  p_img = Image.Text(prompt, 0.95, 0.96, 0.98, 1.0, "Sans 13");
+  prompt_sprite.SetImage(p_img);
+  prompt_sprite.SetX(Math.Int(screen_w / 2 - p_img.GetWidth() / 2));
+  prompt_sprite.SetY(Math.Int(screen_h * 0.66));
+  prompt_sprite.SetOpacity(1);
+
+  bullet_str = "";
+  for (b = 0; b < bullets; b++) {
+    bullet_str = bullet_str + "*";
+  }
+  b_img = Image.Text(bullet_str, 0.95, 0.96, 0.98, 1.0, "Sans Bold 16");
+  bullets_sprite.SetImage(b_img);
+  bullets_sprite.SetX(Math.Int(screen_w / 2 - b_img.GetWidth() / 2));
+  bullets_sprite.SetY(Math.Int(screen_h * 0.66 + p_img.GetHeight() + 14));
+  bullets_sprite.SetOpacity(1);
+}
+Plymouth.SetDisplayPasswordFunction(display_password_callback);

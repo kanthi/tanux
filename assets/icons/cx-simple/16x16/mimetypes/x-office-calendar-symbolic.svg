@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>x-office-calendar</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M2 5H22V22H2Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M3 10H21M7 3V7M17 3V7" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+<path d="M7 13H11V17H7ZM14 13H18V17H14Z" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</svg>

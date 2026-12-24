@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Name": "CX Simple Dark",
+    "Id": "org.tanux.cx-simple-dark",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Soft enamel launchers and two-tone controls for Plasma"
+  },
+  "KPackageStructure": "Plasma/LookAndFeel"
+}

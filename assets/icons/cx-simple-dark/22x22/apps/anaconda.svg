@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>anaconda</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
+<g class="ColorScheme-Text" color="#edf2fb">
+<path d="M12 1L22 7V17L12 23L2 17V7Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M7 9L12 14L17 9M12 14V20" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

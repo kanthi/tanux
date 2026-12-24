@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="24" viewBox="0 0 144 24">
+  <!-- Maximize traffic light (#28C840) — 12px circle centered in 16x16 slot -->
+  <g id="active" transform="translate(0,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#28c840"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#1aab29" stroke-opacity="0.6" stroke-width="0.5"/>
+  </g>
+  <g id="hover" transform="translate(18,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#28c840"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#1aab29" stroke-opacity="0.7" stroke-width="0.5"/>
+    <path d="M 4.9 8 L 11.1 8 M 8 4.9 L 8 11.1" fill="none" stroke="#004d00" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <g id="pressed" transform="translate(36,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#1d9730"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#157523" stroke-opacity="0.8" stroke-width="0.5"/>
+    <path d="M 4.9 8 L 11.1 8 M 8 4.9 L 8 11.1" fill="none" stroke="#003300" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <g id="inactive" transform="translate(54,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#3e3e42"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#525258" stroke-opacity="0.65" stroke-width="0.5"/>
+  </g>
+  <g id="hover-inactive" transform="translate(72,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#28c840"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#1aab29" stroke-opacity="0.7" stroke-width="0.5"/>
+    <path d="M 4.9 8 L 11.1 8 M 8 4.9 L 8 11.1" fill="none" stroke="#004d00" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <g id="pressed-inactive" transform="translate(90,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#1d9730"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#157523" stroke-opacity="0.8" stroke-width="0.5"/>
+    <path d="M 4.9 8 L 11.1 8 M 8 4.9 L 8 11.1" fill="none" stroke="#003300" stroke-width="1.35" stroke-linecap="round"/>
+  </g>
+  <g id="deactivated" transform="translate(108,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#353539"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#48484d" stroke-opacity="0.5" stroke-width="0.5"/>
+  </g>
+  <g id="deactivated-inactive" transform="translate(126,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#323236"/>
+    <circle cx="8" cy="8" r="5.75" fill="none" stroke="#444449" stroke-opacity="0.45" stroke-width="0.5"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>weather-overcast</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#edf2fb;}</style>
+<g class="ColorScheme-Text" color="#edf2fb">
+<path d="M6 16C0 16 0 8 6 8C7 1 17 1 18 8C24 8 24 16 18 16Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M4 20H20M7 16H17" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

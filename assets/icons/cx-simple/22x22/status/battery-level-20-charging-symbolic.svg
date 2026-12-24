@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>battery-level-20-charging</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#242934;}</style>
+<g class="ColorScheme-Text" color="#242934">
+<path d="M3 9h3.00v6H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.33"/>
+<path d="M2 6H20V18H2ZM22 10V14M13 3L9 12H14L10 21" fill="none" stroke="currentColor" stroke-width="2.15" opacity="1"/>
+</g>
+</svg>

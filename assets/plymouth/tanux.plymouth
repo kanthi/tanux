@@ -1,6 +1,6 @@
 [Plymouth Theme]
 Name=Tanux
-Description=Tanux Aperture boot splash
+Description=Tanux boot splash with Fedora-style spinner, progress bar, and watermark
 ModuleName=script
 
 [script]

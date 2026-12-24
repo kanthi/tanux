@@ -6,3 +6,7 @@ Theme=cx-skue-sqared-dark
 
 [plasmarc][Theme]
 name=cx-skeu-dark
+
+[ksplashrc][KSplash]
+Engine=KSplashQML
+Theme=org.tanux.cx-skue-sqared-dark

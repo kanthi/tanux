@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="24" viewBox="0 0 144 24">
+  <!-- Optional On All Desktops button -->
+  <g id="active" transform="translate(0,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#b8b8be" stroke-width="1.4"/>
+  </g>
+  <g id="hover" transform="translate(18,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#ffffff" fill-opacity="0.14"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#f5f5f7" stroke-width="1.4"/>
+  </g>
+  <g id="pressed" transform="translate(36,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#0a84ff"/>
+    <circle cx="8" cy="8" r="3" fill="#ffffff"/>
+  </g>
+  <g id="inactive" transform="translate(54,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#6e6e73" stroke-width="1.4"/>
+  </g>
+  <g id="hover-inactive" transform="translate(72,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#f5f5f7" stroke-width="1.4"/>
+  </g>
+  <g id="pressed-inactive" transform="translate(90,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="6" fill="#0a84ff"/>
+    <circle cx="8" cy="8" r="3" fill="#ffffff"/>
+  </g>
+  <g id="deactivated" transform="translate(108,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#48484d" stroke-width="1.4"/>
+  </g>
+  <g id="deactivated-inactive" transform="translate(126,0)">
+    <rect width="16" height="16" fill="#000" fill-opacity="0"/>
+    <circle cx="8" cy="8" r="3" fill="none" stroke="#444449" stroke-width="1.4"/>
+  </g>
+</svg>

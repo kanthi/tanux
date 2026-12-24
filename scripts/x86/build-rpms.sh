@@ -16,7 +16,7 @@ mkdir -p "${OUT_REPO}" "${ROOT_DIR}/build/sources"
 
 echo "Packaging asset tarballs..."
 tar -czf "${ROOT_DIR}/build/sources/tanux-assets.tar.gz" -C "${ROOT_DIR}" \
-  assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma
+  assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma assets/aurorae
 tar -czf "${ROOT_DIR}/build/sources/tanux-layouts.tar.gz" -C "${ROOT_DIR}" assets/layouts
 tar -czf "${ROOT_DIR}/build/sources/tanux-hyprland.tar.gz" -C "${ROOT_DIR}" assets/hyprland
 
