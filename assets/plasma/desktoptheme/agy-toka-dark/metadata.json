@@ -1,0 +1,30 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Category": "",
+    "Description": "Minimalist matte-graphite dark Plasma 6 style with centered floating pill dock",
+    "EnabledByDefault": true,
+    "Id": "agy-toka-dark",
+    "License": "MIT",
+    "Name": "AGY Toka Dark",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "5.0",
+  "ContrastEffect": {
+    "enabled": true,
+    "contrast": 0.22,
+    "intensity": 0.44,
+    "saturation": 1.35
+  },
+  "BlurBehindEffect": {
+    "enabled": true
+  },
+  "AdaptiveTransparency": {
+    "enabled": false
+  },
+  "FallbackTheme": "breeze-dark"
+}

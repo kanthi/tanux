@@ -104,11 +104,11 @@ ShowDelay=0
 EOF
 plymouth-set-default-theme -R tanux || plymouth-set-default-theme tanux || true
 
-# System-wide CX Simple Dark Plasma 6, stock KDE Breeze window decorations, and GTK defaults
+# System-wide AGY Toka Dark Plasma 6, stock KDE Breeze window decorations, and GTK defaults
 mkdir -p /etc/xdg /etc/xdg/autostart /etc/gtk-3.0 /etc/gtk-4.0 /usr/local/bin /etc/sddm.conf.d /usr/share/sddm/themes/breeze
 cat > /etc/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=BreezeDark
+ColorScheme=AgyTokaDark
 TerminalApplication=konsole
 XftAntialias=true
 XftHintStyle=hintslight
@@ -119,13 +119,13 @@ smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
 toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=cx-simple-dark
+Theme=agy-plush-dark
 
 [KDE]
 AnimationDurationFactor=1
-LookAndFeelPackage=org.tanux.cx-simple-dark
-DefaultLightLookAndFeel=org.tanux.cx-simple-light
-DefaultDarkLookAndFeel=org.tanux.cx-simple-dark
+LookAndFeelPackage=org.tanux.agy-toka-dark
+DefaultLightLookAndFeel=org.tanux.agy-toka-light
+DefaultDarkLookAndFeel=org.tanux.agy-toka-dark
 ScrollbarLeftClickNavigatesByPage=false
 SingleClick=false
 widgetStyle=Breeze
@@ -136,7 +136,7 @@ EOF
 
 cat > /etc/xdg/plasmarc <<'EOF'
 [Theme]
-name=default
+name=agy-toka-dark
 EOF
 
 cat > /etc/xdg/kwinrc <<'EOF'
@@ -192,7 +192,7 @@ cat > /etc/gtk-3.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=cx-simple-dark
+gtk-icon-theme-name=agy-plush-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -204,7 +204,7 @@ cat > /etc/gtk-4.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=cx-simple-dark
+gtk-icon-theme-name=agy-plush-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -224,14 +224,14 @@ EOF
 # Lock screen wallpaper matching Tanux desktop
 cat > /etc/xdg/kscreenlockerrc <<'EOF'
 [Greeter][Wallpaper][org.kde.image][General]
-Image=/usr/share/backgrounds/tanux/arctic-aurora.jpg
+Image=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
 EOF
 
 # Tanux KDE Plasma startup splash screen (replaces default KDE gear splash)
 cat > /etc/xdg/ksplashrc <<'EOF'
 [KSplash]
 Engine=KSplashQML
-Theme=org.tanux.cx-simple-dark
+Theme=org.tanux.agy-toka-dark
 EOF
 if id liveuser >/dev/null 2>&1; then
   mkdir -p /home/liveuser/.config
@@ -243,7 +243,13 @@ fi
 cat > /etc/xdg/plasma-welcomerc <<'EOF'
 [General]
 ShouldShow=false
+LastSeenVersion=99.0
+LiveEnvironment=false
 EOF
+if id liveuser >/dev/null 2>&1; then
+  cp /etc/xdg/plasma-welcomerc /home/liveuser/.config/plasma-welcomerc
+  chown liveuser:liveuser /home/liveuser/.config/plasma-welcomerc
+fi
 cat > /etc/xdg/autostart/org.kde.plasma-welcome.desktop <<'EOF'
 [Desktop Entry]
 Hidden=true
@@ -253,8 +259,8 @@ EOF
 cat > /usr/share/sddm/themes/breeze/theme.conf.user <<'EOF'
 [General]
 type=image
-color=#1e1e1e
-background=/usr/share/backgrounds/tanux/arctic-aurora.jpg
+color=#161520
+background=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
 EOF
 
 # Replace upstream Fedora logo pixmaps with Tanux Aperture logo
@@ -281,7 +287,7 @@ Current=breeze
 CursorTheme=breeze_cursors
 EOF
 
-# First-login Live Plasma setup: CX Simple Dark scheme/icons/theme, stock Breeze KWin, Sint layout, wallpaper
+# First-login Live Plasma setup: AGY Toka Dark scheme/icons/theme, stock Breeze KWin, floating Frost dock layout, wallpaper
 cat > /usr/local/bin/tanux-live-setup <<'EOF'
 #!/usr/bin/env bash
 set -euo pipefail
@@ -292,27 +298,28 @@ mkdir -p "${{XDG_CONFIG_HOME:-$HOME/.config}}"
 cat > "${{XDG_CONFIG_HOME:-$HOME/.config}}/ksplashrc" <<'KSPLASH_EOF'
 [KSplash]
 Engine=KSplashQML
-Theme=org.tanux.cx-simple-dark
+Theme=org.tanux.agy-toka-dark
 KSPLASH_EOF
 
 for _ in $(seq 1 30); do
   sleep 2
   if command -v plasma-apply-colorscheme >/dev/null 2>&1; then
-    plasma-apply-colorscheme BreezeDark || true
+    plasma-apply-colorscheme AgyTokaDark || true
   fi
   if command -v plasma-apply-desktoptheme >/dev/null 2>&1; then
-    plasma-apply-desktoptheme default || true
+    plasma-apply-desktoptheme agy-toka-dark || true
   fi
   if [ -x /usr/libexec/plasma-changeicons ]; then
-    /usr/libexec/plasma-changeicons cx-simple-dark || true
+    /usr/libexec/plasma-changeicons agy-plush-dark || true
   fi
   busctl --user call org.kde.KWin /KWin org.kde.KWin reconfigure >/dev/null 2>&1 || true
-  if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg >/dev/null 2>&1; then
-    if [ -r /usr/share/tanux/layouts/sint-layout.js ]; then
+  if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/tanux-aperture-dark.jpg >/dev/null 2>&1; then
+    if [ -r /usr/share/tanux/layouts/toka-layout.js ]; then
       busctl --user call org.kde.plasmashell /PlasmaShell \
-        org.kde.PlasmaShell evaluateScript s "$(cat /usr/share/tanux/layouts/sint-layout.js)" || true
+        org.kde.PlasmaShell evaluateScript s "$(cat /usr/share/tanux/layouts/toka-layout.js)" || true
     fi
-    plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/arctic-aurora.jpg || true
+    plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/tanux-aperture-dark.jpg || true
+    pkill -x plasma-welcome >/dev/null 2>&1 || true
     mkdir -p "$(dirname "$stamp")"
     touch "$stamp"
     exit 0

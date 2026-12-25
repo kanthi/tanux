@@ -1,0 +1,17 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Category": "",
+    "Description": "Minimalist dark Tanux global theme with slim top bar, centered floating pill dock, matte-graphite surfaces, and sculpted icons",
+    "Id": "org.tanux.agy-toka-dark",
+    "License": "MIT",
+    "Name": "AGY Toka Dark",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-MainScript": "defaults"
+}

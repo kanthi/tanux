@@ -1,0 +1,11 @@
+[Settings]
+fallbackTheme=breeze-light
+
+[ContrastEffect]
+enabled=true
+contrast=0.14
+intensity=0.85
+saturation=1.35
+
+[AdaptiveTransparency]
+enabled=false

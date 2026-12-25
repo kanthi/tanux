@@ -1,0 +1,30 @@
+{
+  "KPlugin": {
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Category": "",
+    "Description": "Minimalist matte-graphite light Plasma 6 style with centered floating pill dock",
+    "EnabledByDefault": true,
+    "Id": "agy-toka-light",
+    "License": "MIT",
+    "Name": "AGY Toka Light",
+    "Version": "2.0.0"
+  },
+  "X-Plasma-API": "5.0",
+  "ContrastEffect": {
+    "enabled": true,
+    "contrast": 0.14,
+    "intensity": 0.85,
+    "saturation": 1.35
+  },
+  "BlurBehindEffect": {
+    "enabled": true
+  },
+  "AdaptiveTransparency": {
+    "enabled": false
+  },
+  "FallbackTheme": "breeze-light"
+}

@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        11%{?dist}
+Release:        16%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, Plasma themes, and Aurorae window decorations
 License:        MIT
 BuildArch:      noarch
@@ -51,6 +51,8 @@ done
 cp -a assets/aurorae/themes/* %{buildroot}%{_datadir}/aurorae/themes/
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-light/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuLight.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuDark.colors
+install -Dm0644 assets/plasma/desktoptheme/agy-toka-light/colors %{buildroot}%{_datadir}/color-schemes/AgyTokaLight.colors
+install -Dm0644 assets/plasma/desktoptheme/agy-toka-dark/colors %{buildroot}%{_datadir}/color-schemes/AgyTokaDark.colors
 
 %files
 %{_datadir}/pixmaps/tanux-logo.svg
@@ -58,6 +60,7 @@ install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_da
 %{_datadir}/plymouth/themes/tanux/
 %{_datadir}/backgrounds/tanux/
 %{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
+%{_datadir}/icons/agy-*
 %{_datadir}/icons/cx-*
 %{_datadir}/icons/tanix-*
 %{_datadir}/icons/b2f
@@ -65,3 +68,5 @@ install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_da
 %{_datadir}/aurorae/themes/*
 %{_datadir}/color-schemes/CXSkeuLight.colors
 %{_datadir}/color-schemes/CXSkeuDark.colors
+%{_datadir}/color-schemes/AgyTokaLight.colors
+%{_datadir}/color-schemes/AgyTokaDark.colors
