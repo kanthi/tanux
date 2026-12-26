@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>syncthing</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff"><g opacity="0.36"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M6 10L17 6L15 17ZM17 6L21 9M15 17L10 21" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="10" r="2.4" fill="currentColor" stroke="none" stroke-width="0.7"/><circle cx="17" cy="6" r="2.4" fill="currentColor" stroke="none" stroke-width="0.7"/><circle cx="15" cy="17" r="2.4" fill="currentColor" stroke="none" stroke-width="0.7"/></g>
+</svg>

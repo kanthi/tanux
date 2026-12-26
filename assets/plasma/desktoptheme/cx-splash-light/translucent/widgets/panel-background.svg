@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="128" viewBox="0 0 64 128">
+<g transform="translate(0 0)" fill="#ecdaf2">
+<g id="center"><path d="M18 18h24v24h-24Z" opacity="0.36"/></g>
+<g id="top"><path d="M18 2h24v16h-24Z" opacity="0.36"/></g>
+<g id="bottom"><path d="M18 42h24v16h-24Z" opacity="0.36"/></g>
+<g id="left"><path d="M2 18h16v24H2Z" opacity="0.36"/></g>
+<g id="right"><path d="M42 18h16v24h-16Z" opacity="0.36"/></g>
+<g id="topleft"><path d="M2 18a16 16 0 0 1 16 -16v16Z" opacity="0.36"/></g>
+<g id="topright"><path d="M42 2a16 16 0 0 1 16 16h-16Z" opacity="0.36"/></g>
+<g id="bottomleft"><path d="M2 42a16 16 0 0 0 16 16v-16Z" opacity="0.36"/></g>
+<g id="bottomright"><path d="M42 58a16 16 0 0 0 16 -16h-16Z" opacity="0.36"/></g>
+</g>
+<rect id="hint-top-margin" x="57" y="1" width="2" height="5" opacity="0"/>
+<rect id="hint-bottom-margin" x="57" y="1" width="2" height="5" opacity="0"/>
+<rect id="hint-left-margin" x="57" y="1" width="5" height="2" opacity="0"/>
+<rect id="hint-right-margin" x="57" y="1" width="5" height="2" opacity="0"/>
+<g transform="translate(0 64)" fill="#ecdaf2">
+<g id="floating-center"><path d="M18 18h24v24h-24Z" opacity="0.36"/></g>
+<g id="floating-top"><path d="M18 2h24v16h-24Z" opacity="0.36"/></g>
+<g id="floating-bottom"><path d="M18 42h24v16h-24Z" opacity="0.36"/></g>
+<g id="floating-left"><path d="M2 18h16v24H2Z" opacity="0.36"/></g>
+<g id="floating-right"><path d="M42 18h16v24h-16Z" opacity="0.36"/></g>
+<g id="floating-topleft"><path d="M2 18a16 16 0 0 1 16 -16v16Z" opacity="0.36"/></g>
+<g id="floating-topright"><path d="M42 2a16 16 0 0 1 16 16h-16Z" opacity="0.36"/></g>
+<g id="floating-bottomleft"><path d="M2 42a16 16 0 0 0 16 16v-16Z" opacity="0.36"/></g>
+<g id="floating-bottomright"><path d="M42 58a16 16 0 0 0 16 -16h-16Z" opacity="0.36"/></g>
+</g>
+<rect id="floating-hint-top-margin" x="57" y="65" width="2" height="5" opacity="0"/>
+<rect id="floating-hint-bottom-margin" x="57" y="65" width="2" height="5" opacity="0"/>
+<rect id="floating-hint-left-margin" x="57" y="65" width="5" height="2" opacity="0"/>
+<rect id="floating-hint-right-margin" x="57" y="65" width="5" height="2" opacity="0"/>
+</svg>

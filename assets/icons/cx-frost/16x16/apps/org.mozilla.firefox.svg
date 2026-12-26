@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>org.mozilla.firefox</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c">
+<path d="M3 8L7 10Q4 1 13 2Q11 5 14 7Q19 11 17 15Q22 12 19 5C29 20 8 29 3 17Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M4 10Q7 13 11 12Q7 16 13 18" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

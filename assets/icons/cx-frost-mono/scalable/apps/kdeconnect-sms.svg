@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6.729 -6.729 113.457 113.457" stroke-linejoin="round" stroke-linecap="round">
+<title>kdeconnect-sms</title>
+<defs>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.925"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.604"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.263"/><stop offset="1.0000" stop-color="#e0e0e0" stop-opacity="0.200"/></linearGradient>
+<linearGradient id="ink" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#939393" stop-opacity="1.000"/><stop offset="0.3333" stop-color="#585858" stop-opacity="1.000"/><stop offset="0.6667" stop-color="#383838" stop-opacity="1.000"/><stop offset="1.0000" stop-color="#262626" stop-opacity="1.000"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#bcbcbc" stroke="none" stroke-width="0.7"/></g><g opacity="0.11"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><rect x="21" y="18" width="38" height="64" rx="8" fill="url(#glass)" stroke="none" stroke-width="0.7"/><rect x="32" y="23" width="16" height="3" rx="1.5" fill="url(#ink)" stroke="none" stroke-width="0.7"/><circle cx="40" cy="75" r="2" fill="url(#ink)" stroke="none" stroke-width="0.7"/><path d="M44 42Q44 36 51 36H76Q82 36 82 42V58Q82 64 74 64L76 72L64 64H51Q44 64 44 57Z" fill="url(#ink)" stroke="none" stroke-width="0.7"/>
+</svg>

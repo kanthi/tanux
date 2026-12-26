@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>network-wired</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M2 14H22V21H2Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M7 17H7.1M12 17H12.1M12 14V6M7 6H17" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

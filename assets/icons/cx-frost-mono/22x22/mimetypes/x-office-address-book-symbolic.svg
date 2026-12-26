@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>x-office-address-book</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M2 22C2 10 22 10 22 22Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M7 7a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</svg>

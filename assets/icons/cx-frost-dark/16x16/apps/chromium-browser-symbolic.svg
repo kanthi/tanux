@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>chromium-browser</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M9 9L5 4M15 9H21M10 15L7 20M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

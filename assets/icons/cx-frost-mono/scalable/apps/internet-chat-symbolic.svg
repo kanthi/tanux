@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>internet-chat</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020"><g opacity="0.36"><path d="M12 2Q22 2 22 11Q22 15 19 18L21 22L15 20Q2 22 2 11Q2 2 12 2Z" fill="currentColor" stroke="none" stroke-width="0.7"/></g><circle cx="9" cy="9" r="1.25" fill="currentColor" stroke="none" stroke-width="0.7"/><circle cx="15" cy="9" r="1.25" fill="currentColor" stroke="none" stroke-width="0.7"/><path d="M7 13Q12 18 17 13" fill="none" stroke="currentColor" stroke-width="2"/></g>
+</svg>

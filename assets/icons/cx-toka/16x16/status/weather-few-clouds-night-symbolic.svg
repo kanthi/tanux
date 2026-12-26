@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>weather-few-clouds-night</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#202939;} .ColorScheme-Highlight {color:#175fc0;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#202939"><path d="M6 16C0 16 0 8 6 8C7 1 17 1 18 8C24 8 24 16 18 16Z" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<path d="M18 2Q16 8 22 8Q13 12 18 2Z" fill="none" stroke="currentColor" stroke-width="1.833" opacity="1" />
+</g>
+</svg>

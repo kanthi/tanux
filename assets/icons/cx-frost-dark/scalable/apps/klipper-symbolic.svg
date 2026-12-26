@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>klipper</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M4 5H20V22H4Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M9 3H15V7H9ZM8 12H16M8 16H14" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

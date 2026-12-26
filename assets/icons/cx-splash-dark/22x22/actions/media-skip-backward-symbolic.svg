@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>media-skip-backward</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8f1ff;}</style>
+<g class="ColorScheme-Text" color="#f8f1ff">
+<path d="M4 4V20" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M6 12L20 3V21Z" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</svg>

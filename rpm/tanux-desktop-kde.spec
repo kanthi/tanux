@@ -1,6 +1,6 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        14%{?dist}
+Release:        16%{?dist}
 Summary:        Tanux KDE Plasma desktop profile (AGY Toka Dark theme, floating Frost dock, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
@@ -8,7 +8,7 @@ BuildArch:      noarch
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-16
+Requires:       tanux-branding >= 45.0-20
 Requires:       xdg-user-dirs
 Requires:       plasma-desktop
 Requires:       plasma-nm
@@ -134,8 +134,35 @@ autoload=true
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/kscreenlockerrc <<'EOF'
+[Daemon]
+Autolock=false
+LockOnResume=false
+
 [Greeter][Wallpaper][org.kde.image][General]
 Image=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
+EOF
+
+cat > %{buildroot}%{_sysconfdir}/xdg/powerdevilrc <<'EOF'
+[AC][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[AC][SuspendAndShutdown]
+AutoSuspendAction=0
+
+[Battery][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[Battery][SuspendAndShutdown]
+AutoSuspendAction=0
+
+[LowBattery][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[LowBattery][SuspendAndShutdown]
+AutoSuspendAction=0
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/ksplashrc <<'EOF'
@@ -203,6 +230,7 @@ EOF
 %config(noreplace) %{_sysconfdir}/xdg/breezerc
 %config(noreplace) %{_sysconfdir}/xdg/kded6rc
 %config(noreplace) %{_sysconfdir}/xdg/kscreenlockerrc
+%config(noreplace) %{_sysconfdir}/xdg/powerdevilrc
 %config(noreplace) %{_sysconfdir}/xdg/ksplashrc
 %config(noreplace) %{_sysconfdir}/gtk-3.0/settings.ini
 %config(noreplace) %{_sysconfdir}/gtk-4.0/settings.ini

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>accessories-calculator</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M2 2H22V22H2Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M5 8H11M8 5V11M14 8H19M5 15L10 20M5 20L10 15M14 16H19M14 19H19" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

@@ -10,7 +10,7 @@ title-text: ""
 + label {
     left = 50%-222
     top = 50%-257
-    text = "TANUX    /    CX MODERN"
+    text = "TANUX    /    45"
     color = "#9ee6ff"
 }
 + boot_menu {

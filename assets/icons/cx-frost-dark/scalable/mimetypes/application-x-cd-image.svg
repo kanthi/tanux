@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" stroke-linejoin="round" stroke-linecap="round">
+<title>application-x-cd-image</title>
+<defs>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.690"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.337"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.149"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.071"/></linearGradient>
+<linearGradient id="ice" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#e2edff" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#929bac" stop-opacity="0.922"/></linearGradient>
+</defs>
+<path d="M20 17Q20 9 28 9H57L80 32V83Q80 91 72 91H28Q20 91 20 83Z" fill="#34363d" stroke="#92959c" stroke-width="1"/><path d="M20 17Q20 9 28 9H57L80 32V83Q80 91 72 91H28Q20 91 20 83Z" fill="url(#glass)" stroke="none" stroke-width="0.7"/><path d="M57 9V25Q57 32 64 32H80Z" fill="url(#ice)" stroke="none" stroke-width="0.7"/><g opacity="1" transform="translate(50 58) scale(1.95833) translate(-12 -12)"><path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="#f8faff" stroke="none" stroke-width="2" opacity="0.36" />
+<path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M15 6L17 4M7 20L9 18" fill="none" stroke="#f8faff" stroke-width="2" opacity="1" />
+</g>
+</svg>

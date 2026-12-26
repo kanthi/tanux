@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>mullvad-vpn</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c"><g opacity="0.36"><path d="M12 1L21 4V10Q21 18 12 23Q3 18 3 10V4Z" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M5 14Q9 6 13 8L18 12L15 16H10L8 14Z" fill="currentColor" stroke="none" stroke-width="0.7"/><circle cx="16" cy="9" r="1.2" fill="currentColor" stroke="none" stroke-width="0.7"/></g>
+</svg>

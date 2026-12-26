@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-cloud</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4efff;} .ColorScheme-Highlight {color:#bba0ff;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#f4efff"><path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<g transform="translate(6 7) scale(0.5)"><path d="M6 20C-1 20 -1 10 5 10C6 1 18 1 18 10C25 10 25 20 18 20Z" fill="currentColor" stroke="currentColor" stroke-width="3.667" opacity="1" fill-opacity=".1" /><path d="M5 10C6 1 18 1 18 10" fill="none" stroke="currentColor" stroke-width="3.667" opacity="1" /></g></g>
+</svg>

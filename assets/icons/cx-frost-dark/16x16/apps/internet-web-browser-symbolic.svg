@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>internet-web-browser</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M2 12H22M12 2Q3 12 12 22Q21 12 12 2Z" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

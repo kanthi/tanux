@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-images</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4efff;} .ColorScheme-Highlight {color:#bba0ff;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#f4efff"><path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<g transform="translate(6 7) scale(0.5)"><path d="M2 3H22V21H2Z" fill="currentColor" stroke="currentColor" stroke-width="3.667" opacity="1" fill-opacity=".1" /><path d="M3 18L9 12L13 16L17 11L21 15" fill="none" stroke="currentColor" stroke-width="3.667" opacity="1" /><path d="M5 8a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0" fill="currentColor" stroke="none" stroke-width="2" opacity="1" /></g></g>
+</svg>

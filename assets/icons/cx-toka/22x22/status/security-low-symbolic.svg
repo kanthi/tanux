@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" stroke-linecap="round" stroke-linejoin="round">
+<title>security-low</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#202939;} .ColorScheme-Highlight {color:#175fc0;}</style><g transform="translate(11 11) scale(0.727273) translate(-12 -12)" class="ColorScheme-Text" color="#202939"><path d="M12 2L21 5Q21 18 12 22Q3 18 3 5Z" fill="currentColor" stroke="currentColor" stroke-width="1.375" opacity="1" fill-opacity=".1" />
+<path d="M8 9L16 16M16 9L8 16" fill="none" stroke="currentColor" stroke-width="1.375" opacity="1" />
+</g>
+</svg>

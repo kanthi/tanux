@@ -31,6 +31,37 @@ New KDE profiles and the live session start in **CX Simple Dark**. Select **CX S
 
 Choose **CX Simple Light** or **CX Simple Dark** in Plasma’s Global Theme settings to pair the icon set with Breeze colors and the Tanux startup splash. To switch icons alone, select **CX Simple** or **CX Simple Dark** under Icons. The [light](assets/icons/cx-simple/index.theme) and [dark](assets/icons/cx-simple-dark/index.theme) variants use the same names, with compact symbols for toolbars and status indicators.
 
+### CX Frost
+
+**CX Frost** comes in Light, Dark, Monochrome Light and Monochrome Dark. Borderless translucent SVG tiles let the wallpaper show through. The dock and widgets use the same soft edges and keep an opaque fallback. Dolphin folders have distinct badges in all four editions.
+
+The Tanux branding RPM includes all four variants. To install them separately on Plasma 6 with Breeze, extract `build/cx-frost-kde.tar.gz` into `${XDG_DATA_HOME:-$HOME/.local/share}`, preserving symbolic links.
+
+Choose **System Settings → Colors & Themes → Global Theme** for matching icons, Plasma style, colors and startup screen. Leave **Desktop layout** unchecked to keep your panels. Selecting it replaces the panel layout with a compact floating dock on the left and a tray and clock at the top right. For icons alone, use **Colors & Themes → Icons**.
+
+To regenerate the four variants and validate the archive, run these commands from the repository root with Python 3.12+ and Node.js. Frost extends the CX Splash icon inventory with additional launchers, tray states, small icons and 32 px controls. The archive check compares every variant against the combined SVG paths of the other Tanux themes, including case-sensitive Linux aliases.
+
+```sh
+python3 scripts/splash/frost.py
+node scripts/splash/test-dock.js assets/plasma/look-and-feel/org.tanux.cx-frost-light/contents/layouts/org.kde.plasma.desktop-layout.js cx-frost
+```
+
+### CX Splash
+
+**CX Splash** comes in Light, Dark, Monochrome Light and Monochrome Dark. Each includes a matching icon set, Plasma style, color scheme and Tanux startup screen. The monochrome variants use silver and graphite shading. All four cover the CX Simple paths and add the Apps grid and extra launchers. See the [icon design notes](scripts/splash/DESIGN.md).
+
+In Plasma 6, choose a variant in **System Settings → Colors & Themes → Global Theme**. Select **Desktop layout** to replace the panel layout with a floating left dock and a separate top-right tray and clock. The dock pins available apps in reference order and skips missing applications. Leave the layout unchecked to preserve existing panels. For icons alone, use **Colors & Themes → Icons**.
+
+The Tanux branding RPM includes all four variants. For standalone installation, extract `build/cx-splash-kde.tar.gz` into `${XDG_DATA_HOME:-$HOME/.local/share}` on a Plasma 6 system with Breeze. Preserve symbolic links during extraction.
+
+Rebuild the artwork and verify the archive from the repository root with Python 3.12+ and Node.js.
+
+```sh
+python3 scripts/splash/build.py
+node scripts/splash/test-dock.js
+python3 scripts/splash/package.py
+```
+
 ### CX-Skeu
 
 In Plasma 6, open **System Settings → Colors & Themes → Global Theme** and choose **CX-Skeu Light** or **CX-Skeu Dark**. Each preset selects the matching SVG icons, Plasma style and application colors. Both preserve your existing panel layout and wallpaper.

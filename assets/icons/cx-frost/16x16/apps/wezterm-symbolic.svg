@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>wezterm</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c"><g opacity="0.36"><rect x="1" y="4" width="22" height="16" rx="3" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M5 9L8 16L12 10L16 16L19 9" fill="none" stroke="currentColor" stroke-width="2.4"/></g>
+</svg>

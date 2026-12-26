@@ -129,7 +129,18 @@ else
   rm -rf "/work/build/lmc-live-${ARCH}" "/work/build/lmc-live-${ARCH}.log" "/work/build/reuse-rootfs.img"
 fi
 
+tmpl_dir="$(mktemp -d)"
+trap 'rm -rf "${tmpl_dir}"' EXIT
+cp -a /usr/share/lorax/templates.d/99-generic/. "${tmpl_dir}/"
+sed -i -e 's/^set default="1"$/set default="0"/' \
+  -e 's/^set timeout=60$/set timeout=5\nset color_normal=light-gray\/black\nset color_highlight=black\/light-cyan/' \
+  -e 's/--class red/--class tanux/g' \
+  -e 's/--class fedora/--class tanux/g' \
+  -e 's/Install @PRODUCT@ @VERSION@ in basic graphics mode/Start @PRODUCT@ @VERSION@ in basic graphics mode/g' \
+  "${tmpl_dir}"/live/config_files/*/grub2-*.cfg
+
 if ! livemedia-creator \
+  --lorax-templates "${tmpl_dir}" \
   --make-iso \
   --no-virt \
   --iso-only \

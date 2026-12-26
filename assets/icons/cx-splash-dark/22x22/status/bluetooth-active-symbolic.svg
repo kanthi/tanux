@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>bluetooth-active</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8f1ff;}</style>
+<g class="ColorScheme-Text" color="#f8f1ff">
+<path d="M11 2L18 7L11 12L18 17L11 22Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M6 7L18 17L11 22V2L18 7L6 17" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

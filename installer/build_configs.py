@@ -221,11 +221,44 @@ Variant=Live Desktop
 UseOSReleaseVersion=true
 EOF
 
-# Lock screen wallpaper matching Tanux desktop
+# Lock screen wallpaper + disable idle screen-off / dimming / auto-lock / auto-suspend
 cat > /etc/xdg/kscreenlockerrc <<'EOF'
+[Daemon]
+Autolock=false
+LockOnResume=false
+
 [Greeter][Wallpaper][org.kde.image][General]
 Image=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
 EOF
+
+cat > /etc/xdg/powerdevilrc <<'EOF'
+[AC][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[AC][SuspendAndShutdown]
+AutoSuspendAction=0
+
+[Battery][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[Battery][SuspendAndShutdown]
+AutoSuspendAction=0
+
+[LowBattery][Display]
+DimDisplayWhenIdle=false
+TurnOffDisplayWhenIdle=false
+
+[LowBattery][SuspendAndShutdown]
+AutoSuspendAction=0
+EOF
+if id liveuser >/dev/null 2>&1; then
+  mkdir -p /home/liveuser/.config
+  cp /etc/xdg/kscreenlockerrc /home/liveuser/.config/kscreenlockerrc
+  cp /etc/xdg/powerdevilrc /home/liveuser/.config/powerdevilrc
+  chown liveuser:liveuser /home/liveuser/.config/kscreenlockerrc /home/liveuser/.config/powerdevilrc
+fi
 
 # Tanux KDE Plasma startup splash screen (replaces default KDE gear splash)
 cat > /etc/xdg/ksplashrc <<'EOF'

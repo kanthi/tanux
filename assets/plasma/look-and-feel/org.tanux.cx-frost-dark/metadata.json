@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "CX Frost Dark",
+    "License": "MIT",
+    "Version": "1.1.0",
+    "Description": "Frosted glass icons and a compact floating dock",
+    "Id": "org.tanux.cx-frost-dark"
+  }
+}

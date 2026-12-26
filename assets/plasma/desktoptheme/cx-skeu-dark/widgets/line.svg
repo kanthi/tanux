@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5" height="3" viewBox="0 0 5 3">
+  <g id="vertical-line">
+    <rect x="0" y="0" width="1" height="3" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+  <g id="horizontal-line">
+    <rect x="2" y="1" width="3" height="1" fill="#ffffff" fill-opacity="0.14"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>applications-science</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8f1ff;}</style>
+<g class="ColorScheme-Text" color="#f8f1ff">
+<path d="M8 3H16V10L22 21H2L8 10Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M7 3H17M6 14H18M8 10V3M16 10V3" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

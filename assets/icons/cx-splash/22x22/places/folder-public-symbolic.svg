@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-public</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#382a41;}</style>
+<g class="ColorScheme-Text" color="#382a41">
+<path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<g transform="translate(6 7) scale(0.5)"><path d="M5 12L18 5V19Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/><path d="M18 5L5 12L18 19" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/><path d="M2 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M15 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M15 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/></g></g>
+</svg>

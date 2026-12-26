@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "CX Splash Dark",
+    "License": "MIT",
+    "Version": "1.1.0",
+    "Description": "Glossy rounded icons, a lavender Apps grid and a vertical floating dock",
+    "Id": "cx-splash-dark"
+  }
+}

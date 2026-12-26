@@ -3,7 +3,7 @@
   "KPlugin": {
     "Authors": [
       {
-        "Name": "Tanix"
+        "Name": "Tanux"
       }
     ],
     "Category": "System Information",
@@ -12,7 +12,7 @@
     "Icon": "configure",
     "Id": "org.tanix.controlcenter",
     "License": "MIT",
-    "Name": "Tanix Control Center",
+    "Name": "Tanux Control Center",
     "Version": "1.0.0"
   },
   "X-Plasma-API-Minimum-Version": "6.0"

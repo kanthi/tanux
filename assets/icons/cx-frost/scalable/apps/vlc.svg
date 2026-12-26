@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6.729 -6.729 113.457 113.457" stroke-linejoin="round" stroke-linecap="round">
+<title>vlc</title>
+<defs>
+<linearGradient id="amber" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#fff1a3" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#ffb32d" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#c66a07" stop-opacity="0.922"/></linearGradient>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#ffb32d" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#ffb32d" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#ffb32d" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#ffb32d" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="milk" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.918"/><stop offset="0.6667" stop-color="#f8faff" stop-opacity="0.706"/><stop offset="1.0000" stop-color="#e1e5ef" stop-opacity="0.545"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#b4bcd0" stroke="none" stroke-width="0.7"/></g><g opacity="0.53"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><path d="M21 74L31 66L46 20Q50 15 54 20L69 66L79 74L50 83Z" fill="url(#amber)" stroke="none" stroke-width="0.7"/><path d="M41 35Q50 40 59 35L62 44Q50 49 38 44ZM35 53Q50 60 65 53L68 62Q50 69 32 62Z" fill="url(#milk)" stroke="none" stroke-width="0.7"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>vlc</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c">
+<path d="M4 20L10 3H14L20 20Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M3 21H21M8 10H16M6 15H18" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

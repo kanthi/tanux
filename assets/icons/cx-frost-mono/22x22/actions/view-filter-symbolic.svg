@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>view-filter</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M2 4H22L14 13V19L10 21V13Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M3 4H21M10 13V21L14 19V13" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

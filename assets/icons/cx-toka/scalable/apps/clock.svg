@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>clock</title>
+<circle cx="24" cy="24" r="20" fill="#2b628b"/><circle cx="24" cy="24" r="17" fill="#fafafa"/><path d="M15 17L24 24L36 15" fill="none" stroke="#263246" stroke-width="2.8"/><circle cx="24" cy="24" r="2" fill="#ea5641"/>
+</svg>

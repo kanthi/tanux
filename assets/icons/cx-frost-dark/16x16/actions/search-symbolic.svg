@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>search</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M15 15L21 21" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

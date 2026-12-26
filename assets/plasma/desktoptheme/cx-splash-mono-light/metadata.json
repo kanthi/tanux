@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "CX Splash Monochrome Light",
+    "License": "MIT",
+    "Version": "1.1.0",
+    "Description": "Satin graphite and silver icons with a vertical floating dock",
+    "Id": "cx-splash-mono-light"
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" stroke-linejoin="round" stroke-linecap="round">
+<title>network-workgroup</title>
+<defs>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.000"/></radialGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#bcbcbc" stroke="none" stroke-width="0.7"/></g><g opacity="0.11"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><g opacity="1" transform="translate(50 50) scale(2.83333) translate(-12 -12)"><path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="#383838" stroke="none" stroke-width="2" opacity="0.36" />
+<path d="M2 12H22M12 2Q3 12 12 22Q21 12 12 2Z" fill="none" stroke="#383838" stroke-width="2" opacity="1" />
+</g>
+</svg>

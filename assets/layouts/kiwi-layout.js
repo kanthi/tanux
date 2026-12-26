@@ -1,8 +1,8 @@
-// Tanix Kiwi Plasma 6 layout: macOS Tahoe / Liquid Gel desktop built purely
+// Tanux Kiwi Plasma 6 layout: macOS Tahoe / Liquid Gel desktop built purely
 // from stock KDE Plasma 6 widgets (zero external plugins).
 //
 //   - Slim translucent top global menu bar (26px):
-//       Tanix Kiwi menu, active window Global Menu, spacer, System Tray,
+//       Tanux Kiwi menu, active window Global Menu, spacer, System Tray,
 //       and single-line Date & Time clock.
 //   - Centered floating Liquid Gel pill dock (60px):
 //       Full-screen Application Dashboard (Launchpad-style), pinned & running
@@ -71,7 +71,7 @@ dock.alignment = "center";
 dock.floating = true;
 dock.hiding = "dodgewindows";
 
-var dash = dock.addWidget("org.kde.plasma.kickerdash");
+var dash = dock.addWidget("org.kde.plasma.kickoff");
 dash.currentConfigGroup = ["General"];
 dash.writeConfig("icon", "applications-other");
 dash.reloadConfig();

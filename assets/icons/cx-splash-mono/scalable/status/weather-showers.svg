@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>weather-showers</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M6 16C0 16 0 8 6 8C7 1 17 1 18 8C24 8 24 16 18 16Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M7 17L5 21M13 17L11 21M19 17L17 21" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

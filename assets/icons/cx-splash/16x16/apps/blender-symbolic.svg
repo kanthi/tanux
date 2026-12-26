@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>blender</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#382a41;}</style>
+<g class="ColorScheme-Text" color="#382a41">
+<path d="M4 14a9 7 0 1 0 18 0a9 7 0 1 0 -18 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M2 8H14L9 3M2 16L9 9M10 14a4 3 0 1 0 8 0a4 3 0 1 0 -8 0" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

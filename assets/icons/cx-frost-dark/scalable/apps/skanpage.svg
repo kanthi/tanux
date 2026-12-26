@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6.729 -6.729 113.457 113.457" stroke-linejoin="round" stroke-linecap="round">
+<title>skanpage</title>
+<defs>
+<linearGradient id="aqua" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#a5ffff" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#21ccec" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#057198" stop-opacity="0.922"/></linearGradient>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#21ccec" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#21ccec" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#21ccec" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#21ccec" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.690"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.337"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.149"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.071"/></linearGradient>
+<linearGradient id="ink" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="1.000"/><stop offset="0.3333" stop-color="#f9fafb" stop-opacity="1.000"/><stop offset="0.6667" stop-color="#ebeef3" stop-opacity="0.749"/><stop offset="1.0000" stop-color="#a8afba" stop-opacity="0.671"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#121523" stroke="none" stroke-width="0.7"/></g><g opacity="0.53"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><rect x="26" y="18" width="48" height="63" rx="6" fill="url(#glass)" stroke="none" stroke-width="0.7"/><path d="M34 31H66M34 39H55M34 61H57M34 69H65" fill="none" stroke="url(#ink)" stroke-width="3.2"/><rect x="15" y="46" width="70" height="8" rx="4" fill="url(#aqua)" stroke="none" stroke-width="0.7"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "CX Toka Dark",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Compact floating dock, tinted folders and fine symbolic controls",
+    "Id": "org.tanux.cx-toka-dark"
+  }
+}

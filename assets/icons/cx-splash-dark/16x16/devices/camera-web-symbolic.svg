@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>camera-web</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8f1ff;}</style>
+<g class="ColorScheme-Text" color="#f8f1ff">
+<path d="M4 10a8 8 0 1 0 16 0a8 8 0 1 0 -16 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M9 10a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M7 21H17" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

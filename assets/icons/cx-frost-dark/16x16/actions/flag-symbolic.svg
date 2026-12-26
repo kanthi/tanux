@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>flag</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M5 3Q9 1 13 4T22 4V14Q18 16 13 13T5 13Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M5 3V22M5 4Q9 2 13 5T21 5" fill="none" stroke="currentColor" stroke-width="2.2" opacity="1"/>
+</g>
+</svg>

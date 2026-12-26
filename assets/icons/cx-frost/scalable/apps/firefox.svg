@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6.729 -6.729 113.457 113.457" stroke-linejoin="round" stroke-linecap="round">
+<title>firefox</title>
+<defs>
+<linearGradient id="amber" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#fff1a3" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#ffb32d" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#c66a07" stop-opacity="0.922"/></linearGradient>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#ffb32d" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#ffb32d" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#ffb32d" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#ffb32d" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="red" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffad86" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#ff443d" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#b82415" stop-opacity="0.922"/></linearGradient>
+<linearGradient id="violet" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#efbaff" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#b454fa" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#6126ce" stop-opacity="0.922"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#b4bcd0" stroke="none" stroke-width="0.7"/></g><g opacity="0.53"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><circle cx="50" cy="52" r="25" fill="url(#violet)" stroke="none" stroke-width="0.7"/><path d="M33 28Q22 43 41 44L50 49Q40 49 34 56Q45 72 62 59Q73 49 56 31Q51 25 55 14Q59 21 69 27C97 50 74 94 39 80Q10 70 20 33L24 40Z" fill="url(#amber)" stroke="none" stroke-width="0.7"/><path d="M20 46Q26 76 54 72Q74 69 81 49Q78 82 49 82Q22 81 20 46Z" fill="url(#red)" stroke="none" stroke-width="0.7"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" stroke-linejoin="round" stroke-linecap="round">
+<title>application-pgp-encrypted</title>
+<defs>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.925"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.604"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.263"/><stop offset="1.0000" stop-color="#e0e0e0" stop-opacity="0.200"/></linearGradient>
+<linearGradient id="ink" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#939393" stop-opacity="1.000"/><stop offset="0.3333" stop-color="#585858" stop-opacity="1.000"/><stop offset="0.6667" stop-color="#383838" stop-opacity="1.000"/><stop offset="1.0000" stop-color="#262626" stop-opacity="1.000"/></linearGradient>
+</defs>
+<path d="M20 17Q20 9 28 9H57L80 32V83Q80 91 72 91H28Q20 91 20 83Z" fill="#e5e5e5" stroke="#959595" stroke-width="1"/><path d="M20 17Q20 9 28 9H57L80 32V83Q80 91 72 91H28Q20 91 20 83Z" fill="url(#glass)" stroke="none" stroke-width="0.7"/><path d="M57 9V25Q57 32 64 32H80Z" fill="url(#ink)" stroke="none" stroke-width="0.7"/><g opacity="1" transform="translate(50 58) scale(1.95833) translate(-12 -12)"><path d="M4 10H20V22H4Z" fill="#383838" stroke="none" stroke-width="2" opacity="0.36" />
+<path d="M7 10V7A5 5 0 0 1 17 7V10M12 14V18" fill="none" stroke="#383838" stroke-width="2" opacity="1" />
+</g>
+</svg>

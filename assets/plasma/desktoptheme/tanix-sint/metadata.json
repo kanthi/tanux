@@ -2,7 +2,7 @@
   "KPlugin": {
     "Authors": [
       {
-        "Name": "Tanix"
+        "Name": "Tanux"
       }
     ],
     "Category": "",
@@ -10,7 +10,7 @@
     "EnabledByDefault": true,
     "Id": "tanix-sint",
     "License": "MIT",
-    "Name": "Tanix Sint",
+    "Name": "Tanux Sint",
     "Version": "1.0.0"
   },
   "X-Plasma-API": "5.0"

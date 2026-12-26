@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>phone</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M6 2H18V22H6Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M6 3H18V21H6ZM11 18H13" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

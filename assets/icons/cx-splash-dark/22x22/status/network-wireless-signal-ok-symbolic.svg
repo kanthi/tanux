@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>network-wireless-signal-ok</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8f1ff;}</style>
+<g class="ColorScheme-Text" color="#f8f1ff">
+<path d="M1 7Q12 -2 23 7L12 22Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M8 16Q12 12 16 16" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M10 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</svg>

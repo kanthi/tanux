@@ -34,7 +34,7 @@ dock.alignment = "center";
 dock.floating = true;
 dock.hiding = "dodgewindows";
 
-var dash = dock.addWidget("org.kde.plasma.kickerdash");
+var dash = dock.addWidget("org.kde.plasma.kickoff");
 dash.currentConfigGroup = ["General"];
 dash.writeConfig("icon", "tanux-logo");
 dash.reloadConfig();

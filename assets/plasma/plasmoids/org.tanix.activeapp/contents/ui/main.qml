@@ -9,7 +9,7 @@ import org.kde.plasma.plasma5support as Plasma5Support
 PlasmoidItem {
     id: root
 
-    property string appName: "Tanix"
+    property string appName: "Tanux"
     property bool hasActiveWindow: false
     property var activeModelIndex: null
 
@@ -33,11 +33,11 @@ PlasmoidItem {
             name = parts[parts.length - 1].trim()
         }
         var lower = name.toLowerCase()
-        if (lower === "calamares" || name === "Tanix Installer") {
-            return "Tanix Installer"
+        if (lower === "calamares" || name === "Tanux Installer" || name === "Tanix Installer") {
+            return "Tanux Installer"
         }
         if (lower === "plasma" || lower === "plasmashell" || name.length === 0) {
-            return "Tanix"
+            return "Tanux"
         }
         return name.charAt(0).toUpperCase() + name.slice(1)
     }
@@ -52,12 +52,12 @@ PlasmoidItem {
                 var rawDisp = tasksModel.data(idx, Qt.DisplayRole)
                 var resolved = cleanAppTitle(rawApp, rawDisp)
                 root.appName = resolved
-                root.hasActiveWindow = (resolved !== "Tanix")
+                root.hasActiveWindow = (resolved !== "Tanux")
                 root.activeModelIndex = idx
                 return
             }
         }
-        root.appName = "Tanix"
+        root.appName = "Tanux"
         root.hasActiveWindow = false
         root.activeModelIndex = null
     }
@@ -85,7 +85,7 @@ PlasmoidItem {
         Rectangle {
             anchors.centerIn: parent
             width: parent.width
-            height: Math.min(parent.height - 4, 20)
+            height: Math.min(parent.height - 4, 22)
             radius: 5
             color: mouseArea.containsMouse || root.expanded
                 ? Qt.rgba(1, 1, 1, 0.14)
@@ -135,7 +135,7 @@ PlasmoidItem {
                 Layout.leftMargin: 10
                 Layout.topMargin: 4
                 Layout.bottomMargin: 4
-                text: root.hasActiveWindow ? root.appName : "Tanix Desktop"
+                text: root.hasActiveWindow ? root.appName : "Tanux Desktop"
                 font.bold: true
                 font.pixelSize: 12
                 opacity: 0.65
@@ -165,7 +165,7 @@ PlasmoidItem {
                     Layout.fillWidth: true
                     height: 28
                     radius: 6
-                    color: itemMouse.containsMouse ? Qt.rgba(0.04, 0.52, 1.0, 0.85) : "transparent"
+                    color: itemMouse.containsMouse ? Kirigami.Theme.highlightColor : "transparent"
 
                     PlasmaComponents.Label {
                         anchors {
@@ -197,13 +197,13 @@ PlasmoidItem {
                             } else if (modelData.act === "close" && idx) {
                                 tasksModel.requestClose(idx)
                             } else if (modelData.act === "about") {
-                                execSource.run("tanix-cc-helper open-about")
+                                execSource.run("kinfocenter")
                             } else if (modelData.act === "settings") {
-                                execSource.run("tanix-cc-helper open-settings")
+                                execSource.run("systemsettings")
                             } else if (modelData.act === "display") {
-                                execSource.run("tanix-cc-helper open-display")
+                                execSource.run("systemsettings kcm_kscreen")
                             } else if (modelData.act === "overview") {
-                                execSource.run("tanix-cc-helper kwin-overview")
+                                execSource.run("busctl --user call org.kde.kglobalaccel /component/kwin org.kde.kglobalaccel.Component invokeShortcut s Overview")
                             }
                             root.expanded = false
                         }

@@ -1,10 +1,30 @@
 {
   "KPlugin": {
-    "Name": "CX-Skeu Dark",
-    "Version": "1.0.0",
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Category": "",
+    "Description": "Authentic macOS Dark Mode frosted charcoal glass Plasma style with hairline borders and subtle dock indicators",
+    "EnabledByDefault": true,
+    "Id": "cx-skeu-dark",
     "License": "MIT",
-    "Description": "Satin glass panels, instrument-inspired launchers and layered tray icons",
-    "Id": "cx-skeu-dark"
+    "Name": "CX-Skeu Dark",
+    "Version": "2.0.0"
   },
-  "X-Plasma-API": "5.0"
+  "X-Plasma-API": "5.0",
+  "ContrastEffect": {
+    "enabled": true,
+    "contrast": 0.24,
+    "intensity": 0.45,
+    "saturation": 1.75
+  },
+  "BlurBehindEffect": {
+    "enabled": true
+  },
+  "AdaptiveTransparency": {
+    "enabled": false
+  },
+  "FallbackTheme": "breeze-dark"
 }

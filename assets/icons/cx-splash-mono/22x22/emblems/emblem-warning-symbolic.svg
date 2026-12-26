@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>emblem-warning</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M12 1L23 21H1Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M12 9V13M12 17V17.1" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

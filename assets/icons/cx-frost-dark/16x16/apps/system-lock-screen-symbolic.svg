@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>system-lock-screen</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff"><g opacity="0.36"><rect x="4" y="9" width="16" height="13" rx="2" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M7 9V7A5 5 0 0 1 17 7V9" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="12" cy="14" r="2" fill="currentColor" stroke="none" stroke-width="0.7"/><path d="M12 14V17" fill="none" stroke="currentColor" stroke-width="2"/></g>
+</svg>

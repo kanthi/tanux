@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>battery</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c">
+<path d="M3 9h12.00v6H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M2 6H20V18H2ZM22 10V14" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+<path d="M4 9h11.20v6H4Z" fill="currentColor" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</svg>

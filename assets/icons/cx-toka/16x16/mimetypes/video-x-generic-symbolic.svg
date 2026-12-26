@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>video-x-generic</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#202939;} .ColorScheme-Highlight {color:#175fc0;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#202939"><path d="M2 4H22V20H2Z" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<path d="M3 9H21M7 5L5 9M14 5L12 9M20 5L18 9" fill="none" stroke="currentColor" stroke-width="1.833" opacity="1" />
+<path d="M10 11L16 15L10 19Z" fill="currentColor" stroke="none" stroke-width="2" opacity="1" />
+</g>
+</svg>

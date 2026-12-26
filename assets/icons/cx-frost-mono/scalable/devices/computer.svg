@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" stroke-linejoin="round" stroke-linecap="round">
+<title>computer</title>
+<defs>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.925"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.604"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.263"/><stop offset="1.0000" stop-color="#e0e0e0" stop-opacity="0.200"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#bcbcbc" stroke="none" stroke-width="0.7"/></g><g opacity="0.11"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><g opacity="1" transform="translate(50 50) scale(2.87500) translate(-12 -12)"><path d="M2 3H22V17H2Z" fill="url(#glass)" stroke="none" stroke-width="2" opacity="1" />
+<path d="M5 15H19M12 17V21M7 21H17" fill="none" stroke="#383838" stroke-width="2" opacity="1" />
+</g>
+</svg>

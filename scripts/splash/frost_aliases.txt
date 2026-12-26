@@ -1,0 +1,132 @@
+# Each line starts with the Frost master, followed by alternate desktop icon names.
+1password com.onepassword.OnePassword
+accessories-calculator galculator io.github.Qalculate qalculate qalculate-gtk qalculate-qt
+accessories-paint applications-graphics com.github.PintaProject.Pinta mypaint org.mypaint.MyPaint pinta
+accessories-text-editor com.system76.CosmicEdit dev.lapce.lapce featherpad gedit gvim helix kwrite lapce leafpad mousepad notepadqq org.gnome.TextEditor org.gnome.gedit org.xfce.mousepad text-editor-code vim
+akregator feedreader internet-news-reader liferea newsboat org.kde.akregator rss
+anaconda calamares system-installer
+anki net.ankiweb.Anki
+applications-games bottles com.usebottles.bottles games
+ark io.github.peazip.PeaZip peazip
+bitwarden com.bitwarden.desktop
+bleachbit org.bleachbit.BleachBit stacer
+blender freecad
+brave-browser brave com.brave.Browser
+camera-photo cheese org.gnome.Cheese
+chromium com.vivaldi.Vivaldi vivaldi
+clock kclock
+com.obsproject.Studio com.github.vkohaupt.vokoscreenNG simplescreenrecorder vokoscreenng
+cups printer system-config-printer
+cursor cursor-editor
+cx-frost agy-plush agy-toka com.system76.CosmicAppLibrary cx-toka
+darktable org.darktable.Darktable rawtherapee
+davinci-resolve resolve
+dbeaver datagrip io.dbeaver.DBeaverCommunity pgadmin4 sqlitebrowser
+digikam gthumb nomacs org.gnome.Shotwell ristretto
+distrobox boxbuddy
+docker io.podman_desktop.PodmanDesktop podman podman-desktop
+easyeffects com.github.wwmm.easyeffects qpwgraph
+element-desktop element im.riot.Riot
+elisa com.github.taiko2k.tauonmb org.gnome.Lollypop org.gnome.Rhythmbox3 tauon
+emacs gnu-emacs org.gnu.emacs
+figma figma-linux penpot
+filezilla cyberduck gftp org.filezillaproject.Filezilla
+firefox io.gitlab.librewolf-community librewolf
+firewall-config firewall firewalld gufw ufw
+flathub com.github.tchx84.Flatseal flatseal io.github.flattool.Warehouse
+foliate bookworm com.github.johnfactotum.Foliate fbreader org.gnome.Books
+ghostty com.mitchellh.ghostty
+git gitkraken lazygit
+github github-desktop io.github.shiftey.Desktop
+grafana prometheus
+gwenview feh image-viewer imv org.gnome.eog org.nomacs.ImageLounge qimgv
+handbrake fr.handbrake.ghb ghb
+htop btop org.kde.htop
+inkscape karbon org.kde.karbon
+internet-chat fractal konversation messages org.gnome.Fractal
+internet-mail geary kmail2 proton-mail
+internet-web-browser com.microsoft.Edge falkon floorp microsoft-edge net.mullvad.MullvadBrowser one.ablaze.floorp web-browser
+jetbrains-toolbox clion goland idea intellij-idea pycharm rustrover webstorm
+kdenlive org.openshot.OpenShot video-editor
+kdf kdiskmark qdirstat
+keepassxc keysmith org.gnome.seahorse.Application org.kde.keysmith password-manager seahorse
+kfontview font-manager kcharselect org.gnome.Characters org.gnome.font-viewer org.kde.kfontview preferences-desktop-font
+kinfocenter org.kde.kinfocenter
+kmenuedit org.kde.kmenuedit
+knotes bijiben gnote org.gnome.Notes simplenote
+kpatience aisleriot kpat solitaire
+krdc krfb org.gnome.Connections org.kde.krdc org.kde.krfb preferences-desktop-remote-desktop
+ktorrent de.haeckerfelix.Fragments deluge fragments org.kde.ktorrent transmission
+kubernetes headlamp k9s kubectl lens
+kwalletmanager gnome-keyring kwallet kwalletmanager2
+libreoffice-calc gnumeric org.gnome.Gnumeric org.kde.calligrasheets org.libreoffice.LibreOffice.calc
+libreoffice-impress org.kde.calligrastage org.libreoffice.LibreOffice.impress
+libreoffice-writer abiword applications-office com.abisource.AbiWord onlyoffice-desktopeditors org.kde.calligrawords org.libreoffice.LibreOffice.writer org.onlyoffice.desktopeditors
+localsend org.localsend.localsend_app
+lutris com.heroicgameslauncher.hgl heroic net.lutris.Lutris
+mattermost com.mattermost.Desktop zulip
+meld kdiff3 kompare org.gnome.Meld
+minecraft org.prismlauncher.PrismLauncher prismlauncher
+missioncenter io.missioncenter.MissionCenter
+mpv smplayer
+mullvad-vpn mullvad
+multimedia-video-player com.system76.CosmicPlayer
+neovim nvim
+nix-snowflake distributor-logo-nixos nix-snowflake-white nixos-manual
+notion anytype appflowy
+obsidian joplin logseq md.obsidian.Obsidian notes
+office-calendar merkuro-calendar
+okular masterpdfeditor org.pwmt.zathura zathura
+org.inkscape.Inkscape com.jgraph.drawio.desktop draw.io
+org.kde.kweather weather
+org.kde.marble.desktop josm org.kde.marble
+org.kde.qrca qrca
+pdfarranger atril com.github.jeromerobert.pdfarranger org.gnome.Papers qpdfview xpdf
+plasmadiscover com.system76.CosmicStore io.github.kolunmi.Bazaar warehouse
+postman bruno com.getpostman.Postman com.usebruno.Bruno insomnia
+preferences-desktop-emoticons org.kde.plasma.emojier
+preferences-desktop-theme preferences-desktop-appearance preferences-desktop-color preferences-desktop-icons
+preferences-system com.system76.CosmicSettings
+preferences-system-network nm-connection-editor preferences-system-network-sharing
+preferences-system-power preferences-system-power-management system-suspend
+preferences-system-users contacts
+proton-pass protonpass
+remmina anydesk com.rustdesk.RustDesk org.remmina.Remmina rustdesk
+retroarch org.libretro.RetroArch
+slack com.slack.Slack
+spectacle com.system76.CosmicScreenshot ksnip org.gnome.Screenshot org.ksnip.ksnip
+start-here-kde-plasma com.system76.CosmicLauncher kiwi-menubar sint-menubar tanix
+strawberry lollypop
+sublime-text com.sublimetext.three subl
+syncthing me.kozec.syncthingtk
+system-file-manager com.system76.CosmicFiles krusader nemo org.kde.krusader org.xfce.thunar pcmanfm pcmanfm-qt thunar
+system-lock-screen lock-screen
+system-log-out application-exit
+system-reboot system-restart
+system-shutdown gnome-shutdown
+tailscale network-vpn protonvpn wireguard
+terraform opentofu tofu
+thunderbird net.thunderbird.Thunderbird
+ticktick tasks
+timeshift pika-backup timeshift-gtk vorta
+todoist com.todoist.Todoist io.github.alainm23.planify
+tools-report-bug org.kde.drkonqi
+tor-browser org.torproject.torbrowser-launcher torbrowser
+utilities-search catfish
+utilities-system-monitor ksysguardd net.nokyan.Resources resources
+utilities-terminal com.gexperts.Tilix com.system76.CosmicTerm foot gnome-terminal terminator tilix warp xterm xterm-color_48x48
+veracrypt org.veracrypt.VeraCrypt
+virt-manager gnome-boxes org.virt_manager.virt-manager quickemu utm virtual-machines
+vscode visual-studio-code vscodium
+whatsapp beeper whatsapp-desktop
+wireshark nmap zenmap
+workspaces applications-all applications-other com.system76.CosmicWorkspaces plasma preferences-system-windows sint-overview
+xournalpp com.github.xournalpp.xournalpp
+youtube-music multimedia-audio-player
+yubioath authenticator com.yubico.yubioath
+zed dev.zed.Zed
+zen-browser app.zen_browser.zen io.github.zen_browser.zen zen
+zoom jitsi-meet us.zoom.Zoom
+zotero org.zotero.Zotero
+Alacritty com.alacritty.Alacritty
+wezterm org.wezfurlong.wezterm

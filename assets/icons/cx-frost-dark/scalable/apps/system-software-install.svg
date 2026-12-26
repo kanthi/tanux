@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-6.729 -6.729 113.457 113.457" stroke-linejoin="round" stroke-linecap="round">
+<title>system-software-install</title>
+<defs>
+<radialGradient id="aura" cx="0.5" cy="0.5" r="0.46"><stop offset="0.0000" stop-color="#3885fc" stop-opacity="0.514"/><stop offset="0.3333" stop-color="#3885fc" stop-opacity="0.286"/><stop offset="0.6667" stop-color="#3885fc" stop-opacity="0.125"/><stop offset="1.0000" stop-color="#3885fc" stop-opacity="0.000"/></radialGradient>
+<linearGradient id="blue" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#98eaff" stop-opacity="1.000"/><stop offset="0.5000" stop-color="#3885fc" stop-opacity="0.969"/><stop offset="1.0000" stop-color="#1647cc" stop-opacity="0.922"/></linearGradient>
+<linearGradient id="glass" x1=".12" y1=".06" x2=".87" y2=".96"><stop offset="0.0000" stop-color="#ffffff" stop-opacity="0.690"/><stop offset="0.3333" stop-color="#ffffff" stop-opacity="0.337"/><stop offset="0.6667" stop-color="#ffffff" stop-opacity="0.149"/><stop offset="1.0000" stop-color="#ffffff" stop-opacity="0.071"/></linearGradient>
+</defs>
+<g opacity="0.6"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="#121523" stroke="none" stroke-width="0.7"/></g><g opacity="0.53"><path d="M30 3H70C89 3 97 11 97 30V70C97 89 89 97 70 97H30C11 97 3 89 3 70V30C3 11 11 3 30 3Z" fill="url(#aura)" stroke="none" stroke-width="0.7"/></g><path d="M37 37V31A13 13 0 0 1 63 31V37" fill="none" stroke="url(#glass)" stroke-width="5"/><rect x="21" y="33" width="58" height="46" rx="7" fill="url(#glass)" stroke="none" stroke-width="0.7"/><path d="M50 44V66M40 56L50 66L60 56" fill="none" stroke="url(#blue)" stroke-width="5"/>
+</svg>

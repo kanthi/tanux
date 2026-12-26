@@ -3,16 +3,16 @@
   "KPlugin": {
     "Authors": [
       {
-        "Name": "Tanix"
+        "Name": "Tanux"
       }
     ],
     "Category": "System Information",
-    "Description": "Tanix Workspace & Tools quick actions menu for the top menu bar",
+    "Description": "Tanux Workspace & Tools quick actions menu for the top menu bar",
     "EnabledByDefault": true,
     "Icon": "applications-system",
     "Id": "org.tanix.tools",
     "License": "MIT",
-    "Name": "Tanix Actions",
+    "Name": "Tanux Actions",
     "Version": "1.0.0"
   },
   "X-Plasma-API-Minimum-Version": "6.0"

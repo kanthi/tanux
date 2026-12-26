@@ -1,10 +1,18 @@
 {
   "KPlugin": {
-    "Name": "CX-Skeu Dark",
-    "Version": "1.0.0",
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ],
+    "Category": "Global Themes (Plasma 6)",
+    "Description": "Authentic macOS Dark Mode global theme with CX-Skeu Dark icons, frosted glass panels, floating dock, and traffic-light window chrome",
+    "EnabledByDefault": true,
+    "Id": "org.tanux.cx-skeu-dark",
     "License": "MIT",
-    "Description": "Satin glass panels, instrument-inspired launchers and layered tray icons",
-    "Id": "org.tanux.cx-skeu-dark"
+    "Name": "CX-Skeu Dark",
+    "Version": "2.0.0",
+    "Website": "https://tanux.org"
   },
   "KPackageStructure": "Plasma/LookAndFeel"
 }

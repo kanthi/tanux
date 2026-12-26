@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        16%{?dist}
+Release:        20%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, Plasma themes, and Aurorae window decorations
 License:        MIT
 BuildArch:      noarch
@@ -41,9 +41,23 @@ install -m 0644 assets/plymouth/*.png %{buildroot}%{_datadir}/plymouth/themes/ta
 cp -a assets/wallpapers/* %{buildroot}%{_datadir}/backgrounds/tanux/
 install -Dm0644 assets/tanux-logo.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
 cp -a assets/icons/* %{buildroot}%{_datadir}/icons/
+# Retain both desktop ID spellings when the source tree was built on macOS.
+for theme in %{buildroot}%{_datadir}/icons/cx-frost*; do
+    for size in scalable 16x16 22x22; do
+        for suffix in .svg -symbolic.svg; do
+            dir="$theme/$size/apps"
+            ln -sf "Alacritty$suffix" "$dir/alacritty$suffix"
+            ln -sf "clock$suffix" "$dir/org.gnome.Clocks$suffix"
+            ln -sf "clock$suffix" "$dir/org.gnome.clocks$suffix"
+        done
+    done
+done
 cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
 splash=assets/plasma/look-and-feel/org.tanux.cx-skeu-dark/contents/splash
 for theme in %{buildroot}%{_datadir}/plasma/look-and-feel/org.tanux.*/contents; do
+    case "$theme" in
+        */org.tanux.cx-splash-*/contents|*/org.tanux.cx-frost-*/contents) continue ;;
+    esac
     mkdir -p "$theme/splash/images"
     install -m 0644 "$splash/Splash.qml" "$theme/splash/"
     install -m 0644 assets/tanux-logo.svg assets/plymouth/spinner.svg assets/plymouth/tanux-watermark.svg "$theme/splash/images/"
@@ -51,6 +65,16 @@ done
 cp -a assets/aurorae/themes/* %{buildroot}%{_datadir}/aurorae/themes/
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-light/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuLight.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-toka-light/colors %{buildroot}%{_datadir}/color-schemes/CXTokaLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-splash-light/colors %{buildroot}%{_datadir}/color-schemes/CXSplashLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-frost-light/colors %{buildroot}%{_datadir}/color-schemes/CXFrostLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-splash-mono-light/colors %{buildroot}%{_datadir}/color-schemes/CXSplashMonoLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-frost-mono-light/colors %{buildroot}%{_datadir}/color-schemes/CXFrostMonoLight.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-toka-dark/colors %{buildroot}%{_datadir}/color-schemes/CXTokaDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-splash-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSplashDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-frost-dark/colors %{buildroot}%{_datadir}/color-schemes/CXFrostDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-splash-mono-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSplashMonoDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-frost-mono-dark/colors %{buildroot}%{_datadir}/color-schemes/CXFrostMonoDark.colors
 install -Dm0644 assets/plasma/desktoptheme/agy-toka-light/colors %{buildroot}%{_datadir}/color-schemes/AgyTokaLight.colors
 install -Dm0644 assets/plasma/desktoptheme/agy-toka-dark/colors %{buildroot}%{_datadir}/color-schemes/AgyTokaDark.colors
 
@@ -68,5 +92,15 @@ install -Dm0644 assets/plasma/desktoptheme/agy-toka-dark/colors %{buildroot}%{_d
 %{_datadir}/aurorae/themes/*
 %{_datadir}/color-schemes/CXSkeuLight.colors
 %{_datadir}/color-schemes/CXSkeuDark.colors
+%{_datadir}/color-schemes/CXTokaLight.colors
+%{_datadir}/color-schemes/CXSplashLight.colors
+%{_datadir}/color-schemes/CXFrostLight.colors
+%{_datadir}/color-schemes/CXSplashMonoLight.colors
+%{_datadir}/color-schemes/CXFrostMonoLight.colors
+%{_datadir}/color-schemes/CXTokaDark.colors
+%{_datadir}/color-schemes/CXSplashDark.colors
+%{_datadir}/color-schemes/CXFrostDark.colors
+%{_datadir}/color-schemes/CXSplashMonoDark.colors
+%{_datadir}/color-schemes/CXFrostMonoDark.colors
 %{_datadir}/color-schemes/AgyTokaLight.colors
 %{_datadir}/color-schemes/AgyTokaDark.colors

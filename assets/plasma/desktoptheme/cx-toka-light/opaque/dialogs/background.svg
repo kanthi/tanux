@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(0 0)" fill="#e5eefb">
+<g id="center"><path d="M12 12h24v24h-24Z" opacity="1"/></g>
+<g id="top"><path d="M12 2h24v10h-24Z" opacity="1"/></g>
+<g id="bottom"><path d="M12 36h24v10h-24Z" opacity="1"/></g>
+<g id="left"><path d="M2 12h10v24H2Z" opacity="1"/></g>
+<g id="right"><path d="M36 12h10v24h-10Z" opacity="1"/></g>
+<g id="topleft"><path d="M2 12a10 10 0 0 1 10 -10v10Z" opacity="1"/></g>
+<g id="topright"><path d="M36 2a10 10 0 0 1 10 10h-10Z" opacity="1"/></g>
+<g id="bottomleft"><path d="M2 36a10 10 0 0 0 10 10v-10Z" opacity="1"/></g>
+<g id="bottomright"><path d="M36 46a10 10 0 0 0 10 -10h-10Z" opacity="1"/></g>
+</g>
+<rect id="hint-top-margin" x="57" y="1" width="2" height="6" opacity="0"/>
+<rect id="hint-bottom-margin" x="57" y="1" width="2" height="6" opacity="0"/>
+<rect id="hint-left-margin" x="57" y="1" width="6" height="2" opacity="0"/>
+<rect id="hint-right-margin" x="57" y="1" width="6" height="2" opacity="0"/>
+</svg>

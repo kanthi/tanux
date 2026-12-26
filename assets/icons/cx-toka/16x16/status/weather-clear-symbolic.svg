@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>weather-clear</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#202939;} .ColorScheme-Highlight {color:#175fc0;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#202939"><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<path d="M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5" fill="none" stroke="currentColor" stroke-width="1.833" opacity="1" />
+</g>
+</svg>

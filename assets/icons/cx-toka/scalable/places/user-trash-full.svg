@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" stroke-linecap="round" stroke-linejoin="round">
+<title>user-trash-full</title>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#909c9c"/><stop offset="1" stop-color="#b0b8b8"/></linearGradient><path d="M14 18H50L46 56H18Z" fill="url(#metal)" /><path d="M10 13H25V8H39V13H54V17H10Z" fill="#323b48" /><path d="M24 24L26 49M32 24V49M40 24L38 49" fill="none" stroke="#323b48" stroke-width="3"/><path d="M17 26H47L45 51H19Z" fill="#323b48" opacity=".55"/>
+</svg>

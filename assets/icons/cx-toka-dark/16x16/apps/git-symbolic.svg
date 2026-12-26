@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linecap="round" stroke-linejoin="round">
+<title>git</title>
+<style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4efff;} .ColorScheme-Highlight {color:#bba0ff;}</style><g transform="translate(8 8) scale(0.545455) translate(-12 -12)" class="ColorScheme-Text" color="#f4efff"><path d="M12 1L23 12L12 23L1 12Z" fill="currentColor" stroke="currentColor" stroke-width="1.833" opacity="1" fill-opacity=".1" />
+<path d="M8 6L16 14M11 9V17" fill="none" stroke="currentColor" stroke-width="1.833" opacity="1" />
+<path d="M9 8h4v4H9ZM9 16H13V19H9ZM15 12H18V16H15Z" fill="currentColor" stroke="none" stroke-width="2" opacity="1" />
+</g>
+</svg>

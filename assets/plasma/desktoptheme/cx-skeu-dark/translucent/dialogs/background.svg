@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="92" viewBox="0 0 196 92">
+  <defs>
+    <linearGradient id="shTop" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shBot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.48"/>
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shLeft" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="shTL" gradientUnits="userSpaceOnUse" cx="26" cy="26" fx="26" fy="26" r="26">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.4615" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="0.76" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shTR" gradientUnits="userSpaceOnUse" cx="0" cy="26" fx="0" fy="26" r="26">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.4615" stop-color="#000000" stop-opacity="0.32"/>
+      <stop offset="0.76" stop-color="#000000" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shBL" gradientUnits="userSpaceOnUse" cx="26" cy="0" fx="26" fy="0" r="26">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.4615" stop-color="#000000" stop-opacity="0.44"/>
+      <stop offset="0.76" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shBR" gradientUnits="userSpaceOnUse" cx="0" cy="0" fx="0" fy="0" r="26">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.4615" stop-color="#000000" stop-opacity="0.44"/>
+      <stop offset="0.76" stop-color="#000000" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect id="hint-tile-center" x="0" y="0" width="5" height="5" fill="#ff6600"/>
+
+  <!-- Translucent macOS Dark Mode frosted glass popover / menu surface (12px radius) -->
+  <g id="center" transform="translate(26,26)">
+    <rect x="0" y="0" width="32" height="32" fill="#222224" fill-opacity="0.82"/>
+  </g>
+  <g id="top" transform="translate(26,14)">
+    <rect x="0" y="0" width="32" height="12" fill="#222224" fill-opacity="0.82"/>
+    <rect x="0" y="0" width="32" height="1" fill="#000000" fill-opacity="0.46"/>
+    <rect x="0" y="1" width="32" height="1" fill="#ffffff" fill-opacity="0.17"/>
+  </g>
+  <g id="bottom" transform="translate(26,58)">
+    <rect x="0" y="0" width="32" height="12" fill="#222224" fill-opacity="0.82"/>
+    <rect x="0" y="10" width="32" height="1" fill="#ffffff" fill-opacity="0.11"/>
+    <rect x="0" y="11" width="32" height="1" fill="#000000" fill-opacity="0.46"/>
+  </g>
+  <g id="left" transform="translate(14,26)">
+    <rect x="0" y="0" width="12" height="32" fill="#222224" fill-opacity="0.82"/>
+    <rect x="0" y="0" width="1" height="32" fill="#000000" fill-opacity="0.46"/>
+    <rect x="1" y="0" width="1" height="32" fill="#ffffff" fill-opacity="0.13"/>
+  </g>
+  <g id="right" transform="translate(58,26)">
+    <rect x="0" y="0" width="12" height="32" fill="#222224" fill-opacity="0.82"/>
+    <rect x="10" y="0" width="1" height="32" fill="#ffffff" fill-opacity="0.13"/>
+    <rect x="11" y="0" width="1" height="32" fill="#000000" fill-opacity="0.46"/>
+  </g>
+  <g id="topleft" transform="translate(14,14)">
+    <path d="M 0 12 L 12 12 L 12 0 A 12 12 0 0 0 0 12 Z" fill="#222224" fill-opacity="0.82"/>
+    <path d="M 1.5 12 A 10.5 10.5 0 0 1 12 1.5" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="1"/>
+    <path d="M 0.5 12 A 11.5 11.5 0 0 1 12 0.5" fill="none" stroke="#000000" stroke-opacity="0.46" stroke-width="1"/>
+  </g>
+  <g id="topright" transform="translate(58,14)">
+    <path d="M 0 0 L 0 12 L 12 12 A 12 12 0 0 0 0 0 Z" fill="#222224" fill-opacity="0.82"/>
+    <path d="M 0 1.5 A 10.5 10.5 0 0 1 10.5 12" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="1"/>
+    <path d="M 0 0.5 A 11.5 11.5 0 0 1 11.5 12" fill="none" stroke="#000000" stroke-opacity="0.46" stroke-width="1"/>
+  </g>
+  <g id="bottomleft" transform="translate(14,58)">
+    <path d="M 12 12 L 12 0 L 0 0 A 12 12 0 0 0 12 12 Z" fill="#222224" fill-opacity="0.82"/>
+    <path d="M 1.5 0 A 10.5 10.5 0 0 0 12 10.5" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+    <path d="M 0.5 0 A 11.5 11.5 0 0 0 12 11.5" fill="none" stroke="#000000" stroke-opacity="0.46" stroke-width="1"/>
+  </g>
+  <g id="bottomright" transform="translate(58,58)">
+    <path d="M 0 12 L 0 0 L 12 0 A 12 12 0 0 1 0 12 Z" fill="#222224" fill-opacity="0.82"/>
+    <path d="M 10.5 0 A 10.5 10.5 0 0 1 0 10.5" fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1"/>
+    <path d="M 11.5 0 A 11.5 11.5 0 0 1 0 11.5" fill="none" stroke="#000000" stroke-opacity="0.46" stroke-width="1"/>
+  </g>
+
+  <rect id="hint-top-margin" x="40" y="14" width="4" height="8" fill="#ff00ff"/>
+  <rect id="hint-bottom-margin" x="40" y="62" width="4" height="8" fill="#ff00ff"/>
+  <rect id="hint-left-margin" x="14" y="40" width="8" height="4" fill="#ff00ff"/>
+  <rect id="hint-right-margin" x="62" y="40" width="8" height="4" fill="#ff00ff"/>
+
+  <g id="shadow-center" transform="translate(26,26)"><rect x="0" y="0" width="32" height="32" fill="#000" fill-opacity="0.001"/></g>
+  <g id="shadow-top" transform="translate(26,0)">
+    <rect x="0" y="0" width="32" height="14" fill="url(#shTop)"/>
+    <rect x="0" y="14" width="32" height="12" fill="#000" fill-opacity="0.001"/>
+  </g>
+  <g id="shadow-bottom" transform="translate(26,58)">
+    <rect x="0" y="0" width="32" height="12" fill="#000" fill-opacity="0.001"/>
+    <rect x="0" y="12" width="32" height="14" fill="url(#shBot)"/>
+  </g>
+  <g id="shadow-left" transform="translate(0,26)">
+    <rect x="0" y="0" width="14" height="32" fill="url(#shLeft)"/>
+    <rect x="14" y="0" width="12" height="32" fill="#000" fill-opacity="0.001"/>
+  </g>
+  <g id="shadow-right" transform="translate(58,26)">
+    <rect x="0" y="0" width="12" height="32" fill="#000" fill-opacity="0.001"/>
+    <rect x="12" y="0" width="14" height="32" fill="url(#shRight)"/>
+  </g>
+  <g id="shadow-topleft" transform="translate(0,0)">
+    <path d="M 14 26 L 26 26 L 26 14 A 12 12 0 0 0 14 26 Z" fill="#000" fill-opacity="0.001"/>
+    <path d="M 0 26 L 14 26 A 12 12 0 0 1 26 14 L 26 0 A 26 26 0 0 0 0 26 Z" fill="url(#shTL)"/>
+  </g>
+  <g id="shadow-topright" transform="translate(58,0)">
+    <path d="M 0 14 L 0 26 L 12 26 A 12 12 0 0 0 0 14 Z" fill="#000" fill-opacity="0.001"/>
+    <path d="M 0 0 L 0 14 A 12 12 0 0 1 12 26 L 26 26 A 26 26 0 0 0 0 0 Z" fill="url(#shTR)"/>
+  </g>
+  <g id="shadow-bottomleft" transform="translate(0,58)">
+    <path d="M 26 12 L 26 0 L 14 0 A 12 12 0 0 0 26 12 Z" fill="#000" fill-opacity="0.001"/>
+    <path d="M 14 0 L 0 0 A 26 26 0 0 0 26 26 L 26 12 A 12 12 0 0 1 14 0 Z" fill="url(#shBL)"/>
+  </g>
+  <g id="shadow-bottomright" transform="translate(58,58)">
+    <path d="M 0 12 L 0 0 L 12 0 A 12 12 0 0 1 0 12 Z" fill="#000" fill-opacity="0.001"/>
+    <path d="M 12 0 L 26 0 A 26 26 0 0 1 0 26 L 0 12 A 12 12 0 0 0 12 0 Z" fill="url(#shBR)"/>
+  </g>
+  <rect id="shadow-hint-top-margin" x="41" y="0" width="2" height="14" fill="#ff00ff"/>
+  <rect id="shadow-hint-bottom-margin" x="41" y="70" width="2" height="14" fill="#ff00ff"/>
+  <rect id="shadow-hint-left-margin" x="0" y="41" width="14" height="2" fill="#ff00ff"/>
+  <rect id="shadow-hint-right-margin" x="70" y="41" width="14" height="2" fill="#ff00ff"/>
+  <rect id="shadow-hint-top-inset" x="41" y="14" width="2" height="12" fill="#00ff00"/>
+  <rect id="shadow-hint-bottom-inset" x="41" y="58" width="2" height="12" fill="#00ff00"/>
+  <rect id="shadow-hint-left-inset" x="14" y="41" width="12" height="2" fill="#00ff00"/>
+  <rect id="shadow-hint-right-inset" x="58" y="41" width="12" height="2" fill="#00ff00"/>
+
+  <!-- Blur mask (11px inset radius) -->
+  <rect id="mask-center" x="128" y="26" width="32" height="32" fill="#000000"/>
+  <rect id="mask-top" x="128" y="15" width="32" height="11" fill="#000000"/>
+  <rect id="mask-bottom" x="128" y="58" width="32" height="11" fill="#000000"/>
+  <rect id="mask-left" x="117" y="26" width="11" height="32" fill="#000000"/>
+  <rect id="mask-right" x="160" y="26" width="11" height="32" fill="#000000"/>
+  <path id="mask-topleft" d="M 117 26 L 128 26 L 128 15 A 11 11 0 0 0 117 26 Z" fill="#000000"/>
+  <path id="mask-topright" d="M 160 15 L 160 26 L 171 26 A 11 11 0 0 0 160 15 Z" fill="#000000"/>
+  <path id="mask-bottomleft" d="M 128 69 L 128 58 L 117 58 A 11 11 0 0 0 128 69 Z" fill="#000000"/>
+  <path id="mask-bottomright" d="M 160 69 L 160 58 L 171 58 A 11 11 0 0 1 160 69 Z" fill="#000000"/>
+</svg>

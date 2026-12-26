@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>bookmark-new</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#35394c;}</style>
+<g class="ColorScheme-Text" color="#35394c">
+<path d="M5 2H19V22L12 17L5 22Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M5 3H19V21L12 16L5 21Z" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

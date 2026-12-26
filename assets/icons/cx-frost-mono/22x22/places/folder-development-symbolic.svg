@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-development</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#202020;}</style>
+<g class="ColorScheme-Text" color="#202020">
+<path d="M1 4H10L13 7H23L21 21H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<g transform="translate(6 7) scale(0.5)"><path d="M7 6L2 12L7 18M17 6L22 12L17 18M14 3L10 21" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/></g></g>
+</svg>

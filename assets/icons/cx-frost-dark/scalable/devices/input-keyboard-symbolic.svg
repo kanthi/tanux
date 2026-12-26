@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<title>input-keyboard</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff">
+<path d="M1 5H23V20H1Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M5 9H5.1M10 9H10.1M15 9H15.1M19 9H19.1M7 12H7.1M12 12H12.1M17 12H17.1M7 16H17" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
+</g>
+</svg>

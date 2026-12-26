@@ -3,16 +3,16 @@
   "KPlugin": {
     "Authors": [
       {
-        "Name": "Tanix"
+        "Name": "Tanux"
       }
     ],
     "Category": "File System",
-    "Description": "Tanix Places dropdown menu for the top menu bar",
+    "Description": "Tanux Places dropdown menu for the top menu bar",
     "EnabledByDefault": true,
     "Icon": "folder-home",
     "Id": "org.tanix.places",
     "License": "MIT",
-    "Name": "Tanix Places",
+    "Name": "Tanux Places",
     "Version": "1.0.0"
   },
   "X-Plasma-API-Minimum-Version": "6.0"

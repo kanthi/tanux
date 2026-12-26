@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "CX Frost Dark",
+    "License": "MIT",
+    "Version": "1.1.0",
+    "Description": "Frosted glass icons and a compact floating dock",
+    "Id": "cx-frost-dark"
+  }
+}
