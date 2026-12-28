@@ -19,6 +19,19 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
 - **Desktops:** KDE Plasma (CX Simple icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
 
+### CX-B2F
+
+[CX-B2F Light](assets/icons/cx-b2f/index.theme) and [CX-B2F Dark](assets/icons/cx-b2f-dark/index.theme) use graphite, brushed steel and polished enamel. Both keep the [12 original drawings](scripts/cx_b2f/masters) intact and provide adaptive panel symbols, distinct Dolphin folders and 423 additional icon paths for KDE preferences, devices and file types.
+
+Run `python3 scripts/cx_b2f/build.py` to regenerate both themes. Run `python3 scripts/cx_b2f/build.py --check --pack` to verify the artwork, index and links and write two Linux archives under `build/cx-b2f/`. Each archive includes 9,589 icon paths. Extract either archive into `~/.local/share/icons/` and choose the theme in **System Settings → Colors & Themes → Icons**.
+
+The matching wallpapers use the graphite Tanux mark in the lower right. Each JPEG is 3840 × 2160.
+
+| Collection | Light | Dark |
+| --- | --- | --- |
+| Foil | [Brushed silver](assets/wallpapers/tanux-b2f-foil-light.jpg) | [Graphite](assets/wallpapers/tanux-b2f-foil-dark.jpg) |
+| Alpine | [Dawn](assets/wallpapers/tanux-b2f-alpine-light.jpg) | [Moonlight](assets/wallpapers/tanux-b2f-alpine-dark.jpg) |
+
 ### CX Dimensional
 
 **CX Dimensional** is used by the x86_64 Everything boot menu. The branding RPM includes [the theme](assets/icons/cx-dimensional/index.theme) alongside CX Modern.

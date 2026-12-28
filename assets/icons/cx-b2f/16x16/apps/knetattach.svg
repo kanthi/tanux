@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>knetattach</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M36 74 H88 A16 16 0 0 0 88 42 A22 22 0 0 0 46 38 A17 17 0 0 0 36 74 Z" fill="currentColor"/><path d="M64 74 V94 M42 94 H86" stroke="#d8defb" stroke-width="7" stroke-linecap="round"/><circle cx="64" cy="94" r="7" fill="currentColor"/></g></g>
+</svg>

@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        20%{?dist}
+Release:        23%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, Plasma themes, and Aurorae window decorations
 License:        MIT
 BuildArch:      noarch
@@ -42,7 +42,7 @@ cp -a assets/wallpapers/* %{buildroot}%{_datadir}/backgrounds/tanux/
 install -Dm0644 assets/tanux-logo.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
 cp -a assets/icons/* %{buildroot}%{_datadir}/icons/
 # Retain both desktop ID spellings when the source tree was built on macOS.
-for theme in %{buildroot}%{_datadir}/icons/cx-frost*; do
+for theme in %{buildroot}%{_datadir}/icons/cx-frost* %{buildroot}%{_datadir}/icons/cx-b2f*; do
     for size in scalable 16x16 22x22; do
         for suffix in .svg -symbolic.svg; do
             dir="$theme/$size/apps"

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-system-network-connection</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><circle cx="42" cy="64" r="10" fill="currentColor"/><circle cx="86" cy="42" r="10" fill="currentColor"/><circle cx="86" cy="86" r="10" fill="currentColor"/><line x1="51" y1="60" x2="77" y2="46" stroke="currentColor" stroke-width="6"/><line x1="51" y1="68" x2="77" y2="82" stroke="currentColor" stroke-width="6"/></g></g>
+</svg>
