@@ -1,1 +1,5 @@
-accessories-paint-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>kolourpaint</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><path d="M15 4H3V21H20V13M6 14Q5 6 10 10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 14L20 2L23 5L14 16Q14 19 8 18Z" fill="currentColor" fill-rule="evenodd" opacity="1"/></g>
+</svg>

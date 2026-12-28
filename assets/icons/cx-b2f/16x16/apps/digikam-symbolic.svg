@@ -1,1 +1,5 @@
-preferences-desktop-wallpaper-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>digikam</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><path d="M9 18H2V4H20V8M3 14L8 9L11 12" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="15" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="15" r="2" fill="none" stroke="currentColor" stroke-width="2"/></g>
+</svg>

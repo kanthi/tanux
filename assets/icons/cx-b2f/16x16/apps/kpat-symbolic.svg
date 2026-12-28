@@ -1,1 +1,5 @@
-kpatience-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>kpat</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><path d="M8 6H21V22H8ZM4 17L2 3L14 2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 18C5 11 12 8 14.5 11C17 8 24 11 14.5 18Z" fill="currentColor" fill-rule="evenodd" opacity="1"/></g>
+</svg>

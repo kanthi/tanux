@@ -1,1 +1,5 @@
-accessories-paint-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>krita</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><path d="M21 11A9.5 9.5 0 1 1 13 3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 15L20 2Q23 0 22 4L12 17ZM7 16Q16 19 5 22H2Q5 21 5 18Z" fill="currentColor" fill-rule="evenodd" opacity="1"/></g>
+</svg>

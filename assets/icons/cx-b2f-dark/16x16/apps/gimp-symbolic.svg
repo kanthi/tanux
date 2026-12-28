@@ -1,1 +1,5 @@
-accessories-paint-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>gimp</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><path d="M1 15Q8 14 8 6Q17 10 22 3C24 20 12 23 1 15ZM10 13A2 2 0 1 0 14 13A2 2 0 1 0 10 13Z" fill="currentColor" fill-rule="evenodd" opacity="1"/><path d="M15 16L22 21" fill="none" stroke="currentColor" stroke-width="2.5"/></g>
+</svg>

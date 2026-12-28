@@ -1,1 +1,5 @@
-internet-mail-symbolic.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>thunderbird</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
+<g class="ColorScheme-Text" color="#313544"><path d="M4 9L12 15L20 9M20 9V17H10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 8Q14 -4 5 5Q-2 12 4 20L5 18Q9 24 19 20C6 20 4 8 11 7L9 5Q15 3 22 8Z" fill="currentColor" fill-rule="evenodd" opacity="1"/></g>
+</svg>

@@ -1,7 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
 <title>spectacle</title>
 <style id="current-color-scheme">.ColorScheme-Text {color:#313544;}</style>
-<g class="ColorScheme-Text" color="#313544">
-<path d="M2 8V3H7M17 3H22V8M2 16V21H7M17 21H22V16M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
-</g>
+<g class="ColorScheme-Text" color="#313544"><path d="M2 8V3H7M17 3H22V8M22 16V21H17M7 21H2V16" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.65" fill="none" stroke="currentColor" stroke-width="2"/></g>
 </svg>

@@ -21,9 +21,9 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 
 ### CX-B2F
 
-[CX-B2F Light](assets/icons/cx-b2f/index.theme) and [CX-B2F Dark](assets/icons/cx-b2f-dark/index.theme) use graphite, brushed steel and polished enamel. Both keep the [12 original drawings](scripts/cx_b2f/masters) intact and provide adaptive panel symbols, distinct Dolphin folders and 423 additional icon paths for KDE preferences, devices and file types.
+[CX-B2F Light](assets/icons/cx-b2f/index.theme) and [CX-B2F Dark](assets/icons/cx-b2f-dark/index.theme) use graphite, brushed steel and polished enamel. Both keep the [12 original drawings](scripts/cx_b2f/masters) intact and provide adaptive panel symbols, distinct Dolphin folders and dedicated artwork for 30 more applications, including Krita, digiKam, Kdenlive, KMail and Thunderbird. Each has a separate panel symbol for small sizes.
 
-Run `python3 scripts/cx_b2f/build.py` to regenerate both themes. Run `python3 scripts/cx_b2f/build.py --check --pack` to verify the artwork, index and links and write two Linux archives under `build/cx-b2f/`. Each archive includes 9,589 icon paths. Extract either archive into `~/.local/share/icons/` and choose the theme in **System Settings → Colors & Themes → Icons**.
+Run `python3 scripts/cx_b2f/build.py` to regenerate both themes. Run `python3 scripts/cx_b2f/build.py --check --pack` to verify the artwork, index and links and write two Linux archives under `build/cx-b2f/`. Each archive includes 9,871 icon paths. Extract either archive into `~/.local/share/icons/` and choose the theme in **System Settings → Colors & Themes → Icons**.
 
 The matching wallpapers use the graphite Tanux mark in the lower right. Each JPEG is 3840 × 2160.
 

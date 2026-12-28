@@ -6,6 +6,7 @@ import re
 import tarfile
 from pathlib import Path
 
+import applications
 import art
 import catalog as ip
 
@@ -157,6 +158,15 @@ def design(theme, rel, base):
     def link(target):
         return Path(size) / cat / (target + ".svg")
 
+    if cat == "apps" and name.removesuffix("-symbolic") in applications.NAMES:
+        key = applications.NAMES[name.removesuffix("-symbolic")]
+        if size.startswith("small/"):
+            return Path(f"{pixels}x{pixels}/apps/{key}-symbolic.svg")
+        if size == "scalable" and not name.endswith("-symbolic"):
+            return applications.artwork(key) if key == name else link(key)
+        if name == key + "-symbolic":
+            return symbolic(theme, key, pixels, applications.SYMBOLS[key])
+        return link(key + "-symbolic")
     if cat == "preferences":
         return link("../apps/" + name)
     if cat == "apps" and name in APP_LINKS and not size.startswith("small"):
@@ -262,8 +272,11 @@ def main():
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--pack", action="store_true")
     args = parser.parse_args()
+    if applications.SYMBOLS.keys() != applications.APPS.keys():
+        raise ValueError("Each application needs a matching panel symbol")
     shared = ip.catalog()
     keys = shared.keys() | set((SOURCE / "extra-paths.txt").read_text().splitlines())
+    keys |= applications.paths()
     required = ip.linux_names(keys)
     if args.check:
         for other in sorted(ip.ROOT.iterdir()):
@@ -281,6 +294,21 @@ def main():
                 raise ValueError((rel, value))
             install(root / rel, value, root, args.check)
         masters = ip.verify(root, required)
+        for folder, suffix in (
+            ("scalable", ""),
+            ("16x16", "-symbolic"),
+            ("22x22", "-symbolic"),
+        ):
+            app_dir = root / folder / "apps"
+            for alias, key in applications.NAMES.items():
+                path = app_dir / (alias + ".svg")
+                if path.resolve() != app_dir / (key + suffix + ".svg"):
+                    raise ValueError(("wrong desktop icon", path, key))
+            drawings = {
+                ip.drawing(app_dir / (key + ".svg")) for key in applications.APPS
+            }
+            if len(drawings) != len(applications.APPS):
+                raise ValueError(("duplicate application artwork", app_dir))
         for key, artwork in art.APPROVED.items():
             assert (root / "scalable/apps" / (key + ".svg")).read_text() == art.master(
                 artwork
