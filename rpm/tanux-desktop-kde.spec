@@ -1,14 +1,14 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        16%{?dist}
-Summary:        Tanux KDE Plasma desktop profile (AGY Toka Dark theme, floating Frost dock, Sint and Kiwi layouts)
+Release:        19%{?dist}
+Summary:        Tanux KDE Plasma desktop profile (AGY Toka Dark theme, floating CX-B2F dock, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
 
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-20
+Requires:       tanux-branding >= 45.0-24
 Requires:       xdg-user-dirs
 Requires:       plasma-desktop
 Requires:       plasma-nm
@@ -29,12 +29,17 @@ Requires:       ark
 Requires:       kcalc
 Requires:       spectacle
 Requires:       firefox
+Requires:       thunderbird
+Requires:       elisa-player
+Requires:       gwenview
+Requires:       neochat
+Requires:       merkuro
+Requires:       marknote
+Requires:       haruna
 
 %description
-Tanux KDE Plasma 6 desktop profile configured with CX Simple Dark, stock KDE
-Breeze window decorations, 26px translucent top global menu bar, and centered
-floating dock built strictly from stock KDE Plasma 6 components, with Sint
-(default) and Kiwi layout scripts in /usr/share/tanux/layouts.
+Tanux Plasma 6 desktop with a global menu, a floating twelve-icon dock,
+and the applications used by its launchers.
 
 %prep
 %setup -q -c -n tanux-layouts
@@ -47,6 +52,7 @@ mkdir -p %{buildroot}%{_sysconfdir}/gtk-4.0
 mkdir -p %{buildroot}%{_sysconfdir}/sddm.conf.d
 mkdir -p %{buildroot}%{_datadir}/sddm/themes/breeze
 
+install -Dm0644 assets/layouts/org.tanux.launcher.desktop %{buildroot}%{_datadir}/applications/org.tanux.launcher.desktop
 install -m 0644 assets/layouts/toka-layout.js %{buildroot}%{_datadir}/tanux/layouts/
 install -m 0644 assets/layouts/sint-layout.js %{buildroot}%{_datadir}/tanux/layouts/
 install -m 0644 assets/layouts/kiwi-layout.js %{buildroot}%{_datadir}/tanux/layouts/
@@ -64,7 +70,7 @@ smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
 toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=agy-plush-dark
+Theme=cx-b2f-dark
 
 [KDE]
 AnimationDurationFactor=1
@@ -175,7 +181,7 @@ cat > %{buildroot}%{_sysconfdir}/gtk-3.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=agy-plush-dark
+gtk-icon-theme-name=cx-b2f-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -187,7 +193,7 @@ cat > %{buildroot}%{_sysconfdir}/gtk-4.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=agy-plush-dark
+gtk-icon-theme-name=cx-b2f-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -219,6 +225,7 @@ OnlyShowIn=KDE;
 EOF
 
 %files
+%{_datadir}/applications/org.tanux.launcher.desktop
 %{_libexecdir}/tanux-projects-icon
 %{_sysconfdir}/xdg/autostart/tanux-projects-icon.desktop
 %{_datadir}/tanux/layouts/toka-layout.js

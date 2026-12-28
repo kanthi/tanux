@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tanux
+Comment=Open the application menu
+Icon=tanux-logo
+Exec=busctl --user call org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell activateLauncherMenu
+Terminal=false
+StartupNotify=false
+Categories=System;
+OnlyShowIn=KDE;

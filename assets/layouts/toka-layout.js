@@ -1,12 +1,4 @@
-// Tanux Minimalist Refined Plasma 6 Layout:
-// 1. Ultra-clean 28px slim top bar:
-//    - Left: Monochrome Tanux Aperture mark -> Full-screen Application Dashboard
-//    - Center: Open breathing space
-//    - Right: Minimal monochrome tray icons (Network, Volume, Notifications) + single-line date & 24h time
-// 2. Centered compact floating charcoal pill dock (fit-to-content, 58px):
-//    - Left: Dual-card Workspaces/App Dashboard icon
-//    - Pinned sculpted apps: Files (Dolphin), Firefox, Kate, Konsole, Spectacle, Calculator, Settings
-//    - Tiny crisp white dot indicator beneath running apps
+// Tanux Plasma 6 layout with a slim menu bar and a floating CX-B2F dock.
 var old = panels();
 for (var i = 0; i < old.length; i++) {
   old[i].remove();
@@ -17,6 +9,7 @@ var topbar = new Panel;
 topbar.location = "top";
 topbar.height = 28;
 topbar.floating = false;
+topbar.opacity = "opaque";
 topbar.hiding = "none";
 
 var topMenu = topbar.addWidget("org.kde.plasma.kicker");
@@ -69,31 +62,31 @@ clock.writeConfig("customDateFormat", "ddd, MMM d  ");
 clock.writeConfig("use24hFormat", 2);
 clock.reloadConfig();
 
-// 2. Centered compact floating charcoal pill dock (fit-to-content, 60px -> 48px icons + macOS spacing)
+// Pin the menu action inside the task manager so the launcher follows the
+// same icon size, spacing and shrink policy at every panel height.
 var dock = new Panel;
 dock.location = "bottom";
 dock.height = 60;
 dock.lengthMode = "fit";
 dock.alignment = "center";
 dock.floating = true;
+dock.opacity = "translucent";
 dock.hiding = "dodgewindows";
-
-var dash = dock.addWidget("org.kde.plasma.kickoff");
-dash.currentConfigGroup = ["General"];
-dash.writeConfig("icon", "tanux-logo");
-dash.writeConfig("useCustomButtonImage", true);
-dash.writeConfig("customButtonImage", "tanux-logo");
-dash.reloadConfig();
 
 var tasks = dock.addWidget("org.kde.plasma.icontasks");
 tasks.currentConfigGroup = ["General"];
 tasks.writeConfig("launchers", [
+  "applications:org.tanux.launcher.desktop",
   "applications:org.kde.dolphin.desktop",
   "applications:org.mozilla.firefox.desktop",
-  "applications:org.kde.kate.desktop",
+  "applications:net.thunderbird.Thunderbird.desktop",
+  "applications:org.kde.elisa.desktop",
+  "applications:org.kde.gwenview.desktop",
+  "applications:org.kde.neochat.desktop",
+  "applications:org.kde.merkuro.calendar.desktop",
+  "applications:org.kde.marknote.desktop",
   "applications:org.kde.konsole.desktop",
-  "applications:org.kde.kcalc.desktop",
-  "applications:org.kde.spectacle.desktop",
+  "applications:org.kde.haruna.desktop",
   "applications:systemsettings.desktop"
 ]);
 tasks.writeConfig("indicateAudioStreams", true);

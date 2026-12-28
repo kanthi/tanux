@@ -337,6 +337,11 @@ def verify(theme, required):
             "audio-volume-medium",
             "audio-volume-high",
         ]
+        checks[f"{size}/status"].extend(
+            f"network-wireless-signal-{level}"
+            for level in ("none", "weak", "ok", "good", "strong", "excellent")
+        )
+        checks[f"{size}/status"].extend(f"battery-level-{n}" for n in range(0, 101, 10))
         if size != "32x32":
             checks.setdefault(f"{size}/apps", []).extend(
                 [

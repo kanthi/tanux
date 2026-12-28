@@ -9,50 +9,64 @@
     <radialGradient id="shTR" gradientUnits="userSpaceOnUse" cx="0" cy="26" r="26"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="0.6154" stop-color="#000" stop-opacity="0.17"/><stop offset="0.7231" stop-color="#000" stop-opacity="0.0816"/><stop offset="0.8154" stop-color="#000" stop-opacity="0.034"/><stop offset="0.9000" stop-color="#000" stop-opacity="0.0102"/><stop offset="1.0000" stop-color="#000" stop-opacity="0.0"/></radialGradient>
     <radialGradient id="shBL" gradientUnits="userSpaceOnUse" cx="26" cy="0" r="26"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="0.6154" stop-color="#000" stop-opacity="0.17"/><stop offset="0.7231" stop-color="#000" stop-opacity="0.0816"/><stop offset="0.8154" stop-color="#000" stop-opacity="0.034"/><stop offset="0.9000" stop-color="#000" stop-opacity="0.0102"/><stop offset="1.0000" stop-color="#000" stop-opacity="0.0"/></radialGradient>
     <radialGradient id="shBR" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="26"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="0.6154" stop-color="#000" stop-opacity="0.17"/><stop offset="0.7231" stop-color="#000" stop-opacity="0.0816"/><stop offset="0.8154" stop-color="#000" stop-opacity="0.034"/><stop offset="0.9000" stop-color="#000" stop-opacity="0.0102"/><stop offset="1.0000" stop-color="#000" stop-opacity="0.0"/></radialGradient>
+    <linearGradient id="cap" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#b7b9cc"/>
+      <stop offset="1" stop-color="#9093a9"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#9093a9"/>
+      <stop offset="0.49" stop-color="#73768e"/>
+      <stop offset="0.51" stop-color="#464962"/>
+      <stop offset="1" stop-color="#60637b"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#60637b"/>
+      <stop offset="1" stop-color="#82859b"/>
+    </linearGradient>
   </defs>
 
-  <rect id="hint-tile-center" x="0" y="0" width="5" height="5" fill="#ff6600"/>
+  <rect id="hint-stretch-borders" x="0" y="0" width="5" height="5" fill="#ff6600"/>
 
-  <!-- 16px rounded smoky charcoal pill surface (strict integer bounds) -->
-  <g id="center" transform="translate(26,26)"><rect width="32" height="32" fill="#16181d" fill-opacity="0.84"/></g>
+  <!-- Three continuous glass bands across the nine panel slices -->
+  <g id="center" transform="translate(26,26)"><rect width="32" height="32" fill="url(#pane)" fill-opacity="0.70"/></g>
   <g id="top" transform="translate(26,10)">
-    <rect width="32" height="16" fill="#16181d" fill-opacity="0.84"/>
-    <rect y="0" width="32" height="1" fill="#000000" fill-opacity="0.40"/>
+    <rect width="32" height="16" fill="url(#cap)" fill-opacity="0.70"/>
+    <rect y="0" width="32" height="1" fill="#f0f1ff" fill-opacity="0.64"/>
     <rect y="1" width="32" height="1" fill="#ffffff" fill-opacity="0.14"/>
   </g>
   <g id="bottom" transform="translate(26,58)">
-    <rect width="32" height="16" fill="#16181d" fill-opacity="0.84"/>
+    <rect width="32" height="16" fill="url(#base)" fill-opacity="0.70"/>
     <rect y="14" width="32" height="1" fill="#ffffff" fill-opacity="0.08"/>
-    <rect y="15" width="32" height="1" fill="#000000" fill-opacity="0.40"/>
+    <rect y="15" width="32" height="1" fill="#f0f1ff" fill-opacity="0.64"/>
   </g>
   <g id="left" transform="translate(10,26)">
-    <rect width="16" height="32" fill="#16181d" fill-opacity="0.84"/>
-    <rect x="0" width="1" height="32" fill="#000000" fill-opacity="0.40"/>
+    <rect width="16" height="32" fill="url(#pane)" fill-opacity="0.70"/>
+    <rect x="0" width="1" height="32" fill="#f0f1ff" fill-opacity="0.64"/>
     <rect x="1" width="1" height="32" fill="#ffffff" fill-opacity="0.08"/>
   </g>
   <g id="right" transform="translate(58,26)">
-    <rect width="16" height="32" fill="#16181d" fill-opacity="0.84"/>
+    <rect width="16" height="32" fill="url(#pane)" fill-opacity="0.70"/>
     <rect x="14" width="1" height="32" fill="#ffffff" fill-opacity="0.08"/>
-    <rect x="15" width="1" height="32" fill="#000000" fill-opacity="0.40"/>
+    <rect x="15" width="1" height="32" fill="#f0f1ff" fill-opacity="0.64"/>
   </g>
   <g id="topleft" transform="translate(10,10)">
-    <path d="M 0 16 L 16 16 L 16 0 A 16 16 0 0 0 0 16 Z" fill="#16181d" fill-opacity="0.84"/>
-    <path d="M 0 16 A 16 16 0 0 1 16 0 L 16 1 A 15 15 0 0 0 1 16 Z" fill="#000000" fill-opacity="0.40"/>
+    <path d="M 0 16 L 16 16 L 16 0 A 16 16 0 0 0 0 16 Z" fill="url(#cap)" fill-opacity="0.70"/>
+    <path d="M 0 16 A 16 16 0 0 1 16 0 L 16 1 A 15 15 0 0 0 1 16 Z" fill="#f0f1ff" fill-opacity="0.64"/>
     <path d="M 1 16 A 15 15 0 0 1 16 1 L 16 2 A 14 14 0 0 0 2 16 Z" fill="#ffffff" fill-opacity="0.14"/>
   </g>
   <g id="topright" transform="translate(58,10)">
-    <path d="M 0 0 L 0 16 L 16 16 A 16 16 0 0 0 0 0 Z" fill="#16181d" fill-opacity="0.84"/>
-    <path d="M 0 0 A 16 16 0 0 1 16 16 L 15 16 A 15 15 0 0 0 0 1 Z" fill="#000000" fill-opacity="0.40"/>
+    <path d="M 0 0 L 0 16 L 16 16 A 16 16 0 0 0 0 0 Z" fill="url(#cap)" fill-opacity="0.70"/>
+    <path d="M 0 0 A 16 16 0 0 1 16 16 L 15 16 A 15 15 0 0 0 0 1 Z" fill="#f0f1ff" fill-opacity="0.64"/>
     <path d="M 0 1 A 15 15 0 0 1 15 16 L 14 16 A 14 14 0 0 0 0 2 Z" fill="#ffffff" fill-opacity="0.14"/>
   </g>
   <g id="bottomleft" transform="translate(10,58)">
-    <path d="M 16 16 L 16 0 L 0 0 A 16 16 0 0 0 16 16 Z" fill="#16181d" fill-opacity="0.84"/>
-    <path d="M 16 16 A 16 16 0 0 1 0 0 L 1 0 A 15 15 0 0 0 16 15 Z" fill="#000000" fill-opacity="0.40"/>
+    <path d="M 16 16 L 16 0 L 0 0 A 16 16 0 0 0 16 16 Z" fill="url(#base)" fill-opacity="0.70"/>
+    <path d="M 16 16 A 16 16 0 0 1 0 0 L 1 0 A 15 15 0 0 0 16 15 Z" fill="#f0f1ff" fill-opacity="0.64"/>
     <path d="M 16 15 A 15 15 0 0 1 1 0 L 2 0 A 14 14 0 0 0 16 14 Z" fill="#ffffff" fill-opacity="0.08"/>
   </g>
   <g id="bottomright" transform="translate(58,58)">
-    <path d="M 0 16 L 0 0 L 16 0 A 16 16 0 0 1 0 16 Z" fill="#16181d" fill-opacity="0.84"/>
-    <path d="M 16 0 A 16 16 0 0 1 0 16 L 0 15 A 15 15 0 0 0 15 0 Z" fill="#000000" fill-opacity="0.40"/>
+    <path d="M 0 16 L 0 0 L 16 0 A 16 16 0 0 1 0 16 Z" fill="url(#base)" fill-opacity="0.70"/>
+    <path d="M 16 0 A 16 16 0 0 1 0 16 L 0 15 A 15 15 0 0 0 15 0 Z" fill="#f0f1ff" fill-opacity="0.64"/>
     <path d="M 15 0 A 15 15 0 0 1 0 15 L 0 14 A 14 14 0 0 0 14 0 Z" fill="#ffffff" fill-opacity="0.08"/>
   </g>
 
@@ -67,7 +81,7 @@
   <rect id="hint-right-inset" x="74" y="40" width="0.01" height="4" fill="#00ff00"/>
 
   <!-- Floating dock ultra-tight non-zero integer margins (48px icons inside a sleek 60px dock!) -->
-  <rect id="thick-center" x="26" y="106" width="32" height="24" fill="#16181d" fill-opacity="0.84"/>
+  <rect id="thick-center" x="26" y="106" width="32" height="24" fill="url(#pane)" fill-opacity="0.70"/>
   <rect id="thick-hint-top-margin" x="40" y="105" width="4" height="1" fill="#800080"/>
   <rect id="thick-hint-bottom-margin" x="40" y="130" width="4" height="1" fill="#800080"/>
   <rect id="thick-hint-left-margin" x="22" y="116" width="4" height="4" fill="#800080"/>

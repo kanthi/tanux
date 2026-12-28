@@ -78,7 +78,7 @@ timezone UTC --utc
 selinux --enforcing
 firewall --enabled
 xconfig --startxonboot
-part / --size 8192 --fstype ext4
+part / --size 12288 --fstype ext4
 services --enabled="{svcs}"
 network --bootproto=dhcp --device=link --activate
 rootpw --lock
@@ -119,7 +119,7 @@ smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
 toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=agy-plush-dark
+Theme=cx-b2f-dark
 
 [KDE]
 AnimationDurationFactor=1
@@ -192,7 +192,7 @@ cat > /etc/gtk-3.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=agy-plush-dark
+gtk-icon-theme-name=cx-b2f-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -204,7 +204,7 @@ cat > /etc/gtk-4.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=agy-plush-dark
+gtk-icon-theme-name=cx-b2f-dark
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -343,7 +343,7 @@ for _ in $(seq 1 30); do
     plasma-apply-desktoptheme agy-toka-dark || true
   fi
   if [ -x /usr/libexec/plasma-changeicons ]; then
-    /usr/libexec/plasma-changeicons agy-plush-dark || true
+    /usr/libexec/plasma-changeicons cx-b2f-dark || true
   fi
   busctl --user call org.kde.KWin /KWin org.kde.KWin reconfigure >/dev/null 2>&1 || true
   if plasma-apply-wallpaperimage /usr/share/backgrounds/tanux/tanux-aperture-dark.jpg >/dev/null 2>&1; then

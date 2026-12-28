@@ -1,6 +1,7 @@
 """Generate both CX-B2F KDE themes and package complete Linux archives."""
 
 import argparse
+import json
 import os
 import re
 import tarfile
@@ -150,10 +151,44 @@ def small_control(theme, name):
     return body
 
 
+# The launcher pins use the twelve approved study illustrations. Keep the
+# small symbolic controls separate from the full-size application artwork.
+DOCK_ART = {
+    "firefox": "web",
+    "elisa": "music",
+    "haruna": "videos",
+    "thunderbird": "mail",
+}
+TRAY = json.loads((SOURCE / "tray.json").read_text())
+
+
+def tray_icon(theme, size, body):
+    # The original tray paths use a 16px grid with 3px margins at 22px.
+    pixels = 32 if size in ("scalable", "32x32") else int(size.split("x")[0])
+    transform = {16: "translate(0 0)", 22: "translate(3 3)", 32: "translate(4 4) scale(1.5)"}[pixels]
+    ink = "#eef1fa" if theme.endswith("-dark") else "#313544"
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{pixels}" height="{pixels}" '
+        f'viewBox="0 0 {pixels} {pixels}" fill="none" stroke-linecap="round" stroke-linejoin="round">\n'
+        f'<style id="current-color-scheme">.ColorScheme-Text {{color:{ink};}} '
+        '.ColorScheme-Highlight {color:#3b8eea;} .ColorScheme-NegativeText {color:#ef5350;}</style>\n'
+        f'<g class="ColorScheme-Text" color="{ink}" transform="{transform}">{body}</g>\n</svg>\n'
+    )
+
+
 def design(theme, rel, base):
     size, cat, filename = rel.rsplit("/", 2)
     name = filename[:-4]
     pixels = 24 if size == "scalable" else int(size.split("x")[0].split("/")[-1])
+
+    if size == "scalable" and cat == "apps" and name in DOCK_ART:
+        return art.master(DOCK_ART[name])
+    # Larger sizes previously routed both strong and excellent to full bars.
+    if (cat == "status" and size in ("32x32", "scalable")
+            and name.removesuffix("-symbolic") == "network-wireless-signal-strong"):
+        return Path(size) / cat / "network-wireless-80-symbolic.svg"
+    if cat == "status" and base == rel and name.removesuffix("-symbolic") in TRAY:
+        return tray_icon(theme, size, TRAY[name.removesuffix("-symbolic")])
 
     def link(target):
         return Path(size) / cat / (target + ".svg")
