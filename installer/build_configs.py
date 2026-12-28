@@ -95,6 +95,11 @@ repo --name="tanux" --baseurl="{tanux_repo_url}"
 %post --log=/root/tanux-live-post.log
 systemctl set-default graphical.target
 
+# RPM 6.1 takes a shared keyring lock even for unprivileged queries.
+# Create the lock as root before the live filesystem is compressed.
+rpm_lock="$(rpm --eval '%{{_dbpath}}')/.keyring.lock"
+touch "$rpm_lock" && chmod 0644 "$rpm_lock"
+
 # Complete Tanux Aperture Plymouth boot splash
 mkdir -p /etc/plymouth
 cat > /etc/plymouth/plymouthd.conf <<'EOF'
