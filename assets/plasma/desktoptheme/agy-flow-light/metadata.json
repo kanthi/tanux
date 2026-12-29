@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AGY Flow (Light Glass)",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Light Glacier Mist frosted glass dock, menu bar, and widgets",
+    "Id": "agy-flow-light"
+  }
+}

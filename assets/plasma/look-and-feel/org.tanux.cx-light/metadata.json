@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "CX Light",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tanux Graphite with silver surfaces and graphite relief",
+    "Id": "org.tanux.cx-light"
+  }
+}

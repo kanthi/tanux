@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-desktop-virtual</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><rect x="28" y="32" width="32" height="28" rx="6" fill="currentColor"/><rect x="68" y="32" width="32" height="28" rx="6" fill="currentColor" fill-opacity="0.55"/><rect x="28" y="68" width="32" height="28" rx="6" fill="currentColor" fill-opacity="0.55"/><rect x="68" y="68" width="32" height="28" rx="6" fill="currentColor" fill-opacity="0.55"/></g></g>
+</svg>

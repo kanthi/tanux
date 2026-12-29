@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>input-tablet</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#5893d8"/><stop offset="1" stop-color="#1f3d5f"/></linearGradient></defs><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="url(#paint)" stroke="#1f3d5f" stroke-width=".6"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="none" stroke="#fff" opacity=".42" transform="translate(1.2 1.2) scale(.95)"/><path fill="#fff" opacity=".14" d="M9 13Q10 6 24 6T39 13Q35 18 24 17T9 13Z"/><g transform="translate(10 11) scale(1.1667)" color="#101010" opacity=".23"><path d="M3 2H21V22H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.60"/>
+<path d="M4 3H20V21H4ZM11 18H13" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/></g><g transform="translate(10 10) scale(1.1667)" color="#ffffff"><path d="M3 2H21V22H3Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.60"/>
+<path d="M4 3H20V21H4ZM11 18H13" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/></g>
+</svg>

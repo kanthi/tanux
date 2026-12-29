@@ -129,7 +129,7 @@ Theme=cx-flow
 [KDE]
 AnimationDurationFactor=1
 LookAndFeelPackage=org.tanux.cx-flow
-DefaultLightLookAndFeel=org.tanux.agy-toka-light
+DefaultLightLookAndFeel=org.tanux.cx-light
 DefaultDarkLookAndFeel=org.tanux.cx-flow
 ScrollbarLeftClickNavigatesByPage=false
 SingleClick=false

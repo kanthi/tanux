@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "AG Dark",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tactile monochrome obsidian icons, graphite Plasma style, and floating dock",
+    "Id": "org.tanux.ag-dark"
+  }
+}

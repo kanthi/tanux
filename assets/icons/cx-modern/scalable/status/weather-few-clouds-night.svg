@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-  <title>weather-few-clouds-night</title>
-  <defs>
-    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e4b8ff"/><stop offset="0.5" stop-color="#9657f8"/><stop offset="1" stop-color="#493567"/></linearGradient>
-  </defs>
-  <path d="M19 18A9 9 0 0 1 9 3a10 10 0 0 0 10 15Z" fill="none" stroke="#102242" stroke-width="3.5"/>
-  <path d="M19 18A9 9 0 0 1 9 3a10 10 0 0 0 10 15Z" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>weather-few-clouds-night</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#333849;}</style>
+<g class="ColorScheme-Text" color="#333849"><path d="M6 20C0 20 0 12 5 12C6 5 16 4 17 11C24 11 24 20 18 20Z" fill="currentColor" opacity=".44"/><path d="M17 1.5A5.7 5.7 0 0 0 23 9A6.4 6.4 0 1 1 17 1.5Z" fill="currentColor"/></g>
 </svg>

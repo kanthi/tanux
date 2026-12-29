@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>applications-science</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#224268"/><stop offset="1" stop-color="#121622"/></linearGradient></defs><circle cx="24" cy="24" r="19.6" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><circle cx="24" cy="24" r="19.6" fill="url(#paint)" stroke="#121622" stroke-width=".6"/><g transform="translate(10 11) scale(1.1667)" color="#101010" opacity=".23"><path d="M8 3H16V10L22 21H2L8 10Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.60"/>
+<path d="M7 3H17M6 14H18M8 10V3M16 10V3" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/></g><g transform="translate(10 10) scale(1.1667)" color="#cbddf3"><path d="M8 3H16V10L22 21H2L8 10Z" fill="currentColor" stroke="none" stroke-width="2" opacity="0.60"/>
+<path d="M7 3H17M6 14H18M8 10V3M16 10V3" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/></g>
+</svg>

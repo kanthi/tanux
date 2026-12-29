@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-  <title>application-json</title>
-  <style id="current-color-scheme">.ColorScheme-Text { color: #232629; }</style>
-  <path class="ColorScheme-Text" d="M7 6l-5 6 5 6M17 6l5 6-5 6M14 3l-4 18" fill="none" stroke="currentColor" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>application-json</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#333849;}</style>
+<g class="ColorScheme-Text" color="#333849"><path d="M9 3Q6 3 6 6V9Q6 12 3 12Q6 12 6 15V18Q6 21 9 21M15 3Q18 3 18 6V9Q18 12 21 12Q18 12 18 15V18Q18 21 15 21M12 9V9.4M12 15V15.4" stroke="currentColor" stroke-width="2.2" fill="none"/></g>
 </svg>

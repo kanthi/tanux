@@ -4,7 +4,7 @@ Comment=Tactile plush squircle icons with light-mode monochrome symbolics for Ta
 Inherits=breeze,hicolor
 FollowsColorScheme=true
 Example=agy-plush
-Directories=16x16/actions,16x16/apps,16x16/categories,16x16/devices,16x16/emblems,16x16/mimetypes,16x16/places,16x16/status,22x22/actions,22x22/apps,22x22/categories,22x22/devices,22x22/emblems,22x22/mimetypes,22x22/places,22x22/status,32x32/actions,32x32/status,scalable/actions,scalable/apps,scalable/categories,scalable/devices,scalable/emblems,scalable/mimetypes,scalable/places,scalable/status
+Directories=22x22/emblems,22x22/apps,16x16/emblems,16x16/apps,16x16/actions,16x16/status,16x16/places,16x16/devices,16x16/mimetypes,16x16/categories,22x22/actions,22x22/status,22x22/places,22x22/devices,22x22/mimetypes,22x22/categories,scalable/apps,scalable/places,scalable/devices,scalable/categories,scalable/actions,scalable/status,scalable/mimetypes,scalable/emblems,32x32/actions,32x32/status,small/16/apps,small/22/apps,small/16/places,small/22/places
 
 [16x16/actions]
 Size=16
@@ -151,3 +151,23 @@ Context=Status
 Type=Scalable
 MinSize=24
 MaxSize=512
+
+[small/16/apps]
+Size=16
+Context=Applications
+Type=Fixed
+
+[small/22/apps]
+Size=22
+Context=Applications
+Type=Fixed
+
+[small/16/places]
+Size=16
+Context=Places
+Type=Fixed
+
+[small/22/places]
+Size=22
+Context=Places
+Type=Fixed

@@ -27,6 +27,12 @@ Choose **Liquid Glass** or **Solid Dark** in System Settings → Colors & Themes
 
 Run `node scripts/cx_flow/build.cjs` to regenerate the SVG theme from the extended CX-B2F Dark catalog, then `python3 scripts/cx_flow/check.py` to verify it. Add `--pack` to create archives in `build/cx-flow` with rsvg-convert or @resvg/resvg-js. Extract the icon archive under `~/.local/share/icons/`. The full archive follows the Tanux RPM layout under `/usr/share/` and requires the Plasma dependencies in `rpm/tanux-desktop-kde.spec`.
 
+### Icon coverage
+
+The shared [icon catalog](assets/icons) defines 9,154 SVG paths across 30 directories. This count includes size variants, symbolic icons and relative aliases within each theme. The branding RPM adds 12 case-sensitive aliases for Alacritty and GNOME Clocks on Linux.
+
+Run `python3 scripts/icon_parity.py --check` to verify the catalog, SVGs, symbolic colors, links and distinct desktop and panel states. To fill missing paths after changing the CX Frost reference catalog, run `python3 scripts/icon_parity.py` and review the generated artwork. The script also refreshes selected app mappings, file symbols and panel states.
+
 ### CX-B2F
 
 [CX-B2F Light](assets/icons/cx-b2f/index.theme) and [CX-B2F Dark](assets/icons/cx-b2f-dark/index.theme) use graphite, brushed steel and polished enamel. Both keep the [12 original drawings](scripts/cx_b2f/masters) intact and provide adaptive panel symbols, distinct Dolphin folders and dedicated artwork for 30 more applications, including Krita, digiKam, Kdenlive, KMail and Thunderbird. Each has a separate panel symbol for small sizes.

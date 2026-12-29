@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.tanux.agyflow.widgets",
+    "Name": "AGY Flow Desktop Widgets",
+    "Description": "macOS-style frosted glass CPU/RAM rings, Network bars, and GPU gauge for KDE Plasma 6",
+    "Icon": "utilities-system-monitor",
+    "Category": "System Information",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

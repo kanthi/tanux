@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>figma</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#fafbfe"/><stop offset="1" stop-color="#d3dbe4"/></linearGradient></defs><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="url(#paint)" stroke="#d3dbe4" stroke-width=".6"/><g transform="translate(10 10) scale(1.1667)" color="#1f1c2c"><path fill="#ff6a41" d="M12 1H8.4a3.65 3.65 0 0 0 0 7.3H12Z"/><path fill="#ff968b" d="M12 1H15.6a3.65 3.65 0 0 1 0 7.3H12Z"/><path fill="#bb8bff" d="M12 8.3H8.4a3.65 3.65 0 0 0 0 7.3H12Z"/><circle cx="15.65" cy="11.95" r="3.65" fill="#43cdff"/><path fill="#31e3ad" d="M12 15.6H8.35A3.65 3.65 0 1 0 12 19.25Z"/></g>
+</svg>

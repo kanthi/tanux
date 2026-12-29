@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>audio-input-microphone-app</title>
+<defs>
+  <filter id="ds" x="-16%" y="-16%" width="132%" height="138%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#020617" flood-opacity="0.34"/>
+  </filter>
+  <linearGradient id="g_pri" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#38bdf8"/>
+    <stop offset="100%" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="g_ac" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#ff8ebb"/>
+    <stop offset="55%" stop-color="#ff4f94"/>
+    <stop offset="100%" stop-color="#b8396b"/>
+  </linearGradient>
+  <linearGradient id="g_slate" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#475569"/>
+    <stop offset="100%" stop-color="#0f172a"/>
+  </linearGradient>
+  <linearGradient id="g_paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f8fafc"/>
+    <stop offset="100%" stop-color="#e2e8f0"/>
+  </linearGradient>
+  <linearGradient id="g_sheen" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+    <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="g_rose" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#f472b6"/>
+    <stop offset="100%" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="g_em" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#71e0b8"/>
+    <stop offset="100%" stop-color="#279e73"/>
+  </linearGradient>
+</defs>
+<g filter="url(#ds)"><g transform="translate(34 34) scale(7.8333)"><path d="M8 6A4 4 0 0 1 16 6V11A4 4 0 0 1 8 11Z" fill="url(#g_ac)" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M4 11A8 8 0 0 0 20 11M12 19V22" fill="none" stroke="url(#g_ac)" stroke-width="2" opacity="1"/></g><g transform="translate(34 31) scale(7.8333)" opacity="0.24"><path d="M8 6A4 4 0 0 1 16 6V11A4 4 0 0 1 8 11Z" fill="#ffffff" stroke="none" stroke-width="2" opacity="0.36"/>
+<path d="M4 11A8 8 0 0 0 20 11M12 19V22" fill="none" stroke="#ffffff" stroke-width="2" opacity="1"/></g></g>
+</svg>

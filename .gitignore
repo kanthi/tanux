@@ -1,24 +1,47 @@
-.DS_Store
-
-# Built images, RPMs, and build trees
+# Generated build trees, kickstarts and local repositories
+/build/
+/dist/
+/output/
+/tmp/
+*.rpm
 *.iso
+*.iso.sha256
+*.sha256
+*.tar
 *.qcow2
 *.img
 *.raw
-*.vmdk
-*.tar
-*.rpm
-*.sha256
-build/
-dist/
-output/
-tmp/
 
-# Secrets
+# VMware Fusion machines, disks and snapshots
+*.vmwarevm/
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+*.vmsd
+*.vmx
+*.vmxf
+*.nvram
+*.lck/
+
+# Local build settings and credentials
 .env
 .env.*
 !.env.example
 
-# Python
+# Python, test tooling and local dependencies
 __pycache__/
 *.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+node_modules/
+
+# Local logs, editor backups and macOS metadata
+*.log
+*.swp
+*~
+.DS_Store
+._*

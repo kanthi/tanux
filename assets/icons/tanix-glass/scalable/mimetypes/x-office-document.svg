@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>x-office-document</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#1b417b"/><stop offset="1" stop-color="#121622"/></linearGradient></defs><circle cx="24" cy="24" r="19.6" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><circle cx="24" cy="24" r="19.6" fill="url(#paint)" stroke="#121622" stroke-width=".6"/><g transform="translate(10 11) scale(1.1667)" color="#101010" opacity=".23"><path d="M5 2H14L19 7V22H5ZM14 2V7H19M8.5 11L10 17L12 13L14 17L15.5 11" stroke="currentColor" stroke-width="2.2" fill="none"/></g><g transform="translate(10 10) scale(1.1667)" color="#c7ddfe"><path d="M5 2H14L19 7V22H5ZM14 2V7H19M8.5 11L10 17L12 13L14 17L15.5 11" stroke="currentColor" stroke-width="2.2" fill="none"/></g>
+</svg>

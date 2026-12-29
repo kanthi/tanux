@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-<title>org.chromium.Chromium</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>chromium</title>
 <style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
-<g class="ColorScheme-Text" color="#f8faff">
-<path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="currentColor" stroke="none" stroke-width="2" opacity="0.36"/>
-<path d="M9 9L5 4M15 9H21M10 15L7 20M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="currentColor" stroke-width="2" opacity="1"/>
-</g>
+<g class="ColorScheme-Text" color="#f8faff"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 8H21M8.5 14L3.7 6M15.5 14L11 22" stroke="currentColor" stroke-width="1.9" fill="none"/></g>
 </svg>

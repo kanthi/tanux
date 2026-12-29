@@ -1,1 +1,6 @@
-microphone-sensitivity-high.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>microphone-sensitivity-medium</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eeeeee;}</style>
+<g class="ColorScheme-Text" color="#eeeeee"><rect x="4.5" y="2" width="8" height="13" rx="4" fill="currentColor"/><path d="M1.5 11a7 7 0 0 0 14 0M8.5 18V22M5 22H12" stroke="currentColor" stroke-width="2" fill="none"/><rect x="18" y="15" width="5" height="3" rx="1" fill="currentColor" opacity="1"/><rect x="18" y="10" width="5" height="3" rx="1" fill="currentColor" opacity="1"/><rect x="18" y="5" width="5" height="3" rx="1" fill="currentColor" opacity="0.22"/></g>
+</svg>

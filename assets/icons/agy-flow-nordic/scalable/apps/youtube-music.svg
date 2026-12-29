@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>youtube-music</title>
+<defs>
+  <filter id="ds" x="-16%" y="-16%" width="132%" height="138%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#1a1714" flood-opacity="0.28"/>
+  </filter>
+  <linearGradient id="g_pri" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#6387ac"/>
+    <stop offset="100%" stop-color="#d97757"/>
+  </linearGradient>
+  <linearGradient id="g_ac" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#a5bdd9"/>
+    <stop offset="55%" stop-color="#7298c4"/>
+    <stop offset="100%" stop-color="#526d8d"/>
+  </linearGradient>
+  <linearGradient id="g_slate" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#3b4352"/>
+    <stop offset="100%" stop-color="#252b34"/>
+  </linearGradient>
+  <linearGradient id="g_paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5f0e6"/>
+    <stop offset="100%" stop-color="#dfd7c9"/>
+  </linearGradient>
+  <linearGradient id="g_sheen" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+    <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="g_rose" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#c96f63"/>
+    <stop offset="100%" stop-color="#d97757"/>
+  </linearGradient>
+  <linearGradient id="g_em" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#97bba0"/>
+    <stop offset="100%" stop-color="#50765a"/>
+  </linearGradient>
+</defs>
+<g filter="url(#ds)"><g transform="translate(34 34) scale(7.8333)"><g opacity="0.36"><circle cx="12" cy="12" r="10" fill="url(#g_ac)" stroke="none" stroke-width="0.7"/></g><circle cx="12" cy="12" r="3" fill="url(#g_ac)" stroke="none" stroke-width="0.7"/><rect x="16" y="9" width="7" height="6" rx="1.8" fill="url(#g_ac)" stroke="none" stroke-width="0.7"/></g><g transform="translate(34 31) scale(7.8333)" opacity="0.14"><g opacity="0.36"><circle cx="12" cy="12" r="10" fill="#ffffff" stroke="none" stroke-width="0.7"/></g><circle cx="12" cy="12" r="3" fill="#ffffff" stroke="none" stroke-width="0.7"/><rect x="16" y="9" width="7" height="6" rx="1.8" fill="#ffffff" stroke="none" stroke-width="0.7"/></g></g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AGY Flow (Flat Frosted)",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Minimal architectural frosted blur with tighter corners and crisp 1px rim",
+    "Id": "agy-flow-flat"
+  }
+}

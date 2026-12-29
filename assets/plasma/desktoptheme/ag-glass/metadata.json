@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AG Glass",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Translucent crystal glass icons, frosted slate Plasma style, and floating dock",
+    "Id": "ag-glass"
+  }
+}

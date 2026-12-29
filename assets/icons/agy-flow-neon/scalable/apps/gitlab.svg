@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>gitlab</title>
+<defs>
+  <filter id="ds" x="-16%" y="-16%" width="132%" height="138%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.48"/>
+  </filter>
+  <linearGradient id="g_pri" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="g_ac" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#b8bb92"/>
+    <stop offset="55%" stop-color="#909454"/>
+    <stop offset="100%" stop-color="#686b3c"/>
+  </linearGradient>
+  <linearGradient id="g_slate" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#1e293b"/>
+    <stop offset="100%" stop-color="#0b1220"/>
+  </linearGradient>
+  <linearGradient id="g_paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0f172a"/>
+    <stop offset="100%" stop-color="#0b1220"/>
+  </linearGradient>
+  <linearGradient id="g_sheen" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+    <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="g_rose" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#f472b6"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="g_em" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#80e8a6"/>
+    <stop offset="100%" stop-color="#38a660"/>
+  </linearGradient>
+</defs>
+<g filter="url(#ds)"><g transform="translate(34 38) scale(7.8333)" opacity="0.82"><g opacity="0.36"><path d="M1 13L5 2L8 10H16L19 2L23 13L12 22Z" fill="#0b1220" stroke="none" stroke-width="0.7"/></g><path d="M6 9H18L12 22Z" fill="#0b1220" stroke="none" stroke-width="0.7"/></g><g transform="translate(34 34) scale(7.8333)"><g opacity="0.36"><path d="M1 13L5 2L8 10H16L19 2L23 13L12 22Z" fill="#909454" stroke="none" stroke-width="0.7"/></g><path d="M6 9H18L12 22Z" fill="#909454" stroke="none" stroke-width="0.7"/></g></g>
+</svg>

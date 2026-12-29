@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-desktop-feedback</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313134;}</style>
+<g class="ColorScheme-Text" color="#313134"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M30 34 H98 V78 H56 L38 96 V78 H30 Z" fill="currentColor"/><circle cx="48" cy="56" r="5" fill="#3048c5"/><circle cx="64" cy="56" r="5" fill="#3048c5"/><circle cx="80" cy="56" r="5" fill="#3048c5"/></g></g>
+</svg>

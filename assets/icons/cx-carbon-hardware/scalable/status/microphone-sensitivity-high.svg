@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
-  <title>microphone-sensitivity-high</title>
-  <defs>
-    <linearGradient id="color" x2=".22" y2="1"><stop offset="0" stop-color="#e6f2ff"/><stop offset="0.5" stop-color="#90a0b5"/><stop offset="1" stop-color="#354357"/></linearGradient>
-  </defs>
-  <path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8" fill="none" stroke="#172331" stroke-width="3.5"/>
-  <path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0ZM5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8" fill="none" stroke="url(#color)" stroke-width="2.55"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>microphone-sensitivity-high</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#333849;}</style>
+<g class="ColorScheme-Text" color="#333849"><rect x="4.5" y="2" width="8" height="13" rx="4" fill="currentColor"/><path d="M1.5 11a7 7 0 0 0 14 0M8.5 18V22M5 22H12" stroke="currentColor" stroke-width="2" fill="none"/><rect x="18" y="15" width="5" height="3" rx="1" fill="currentColor" opacity="1"/><rect x="18" y="10" width="5" height="3" rx="1" fill="currentColor" opacity="1"/><rect x="18" y="5" width="5" height="3" rx="1" fill="currentColor" opacity="1"/></g>
 </svg>

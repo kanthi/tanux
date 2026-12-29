@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AGY Flow (Floating Frosted)",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Smooth Floating Frosted glass dock and panels with soft elevation",
+    "Id": "agy-flow-frosted"
+  }
+}

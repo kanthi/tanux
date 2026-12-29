@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>system-reboot</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#414752"/><stop offset="1" stop-color="#171a23"/></linearGradient></defs><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="url(#paint)" stroke="#171a23" stroke-width=".6"/><g transform="translate(10 11) scale(1.1667)" color="#101010" opacity=".23"><g opacity="0.60"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M6 10A6.5 6.5 0 1 0 8 7L5 9M5 5V10H10" fill="none" stroke="currentColor" stroke-width="2.2"/></g><g transform="translate(10 10) scale(1.1667)" color="#96befd"><g opacity="0.60"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" stroke-width="0.7"/></g><path d="M6 10A6.5 6.5 0 1 0 8 7L5 9M5 5V10H10" fill="none" stroke="currentColor" stroke-width="2.2"/></g>
+</svg>

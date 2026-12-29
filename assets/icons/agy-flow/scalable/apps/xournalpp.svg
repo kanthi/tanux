@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>xournalpp</title>
+<defs>
+  <filter id="ds" x="-16%" y="-16%" width="132%" height="138%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#020617" flood-opacity="0.34"/>
+  </filter>
+  <linearGradient id="g_pri" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#38bdf8"/>
+    <stop offset="100%" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="g_ac" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#80b1fd"/>
+    <stop offset="55%" stop-color="#3885fc"/>
+    <stop offset="100%" stop-color="#2860b5"/>
+  </linearGradient>
+  <linearGradient id="g_slate" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#475569"/>
+    <stop offset="100%" stop-color="#0f172a"/>
+  </linearGradient>
+  <linearGradient id="g_paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f8fafc"/>
+    <stop offset="100%" stop-color="#e2e8f0"/>
+  </linearGradient>
+  <linearGradient id="g_sheen" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+    <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="g_rose" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#f472b6"/>
+    <stop offset="100%" stop-color="#818cf8"/>
+  </linearGradient>
+  <linearGradient id="g_em" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#71e0b8"/>
+    <stop offset="100%" stop-color="#279e73"/>
+  </linearGradient>
+</defs>
+<g filter="url(#ds)"><g transform="translate(34 34) scale(7.8333)"><g opacity="0.36"><rect x="4" y="1.5" width="16" height="21" rx="2" fill="url(#g_ac)" stroke="none" stroke-width="0.7"/></g><path d="M7 7H12M7 11H10M16 17H19M17.5 15.5V18.5" fill="none" stroke="url(#g_ac)" stroke-width="1.6"/><path d="M7 18L8 14L18 4Q21 3 21 7L11 17Z" fill="url(#g_ac)" stroke="none" stroke-width="0.7"/></g><g transform="translate(34 31) scale(7.8333)" opacity="0.24"><g opacity="0.36"><rect x="4" y="1.5" width="16" height="21" rx="2" fill="#ffffff" stroke="none" stroke-width="0.7"/></g><path d="M7 7H12M7 11H10M16 17H19M17.5 15.5V18.5" fill="none" stroke="#ffffff" stroke-width="1.6"/><path d="M7 18L8 14L18 4Q21 3 21 7L11 17Z" fill="#ffffff" stroke="none" stroke-width="0.7"/></g></g>
+</svg>

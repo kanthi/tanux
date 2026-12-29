@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.tanux.agy-flow",
+    "Name": "AGY Flow",
+    "Description": "Liquid Glass macOS-proportioned dock, Sonoma-style desktop telemetry widgets, and freeform Linux icons",
+    "License": "MIT",
+    "Version": "1.0.0"
+  }
+}

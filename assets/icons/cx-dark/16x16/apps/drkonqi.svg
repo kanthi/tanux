@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>drkonqi</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><ellipse cx="64" cy="70" rx="24" ry="26" fill="currentColor"/><circle cx="64" cy="40" r="12" fill="#252831"/><line x1="64" y1="48" x2="64" y2="96" stroke="#c92626" stroke-width="4.5"/><circle cx="53" cy="64" r="4.5" fill="#252831"/><circle cx="75" cy="64" r="4.5" fill="#252831"/><circle cx="54" cy="80" r="4" fill="#252831"/><circle cx="74" cy="80" r="4" fill="#252831"/></g></g>
+</svg>

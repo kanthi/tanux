@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "CX Transparent",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tanux Graphite with frameless icons and translucent panels",
+    "Id": "org.tanux.cx-transparent"
+  }
+}

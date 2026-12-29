@@ -1,1 +1,6 @@
-partitionmanager.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>org.kde.isoimagewriter</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#333849;}</style>
+<g class="ColorScheme-Text" color="#333849"><circle cx="9.5" cy="10" r="8" fill="currentColor" opacity=".4"/><path d="M12 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z M16 12V8H20V12" stroke="currentColor" stroke-width="1.8" fill="none"/><path fill="currentColor" fill-rule="evenodd" d="M14 12H22V20Q22 22 20 22H16Q14 22 14 20ZM17 18V20H19V18Z"/></g>
+</svg>

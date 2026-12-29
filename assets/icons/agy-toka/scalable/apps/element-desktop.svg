@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>element-desktop</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#fafbfe"/><stop offset="1" stop-color="#d3dbe4"/></linearGradient></defs><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="url(#paint)" stroke="#d3dbe4" stroke-width=".6"/><g transform="translate(10 10) scale(1.1667)" color="#14482a"><g opacity="0.60"><circle cx="12" cy="12" r="10" fill="currentColor" stroke="none" stroke-width="0.7"/></g><g opacity="1" transform="rotate(0.0 12 12)"><path d="M5 13Q5 7 12 7H15" fill="none" stroke="currentColor" stroke-width="2.5"/></g><g opacity="1" transform="rotate(120.0 12 12)"><path d="M5 13Q5 7 12 7H15" fill="none" stroke="currentColor" stroke-width="2.5"/></g><g opacity="1" transform="rotate(240.0 12 12)"><path d="M5 13Q5 7 12 7H15" fill="none" stroke="currentColor" stroke-width="2.5"/></g></g>
+</svg>

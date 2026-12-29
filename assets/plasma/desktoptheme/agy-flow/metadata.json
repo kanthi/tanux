@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AGY Flow (Liquid Glass)",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Refractive Liquid Glass Plasma 6 style with optical rim highlights and macOS dock proportions",
+    "Id": "agy-flow"
+  }
+}

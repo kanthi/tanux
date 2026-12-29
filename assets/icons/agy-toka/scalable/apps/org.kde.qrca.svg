@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>org.kde.qrca</title>
+<defs><linearGradient id="paint" x1="0" y1="0" x2=".18" y2="1"><stop stop-color="#fafbfe"/><stop offset="1" stop-color="#d3dbe4"/></linearGradient></defs><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="#101010" opacity=".22" transform="translate(0 1.2)"/><rect x="4.3" y="4.3" width="39.4" height="39.4" rx="10" fill="url(#paint)" stroke="#d3dbe4" stroke-width=".6"/><g transform="translate(10 10) scale(1.1667)" color="#1f3d5f"><g opacity="0.60"><path d="M2 7V2H7M17 2H22V7M22 17V22H17M7 22H2V17" fill="none" stroke="currentColor" stroke-width="2"/></g><rect x="5" y="5" width="5" height="5" rx="1" fill="currentColor" stroke="none" stroke-width="0.7"/><rect x="14" y="5" width="5" height="5" rx="1" fill="currentColor" stroke="none" stroke-width="0.7"/><rect x="5" y="14" width="5" height="5" rx="1" fill="currentColor" stroke="none" stroke-width="0.7"/><path d="M14 14H18V18M14 18H14.1" fill="none" stroke="currentColor" stroke-width="2.4"/></g>
+</svg>

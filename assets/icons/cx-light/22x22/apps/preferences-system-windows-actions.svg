@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-system-windows-actions</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313134;}</style>
+<g class="ColorScheme-Text" color="#313134"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><rect x="26" y="42" width="46" height="44" rx="9" fill="currentColor" fill-opacity="0.55"/><rect x="44" y="34" width="58" height="56" rx="11" fill="currentColor"/><rect x="44" y="34" width="58" height="14" rx="7" fill="#292d46"/><path d="M65 66L96 85L84 88L92 103L81 108L74 91L65 100Z" fill="#30354b" stroke="currentColor" stroke-width="2"/></g></g>
+</svg>

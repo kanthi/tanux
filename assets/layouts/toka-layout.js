@@ -105,7 +105,7 @@ if (typeof desktopsForActivity === "function") {
     var desktop = desktopsArray[j];
     desktop.wallpaperPlugin = "org.kde.image";
     desktop.currentConfigGroup = ["Wallpaper", "org.kde.image", "General"];
-    desktop.writeConfig("Image", "file:///usr/share/backgrounds/tanux/tanux-aperture-dark.jpg");
+    desktop.writeConfig("Image", "file:///usr/share/backgrounds/tanux/tanux-emboss-obsidian-slate.jpg");
     desktop.writeConfig("FillMode", 2);
     desktop.reloadConfig();
   }

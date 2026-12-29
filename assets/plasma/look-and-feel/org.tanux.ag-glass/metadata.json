@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "AG Glass",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Translucent crystal glass icons, frosted slate Plasma style, and floating dock",
+    "Id": "org.tanux.ag-glass"
+  }
+}

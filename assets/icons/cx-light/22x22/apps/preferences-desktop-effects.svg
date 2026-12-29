@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-desktop-effects</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#313134;}</style>
+<g class="ColorScheme-Text" color="#313134"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M32 96 L78 50" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><path d="M80 26 L84 38 L96 42 L84 46 L80 58 L76 46 L64 42 L76 38 Z" fill="#ff6685"/><circle cx="52" cy="38" r="5" fill="currentColor"/><circle cx="92" cy="70" r="4" fill="currentColor"/></g></g>
+</svg>

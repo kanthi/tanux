@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-system</title>
+<defs>
+  <filter id="ds" x="-16%" y="-16%" width="132%" height="138%">
+    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.48"/>
+  </filter>
+  <linearGradient id="g_pri" x1="0" y1="0" x2="0.85" y2="1">
+    <stop offset="0%" stop-color="#22d3ee"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="g_ac" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#82bee7"/>
+    <stop offset="55%" stop-color="#3c9ada"/>
+    <stop offset="100%" stop-color="#2b6f9d"/>
+  </linearGradient>
+  <linearGradient id="g_slate" x1="0" y1="0" x2="0.2" y2="1">
+    <stop offset="0%" stop-color="#1e293b"/>
+    <stop offset="100%" stop-color="#0b1220"/>
+  </linearGradient>
+  <linearGradient id="g_paper" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0f172a"/>
+    <stop offset="100%" stop-color="#0b1220"/>
+  </linearGradient>
+  <linearGradient id="g_sheen" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+    <stop offset="45%" stop-color="#ffffff" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="g_rose" x1="0" y1="0" x2="0.8" y2="1">
+    <stop offset="0%" stop-color="#f472b6"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <linearGradient id="g_em" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0%" stop-color="#80e8a6"/>
+    <stop offset="100%" stop-color="#38a660"/>
+  </linearGradient>
+</defs>
+<g filter="url(#ds)"><path d="M28 68C28 54 39 44 53 44H100L122 68H203C217 68 228 79 228 93V184C228 198 217 208 203 208H53C39 208 28 198 28 184V68Z" fill="#0b1220" fill-opacity="0.86" stroke="#22d3ee" stroke-width="10"/><path d="M32 96H224" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="7"/><g transform="translate(88 112) scale(3.33)"><path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="#22d3ee" stroke="none" stroke-width="2" opacity="0.36"/><path d="M12 3V8M4 17L9 14M20 17L15 14M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="#22d3ee" stroke-width="2" opacity="1"/></g></g>
+</svg>

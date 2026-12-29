@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" stroke-linejoin="round" stroke-linecap="round">
-  <title>text-x-cmake</title>
-  <style id="current-color-scheme">.ColorScheme-Text { color: #eef3fa; }</style>
-<g transform="translate(2 2) scale(0.5000000)">
-  <path class="ColorScheme-Text" d="M14 3a6 6 0 0 0-5 8l-7 7 4 4 7-7a6 6 0 0 0 8-7l-4 3-4-4 3-4Z" fill="none" stroke="currentColor" stroke-width="1.85"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<!-- Tanux icon_parity.py -->
+<title>text-x-cmake</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#f8faff;}</style>
+<g class="ColorScheme-Text" color="#f8faff"><path d="M12 2L2 21H22ZM12 2L13 14L2 21M13 14L22 21" stroke="currentColor" stroke-width="2.2" fill="none"/></g>
 </svg>

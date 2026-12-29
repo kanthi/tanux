@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AG Light",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tactile monochrome alabaster icons, silver Plasma style, and floating dock",
+    "Id": "ag-light"
+  }
+}

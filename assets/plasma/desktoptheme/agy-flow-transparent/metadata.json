@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "AGY Flow (Fully Transparent)",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Pure frameless transparent bar and dock with minimal glass popups",
+    "Id": "agy-flow-transparent"
+  }
+}
