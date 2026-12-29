@@ -7,6 +7,8 @@ OUT_REPO="${ROOT_DIR}/build/tanux-repo"
 
 mkdir -p "${OUT_REPO}" "${ROOT_DIR}/build/sources"
 
+# Keep macOS AppleDouble resource forks out of Linux RPMs.
+export COPYFILE_DISABLE=1
 echo "Packaging asset tarballs..."
 tar -czf "${ROOT_DIR}/build/sources/tanux-assets.tar.gz" -C "${ROOT_DIR}" \
   assets/tanux-logo.svg assets/tanux-mark.svg assets/plymouth assets/wallpapers assets/icons assets/plasma assets/aurorae
