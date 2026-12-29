@@ -17,7 +17,15 @@ Tanux uses the **Tanux Aperture** mark — an isometric hexagonal aperture in te
 | <img src="assets/tanux-logo.svg" alt="Tanux Aperture Logo" width="128" /> | <img src="assets/tanux-mark.svg" alt="Tanux Aperture Mark" width="64" /> |
 
 - **Palette:** Mint `#C8FFEC`, Seafoam `#5ACEB5`, Teal `#299E9C`, Deep Ocean `#12394F`.
-- **Desktops:** KDE Plasma (CX Simple icons, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
+- **Desktops:** KDE Plasma (CX Flow, Sint and Kiwi layouts), KDEKute (Skue icons), Hyprland, Security Edition, and Server presets.
+
+### CX Flow
+
+The default for new KDE profiles and live sessions is **CX Flow · Frosted Glass**. The top bar combines the Tanux system menu, active application, Plasma global menu, tray, search, quick settings and clock. Applications that export menus to Plasma show their menus in the bar. Others retain their own menus.
+
+Choose **Liquid Glass** or **Solid Dark** in System Settings → Colors & Themes → Plasma Style to change only the panels. Liquid Glass uses a brighter rim and a clearer tint. Blur depends on the compositor. These Plasma styles do not distort the wallpaper. For the nine-app dock, select the CX Flow global theme and apply its desktop layout. Applying the layout replaces existing panels.
+
+Run `node scripts/cx_flow/build.cjs` to regenerate the SVG theme from the extended CX-B2F Dark catalog, then `python3 scripts/cx_flow/check.py` to verify it. Add `--pack` to create archives in `build/cx-flow` with rsvg-convert or @resvg/resvg-js. Extract the icon archive under `~/.local/share/icons/`. The full archive follows the Tanux RPM layout under `/usr/share/` and requires the Plasma dependencies in `rpm/tanux-desktop-kde.spec`.
 
 ### CX-B2F
 
@@ -40,7 +48,6 @@ The theme uses scalable SVGs with transparent backgrounds. Front-facing miniatur
 
 ### CX Simple
 
-New KDE profiles and the live session start in **CX Simple Dark**. Select **CX Simple Light** under Global Theme to switch the palette, Plasma style and icons together.
 
 Choose **CX Simple Light** or **CX Simple Dark** in Plasma’s Global Theme settings to pair the icon set with Breeze colors and the Tanux startup splash. To switch icons alone, select **CX Simple** or **CX Simple Dark** under Icons. The [light](assets/icons/cx-simple/index.theme) and [dark](assets/icons/cx-simple-dark/index.theme) variants use the same names, with compact symbols for toolbars and status indicators.
 
@@ -145,6 +152,6 @@ GitHub (`github.com/kanthi/tanux`) is the source of truth; GitLab (`gitlab.com/k
 
 ### Live KDE ISO on GitLab CI
 - `.gitlab-ci.yml` is manual-only (triggered via **GitLab UI → Pipelines → Run pipeline**); automatic tag/API triggers are disabled to avoid burning CI minutes on mirrors or releases.
-- The Live KDE ISO includes the full Tanux rebrand: Aperture Plymouth splash (`plymouth-plugin-script` + initrd rebuild), `BreezeDark` default colors, `cx-simple-dark` icons, Breeze Plasma desktop theme, `arctic-aurora.jpg` wallpaper, and the Sint top bar + floating dock.
+- The live KDE ISO includes the Tanux Aperture Plymouth splash, CX Flow colors and icons, green Flow wallpaper, global menu and compact floating dock.
 - `livemedia-creator --no-virt` requires loop-device access (privileged Docker runner). If GitLab shared runners block loop mounts, attach a privileged self-hosted runner (e.g., on `ubulabs`) in [CI/CD Runner settings](https://gitlab.com/kanthi/tanux/-/settings/ci_cd#js-runners-settings).
 - Trigger builds at [GitLab Pipelines](https://gitlab.com/kanthi/tanux/-/pipelines/new).

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>discord</title><defs><linearGradient id="purple" x2="0" y2="1"><stop offset="0" stop-color="#d7adff"/><stop offset="0.5" stop-color="#8856ed"/><stop offset="1" stop-color="#5632c2"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#392288">
+<path d="M2 16L5 5L9 4L10 6H14L15 4L19 5L22 16L17 20L15 17H9L7 20Z" fill="url(#purple)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M8 11V12M16 11V12M9 16Q12 17 15 16" fill="none" stroke="#392288" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>libreoffice-base</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa">
+<path d="M4 6V18C4 23 20 23 20 18V6Z" fill="url(#ocean)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M4 6a8 4 0 1 0 16 0a8 4 0 1 0 -16 0M4 12Q12 19 20 12" fill="none" stroke="#1758aa" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

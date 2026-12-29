@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>org.kde.marble.desktop</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa">
+<path d="M12 23Q-4 3 12 2Q28 3 12 23Z" fill="url(#ocean)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M9 10a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" fill="none" stroke="#1758aa" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

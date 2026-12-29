@@ -1,0 +1,18 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.tanux.flowcontrols",
+    "Name": "Tanux Quick Settings",
+    "Description": "Display, network and audio settings",
+    "Icon": "configure",
+    "Category": "System Information",
+    "License": "MIT",
+    "Version": "1.0",
+    "Authors": [
+      {
+        "Name": "Tanux"
+      }
+    ]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

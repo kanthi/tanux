@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>elisa</title><defs><linearGradient id="note" x2="0" y2="1"><stop offset="0" stop-color="#ffc45c"/><stop offset="0.5" stop-color="#ff6938"/><stop offset="1" stop-color="#f13e56"/></linearGradient></defs>
+<path d="M15 12Q15 9 18 8L40 3Q43 2 43 5V34C43 43 27 45 27 36Q27 30 37 30V14L21 18V38C21 47 5 49 5 40Q5 34 15 34Z" fill="url(#note)"/></svg>

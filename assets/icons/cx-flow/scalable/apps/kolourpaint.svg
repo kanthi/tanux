@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>kolourpaint</title><defs><linearGradient id="red" x2="0" y2="1"><stop offset="0" stop-color="#ff8371"/><stop offset="1" stop-color="#ee384d"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a31946"><path d="M15 4H3V21H20V13M6 14Q5 6 10 10" fill="none" stroke="#a31946" stroke-width="2"/><path d="M11 14L20 2L23 5L14 16Q14 19 8 18Z" fill="url(#red)" fill-rule="evenodd" opacity="1"/></g>
+</g></svg>

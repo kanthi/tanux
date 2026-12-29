@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Name": "CX Flow · Solid Dark",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tanux global menu, compact Solid Dark dock and open silhouette icons",
+    "Id": "org.tanux.cx-flow-solid"
+  }
+}

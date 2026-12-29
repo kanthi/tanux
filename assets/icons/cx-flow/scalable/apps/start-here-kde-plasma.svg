@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>start-here-kde-plasma</title><defs><linearGradient id="aqua" x2="0" y2="1"><stop offset="0" stop-color="#cafffb"/><stop offset="0.5" stop-color="#5be7ef"/><stop offset="1" stop-color="#2694ed"/></linearGradient></defs>
+<path d="M24 1L44 12.5V35.5L24 47L4 35.5V12.5ZM24 12L14 18V30L24 36L34 30V18Z" fill="url(#aqua)"/><path d="M4 12.5L14 18V30L4 35.5Z" fill="#59d7ed"/><path d="M34 18L44 12.5V35.5L34 30Z" fill="#2c9be9"/></svg>

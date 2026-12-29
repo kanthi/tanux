@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>pdf-viewer</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M38 26 H72 L90 44 V98 C90 101 87 104 84 104 H44 C41 104 38 101 38 98 Z" fill="currentColor"/><path d="M72 26 V44 H90 Z" fill="#ffc4c8"/><rect x="46" y="64" width="36" height="16" rx="4" fill="#d92332"/><path d="M53 76 V68 H57 C59 68 60 69 60 70.8 C60 72.6 59 73.5 57 73.5 H53 M64 76 V68 H67.5 C70 68 71 69.5 71 72 C71 74.5 70 76 67.5 76 Z M75 76 V68 H80 M75 72 H79" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>drive-removable-media-usb</title><defs><linearGradient id="iron" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="0.5" stop-color="#98b2ce"/><stop offset="1" stop-color="#7386a8"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#254666">
+<path d="M5 8H19V22H5Z" fill="url(#iron)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M8 8V2H16V8ZM10 18H14" fill="none" stroke="#254666" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>firewall-config</title><defs><linearGradient id="red" x2="0" y2="1"><stop offset="0" stop-color="#ff8371"/><stop offset="1" stop-color="#ee384d"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a31946">
+<path d="M10 1Q16 4 15 11L19 7C29 25 0 28 4 13Q11 6 10 1" fill="url(#red)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M11 12Q8 20 13 20Q17 18 11 12" fill="#f3fbff" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

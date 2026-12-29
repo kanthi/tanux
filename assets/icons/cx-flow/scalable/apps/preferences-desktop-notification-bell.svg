@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>preferences-desktop-notification-bell</title><defs><linearGradient id="iron" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="0.5" stop-color="#98b2ce"/><stop offset="1" stop-color="#7386a8"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#254666"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M64 30 C50 30 42 40 42 54 V70 L34 80 H94 L86 70 V54 C86 40 78 30 64 30 Z" fill="url(#iron)"/><path d="M55 84 A9 9 0 0 0 73 84" fill="none" stroke="#254666" stroke-width="6" stroke-linecap="round"/></g></g>
+</g></svg>

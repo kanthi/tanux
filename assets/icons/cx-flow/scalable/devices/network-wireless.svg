@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>network-wireless</title><defs><linearGradient id="mint" x2="0" y2="1"><stop offset="0" stop-color="#76f3ce"/><stop offset="0.5" stop-color="#0cbd96"/><stop offset="1" stop-color="#018475"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#03615e">
+<path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16" fill="none" stroke="#03615e" stroke-width="2" opacity="1"/>
+<path d="M10 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" fill="url(#mint)" stroke="none" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

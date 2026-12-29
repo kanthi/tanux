@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>libreoffice-startcenter</title><defs><linearGradient id="purple" x2="0" y2="1"><stop offset="0" stop-color="#d7adff"/><stop offset="0.5" stop-color="#8856ed"/><stop offset="1" stop-color="#5632c2"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#462698">
+<path d="M5 2H14L20 8V22H5Z" fill="url(#purple)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M14 3V9H20M8 13H16M8 17H14" fill="none" stroke="#462698" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

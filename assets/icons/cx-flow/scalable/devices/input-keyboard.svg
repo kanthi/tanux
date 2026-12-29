@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>input-keyboard</title><defs><linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#fff39c"/><stop offset="1" stop-color="#ffb72f"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a95406">
+<path d="M1 5H23V20H1Z" fill="url(#gold)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M5 9H5.1M10 9H10.1M15 9H15.1M19 9H19.1M7 12H7.1M12 12H12.1M17 12H17.1M7 16H17" fill="none" stroke="#a95406" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

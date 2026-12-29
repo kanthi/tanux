@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>preferences-desktop-display-randr</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><rect x="28" y="32" width="72" height="50" rx="9" fill="currentColor"/><rect x="34" y="38" width="60" height="38" rx="5" fill="#1c213e"/><path d="M34 64 Q64 46 94 60 V76 H34 Z" fill="#516aed"/><rect x="56" y="82" width="16" height="9" rx="2" fill="currentColor"/><rect x="44" y="90" width="40" height="6" rx="3" fill="currentColor"/></g></g>
+</svg>

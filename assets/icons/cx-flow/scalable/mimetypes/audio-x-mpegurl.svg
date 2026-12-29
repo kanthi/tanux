@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>audio-x-mpegurl</title><defs><linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#fff39c"/><stop offset="1" stop-color="#ffb72f"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a95406"><path d="M9 5H21M9 12H19M9 19H21" fill="none" stroke="#a95406" stroke-width="2" opacity="1"/>
+<path d="M2 3H6V7H2ZM2 10H6V14H2ZM2 17H6V21H2Z" fill="url(#gold)" stroke="none" stroke-width="2" opacity="1"/></g>
+</g></svg>

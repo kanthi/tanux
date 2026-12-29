@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>vpn</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><path d="M64 26 L94 38 V64 C94 84 79 98 64 104 C49 98 34 84 34 64 V38 Z" fill="url(#ocean)"/><path d="M52 64 L61 73 L78 54" fill="none" stroke="#202e78" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g></svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>applications-graphics</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa"><path d="M12 2C25 2 26 17 16 15Q12 15 14 20C3 25 -5 3 12 2" fill="url(#ocean)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M7 10H7.2M11 6H11.2M17 8H17.2" fill="none" stroke="#1758aa" stroke-width="2" opacity="1"/></g>
+</g></svg>

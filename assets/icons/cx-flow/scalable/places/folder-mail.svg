@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-mail</title><defs><linearGradient id="red" x2="0" y2="1"><stop offset="0" stop-color="#ff8371"/><stop offset="1" stop-color="#ee384d"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a31946">
+<path d="M1 4H10L13 7H23L21 21H3Z" fill="url(#red)" stroke="none" stroke-width="2" opacity=".88"/>
+<g transform="translate(6 7) scale(0.5)"><path d="M2 5H22V20H2Z" fill="#f3fbff" stroke="none" stroke-width="2" opacity=".88"/><path d="M2 6L12 14L22 6M3 5H21" fill="none" stroke="#a31946" stroke-width="2" opacity="1"/></g></g>
+</g></svg>

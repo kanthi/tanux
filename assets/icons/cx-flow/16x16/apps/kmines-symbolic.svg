@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round">
+<title>kmines</title>
+<style id="current-color-scheme">.ColorScheme-Text {color:#eef1fa;}</style>
+<g class="ColorScheme-Text" color="#eef1fa"><path d="M2 14A8 8 0 1 0 18 14A8 8 0 1 0 2 14ZM5 13Q5 9 10 9V11Q7 11 7 14Z" fill="currentColor" fill-rule="evenodd" opacity="1"/><path d="M12 7Q12 2 16 4M20 2V8M17 5H23" fill="none" stroke="currentColor" stroke-width="2"/></g>
+</svg>

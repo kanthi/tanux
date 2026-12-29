@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>leafs</title><defs><linearGradient id="mint" x2="0" y2="1"><stop offset="0" stop-color="#76f3ce"/><stop offset="0.5" stop-color="#0cbd96"/><stop offset="1" stop-color="#018475"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#03615e"><g opacity=".88"><path d="M12 22Q1 21 2 7Q11 9 12 17Q13 9 22 7Q23 21 12 22Z" fill="url(#mint)" stroke="none" stroke-width="0.7"/></g><path d="M12 1Q20 6 12 12Q4 6 12 1Z" fill="#f3fbff" stroke="none" stroke-width="0.7"/></g>
+</g></svg>

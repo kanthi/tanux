@@ -1,6 +1,6 @@
 Name:           tanux-branding
 Version:        45.0
-Release:        24%{?dist}
+Release:        27%{?dist}
 Summary:        Tanux logo, Plymouth splash, wallpapers, icon themes, Plasma themes, and Aurorae window decorations
 License:        MIT
 BuildArch:      noarch
@@ -18,6 +18,7 @@ Tanux, and Plasma widgets.
 %setup -q -c -n tanux-assets
 
 %build
+rsvg-convert assets/wallpapers/tanux-flow.svg -o assets/wallpapers/tanux-flow.png
 rsvg-convert -w 192 -h 192 assets/tanux-logo.svg -o assets/plymouth/tanux-logo.png
 
 for asset in spinner progress-fill progress-track tanux-watermark; do
@@ -42,7 +43,7 @@ cp -a assets/wallpapers/* %{buildroot}%{_datadir}/backgrounds/tanux/
 install -Dm0644 assets/tanux-logo.svg %{buildroot}%{_datadir}/icons/hicolor/scalable/apps/tanux-logo.svg
 cp -a assets/icons/* %{buildroot}%{_datadir}/icons/
 # Retain both desktop ID spellings when the source tree was built on macOS.
-for theme in %{buildroot}%{_datadir}/icons/cx-frost* %{buildroot}%{_datadir}/icons/cx-b2f*; do
+for theme in %{buildroot}%{_datadir}/icons/cx-frost* %{buildroot}%{_datadir}/icons/cx-b2f* %{buildroot}%{_datadir}/icons/cx-flow; do
     for size in scalable 16x16 22x22; do
         for suffix in .svg -symbolic.svg; do
             dir="$theme/$size/apps"
@@ -56,7 +57,7 @@ cp -a assets/plasma/* %{buildroot}%{_datadir}/plasma/
 splash=assets/plasma/look-and-feel/org.tanux.cx-skeu-dark/contents/splash
 for theme in %{buildroot}%{_datadir}/plasma/look-and-feel/org.tanux.*/contents; do
     case "$theme" in
-        */org.tanux.cx-splash-*/contents|*/org.tanux.cx-frost-*/contents) continue ;;
+        */org.tanux.cx-flow*/contents|*/org.tanux.cx-splash-*/contents|*/org.tanux.cx-frost-*/contents) continue ;;
     esac
     mkdir -p "$theme/splash/images"
     install -m 0644 "$splash/Splash.qml" "$theme/splash/"
@@ -65,6 +66,7 @@ done
 cp -a assets/aurorae/themes/* %{buildroot}%{_datadir}/aurorae/themes/
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-light/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuLight.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-skeu-dark/colors %{buildroot}%{_datadir}/color-schemes/CXSkeuDark.colors
+install -Dm0644 assets/plasma/desktoptheme/cx-flow/colors %{buildroot}%{_datadir}/color-schemes/CXFlow.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-toka-light/colors %{buildroot}%{_datadir}/color-schemes/CXTokaLight.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-splash-light/colors %{buildroot}%{_datadir}/color-schemes/CXSplashLight.colors
 install -Dm0644 assets/plasma/desktoptheme/cx-frost-light/colors %{buildroot}%{_datadir}/color-schemes/CXFrostLight.colors
@@ -92,6 +94,7 @@ install -Dm0644 assets/plasma/desktoptheme/agy-toka-dark/colors %{buildroot}%{_d
 %{_datadir}/aurorae/themes/*
 %{_datadir}/color-schemes/CXSkeuLight.colors
 %{_datadir}/color-schemes/CXSkeuDark.colors
+%{_datadir}/color-schemes/CXFlow.colors
 %{_datadir}/color-schemes/CXTokaLight.colors
 %{_datadir}/color-schemes/CXSplashLight.colors
 %{_datadir}/color-schemes/CXFrostLight.colors

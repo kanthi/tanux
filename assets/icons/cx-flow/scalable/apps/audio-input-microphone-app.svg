@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>audio-input-microphone-app</title><defs><linearGradient id="mint" x2="0" y2="1"><stop offset="0" stop-color="#76f3ce"/><stop offset="0.5" stop-color="#0cbd96"/><stop offset="1" stop-color="#018475"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#03615e">
+<path d="M8 6A4 4 0 0 1 16 6V11A4 4 0 0 1 8 11Z" fill="url(#mint)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M4 11A8 8 0 0 0 20 11M12 19V22" fill="none" stroke="#03615e" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

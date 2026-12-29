@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>krita</title><defs><linearGradient id="purple" x2="0" y2="1"><stop offset="0" stop-color="#d7adff"/><stop offset="0.5" stop-color="#8856ed"/><stop offset="1" stop-color="#5632c2"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#392288"><path d="M21 11A9.5 9.5 0 1 1 13 3" fill="none" stroke="#392288" stroke-width="2"/><path d="M8 15L20 2Q23 0 22 4L12 17ZM7 16Q16 19 5 22H2Q5 21 5 18Z" fill="url(#purple)" fill-rule="evenodd" opacity="1"/></g>
+</g></svg>

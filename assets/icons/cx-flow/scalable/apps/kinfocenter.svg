@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>kinfocenter</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa"><g opacity=".88"><circle cx="12" cy="12" r="10" fill="url(#ocean)" stroke="none" stroke-width="0.7"/></g><circle cx="12" cy="7" r="1.8" fill="#f3fbff" stroke="none" stroke-width="0.7"/><path d="M10 11H12V17M10 17H15" fill="none" stroke="#1758aa" stroke-width="2.5"/></g>
+</g></svg>

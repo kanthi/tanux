@@ -1,0 +1,15 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "org.tanux.flowmenu",
+    "Name": "Tanux System Menu",
+    "Description": "Applications, settings and session controls for CX Flow",
+    "Icon": "tanux-logo",
+    "Category": "Application Launchers",
+    "License": "MIT",
+    "Version": "1.0",
+    "Authors": [{"Name":"Tanux"}]
+  },
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "X-Plasma-Provides": ["org.kde.plasma.launchermenu"]
+}

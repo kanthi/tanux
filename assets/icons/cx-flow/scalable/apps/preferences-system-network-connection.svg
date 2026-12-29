@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>preferences-system-network-connection</title><defs><linearGradient id="mint" x2="0" y2="1"><stop offset="0" stop-color="#76f3ce"/><stop offset="0.5" stop-color="#0cbd96"/><stop offset="1" stop-color="#018475"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#03615e"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><circle cx="42" cy="64" r="10" fill="url(#mint)"/><circle cx="86" cy="42" r="10" fill="url(#mint)"/><circle cx="86" cy="86" r="10" fill="url(#mint)"/><line x1="51" y1="60" x2="77" y2="46" stroke="#03615e" stroke-width="6"/><line x1="51" y1="68" x2="77" y2="82" stroke="#03615e" stroke-width="6"/></g></g>
+</g></svg>

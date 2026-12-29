@@ -1,14 +1,14 @@
 Name:           tanux-desktop-kde
 Version:        45.0
-Release:        19%{?dist}
-Summary:        Tanux KDE Plasma desktop profile (AGY Toka Dark theme, floating CX-B2F dock, Sint and Kiwi layouts)
+Release:        22%{?dist}
+Summary:        Tanux KDE Plasma desktop profile (CX Flow theme, floating dock, Sint and Kiwi layouts)
 License:        MIT
 BuildArch:      noarch
 
 Source0:        tanux-layouts.tar.gz
 
 Requires:       tanux-base
-Requires:       tanux-branding >= 45.0-24
+Requires:       tanux-branding >= 45.0-27
 Requires:       xdg-user-dirs
 Requires:       plasma-desktop
 Requires:       plasma-nm
@@ -36,9 +36,13 @@ Requires:       neochat
 Requires:       merkuro
 Requires:       marknote
 Requires:       haruna
+Requires:       plasma5support
+Requires:       kinfocenter
+Requires:       plasma-discover
+Requires:       plasma-systemmonitor
 
 %description
-Tanux Plasma 6 desktop with a global menu, a floating twelve-icon dock,
+Tanux Plasma 6 desktop with a global menu, a floating nine-icon dock,
 and the applications used by its launchers.
 
 %prep
@@ -59,7 +63,7 @@ install -m 0644 assets/layouts/kiwi-layout.js %{buildroot}%{_datadir}/tanux/layo
 
 cat > %{buildroot}%{_sysconfdir}/xdg/kdeglobals <<'EOF'
 [General]
-ColorScheme=AgyTokaDark
+ColorScheme=CXFlow
 TerminalApplication=konsole
 XftAntialias=true
 XftHintStyle=hintslight
@@ -70,13 +74,13 @@ smallestReadableFont=Inter,8,-1,5,400,0,0,0,0,0
 toolBarFont=Inter,9,-1,5,400,0,0,0,0,0
 
 [Icons]
-Theme=cx-b2f-dark
+Theme=cx-flow
 
 [KDE]
 AnimationDurationFactor=1
-LookAndFeelPackage=org.tanux.agy-toka-dark
+LookAndFeelPackage=org.tanux.cx-flow
 DefaultLightLookAndFeel=org.tanux.agy-toka-light
-DefaultDarkLookAndFeel=org.tanux.agy-toka-dark
+DefaultDarkLookAndFeel=org.tanux.cx-flow
 ScrollbarLeftClickNavigatesByPage=false
 SingleClick=false
 widgetStyle=Breeze
@@ -87,7 +91,7 @@ EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/plasmarc <<'EOF'
 [Theme]
-name=agy-toka-dark
+name=cx-flow
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/kwinrc <<'EOF'
@@ -145,7 +149,7 @@ Autolock=false
 LockOnResume=false
 
 [Greeter][Wallpaper][org.kde.image][General]
-Image=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
+Image=/usr/share/backgrounds/tanux/tanux-flow.png
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/xdg/powerdevilrc <<'EOF'
@@ -174,14 +178,14 @@ EOF
 cat > %{buildroot}%{_sysconfdir}/xdg/ksplashrc <<'EOF'
 [KSplash]
 Engine=KSplashQML
-Theme=org.tanux.agy-toka-dark
+Theme=org.tanux.cx-flow
 EOF
 
 cat > %{buildroot}%{_sysconfdir}/gtk-3.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=cx-b2f-dark
+gtk-icon-theme-name=cx-flow
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -193,7 +197,7 @@ cat > %{buildroot}%{_sysconfdir}/gtk-4.0/settings.ini <<'EOF'
 [Settings]
 gtk-application-prefer-dark-theme=true
 gtk-theme-name=Breeze-Dark
-gtk-icon-theme-name=cx-b2f-dark
+gtk-icon-theme-name=cx-flow
 gtk-font-name=Inter 10
 gtk-decoration-layout=:minimize,maximize,close
 gtk-cursor-theme-name=breeze_cursors
@@ -210,8 +214,8 @@ EOF
 cat > %{buildroot}%{_datadir}/sddm/themes/breeze/theme.conf.user <<'EOF'
 [General]
 type=image
-color=#161520
-background=/usr/share/backgrounds/tanux/tanux-aperture-dark.jpg
+color=#111215
+background=/usr/share/backgrounds/tanux/tanux-flow.png
 EOF
 
 install -Dm0755 assets/layouts/tanux-projects-icon.sh %{buildroot}%{_libexecdir}/tanux-projects-icon

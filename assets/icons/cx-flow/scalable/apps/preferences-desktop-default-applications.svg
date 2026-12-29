@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>preferences-desktop-default-applications</title><defs><linearGradient id="iron" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="0.5" stop-color="#98b2ce"/><stop offset="1" stop-color="#7386a8"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#254666"><g transform="translate(12 12) scale(.255) translate(-64 -64)" opacity="1"><polygon points="64,28 74,51 98,54 80,70 85,95 64,82 43,95 48,70 30,54 54,51" fill="url(#iron)"/></g></g>
+</g></svg>

@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>org.kde.kweather</title><defs><linearGradient id="aqua" x2="0" y2="1"><stop offset="0" stop-color="#cafffb"/><stop offset="0.5" stop-color="#5be7ef"/><stop offset="1" stop-color="#2694ed"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#fff39c"/><stop offset="1" stop-color="#ffb72f"/></linearGradient></defs>
+<circle cx="32" cy="16" r="12" fill="url(#gold)"/><path d="M12 41C-1 41 -1 23 10 22C12 6 35 9 35 23C49 21 50 41 37 41Z" fill="url(#aqua)"/></svg>

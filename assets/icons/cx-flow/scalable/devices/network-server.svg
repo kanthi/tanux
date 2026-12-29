@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>network-server</title><defs><linearGradient id="mint" x2="0" y2="1"><stop offset="0" stop-color="#76f3ce"/><stop offset="0.5" stop-color="#0cbd96"/><stop offset="1" stop-color="#018475"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#03615e">
+<path d="M3 2H21V22H3Z" fill="url(#mint)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M4 9H20M4 15H20M7 6H8M7 12H8M7 18H8" fill="none" stroke="#03615e" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

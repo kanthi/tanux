@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>audio-speakers</title><defs><linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#fff39c"/><stop offset="1" stop-color="#ffb72f"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a95406">
+<path d="M5 2H19V22H5Z" fill="url(#gold)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M12 6V6.1M8 15a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="#a95406" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>folder-applications</title><defs><linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#fff39c"/><stop offset="1" stop-color="#ffb72f"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a95406">
+<path d="M1 4H10L13 7H23L21 21H3Z" fill="url(#gold)" stroke="none" stroke-width="2" opacity=".88"/>
+<g transform="translate(6 7) scale(0.5)"><path d="M2 3H10V11H2ZM14 13H22V21H14Z" fill="#f3fbff" stroke="none" stroke-width="2" opacity=".88"/><path d="M14 3H22V11H14ZM2 13H10V21H2Z" fill="#f3fbff" stroke="none" stroke-width="2" opacity="1"/></g></g>
+</g></svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>google-chrome</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa">
+<path d="M2 12a10 10 0 1 0 20 0a10 10 0 1 0 -20 0" fill="url(#ocean)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M9 9L5 4M15 9H21M10 15L7 20M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" fill="none" stroke="#1758aa" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

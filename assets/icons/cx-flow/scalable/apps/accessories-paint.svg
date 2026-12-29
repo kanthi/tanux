@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>accessories-paint</title><defs><linearGradient id="red" x2="0" y2="1"><stop offset="0" stop-color="#ff8371"/><stop offset="1" stop-color="#ee384d"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#a31946">
+<path d="M3 20Q3 12 10 14Q13 21 3 20Z" fill="url(#red)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M10 14L18 3Q22 2 21 6L11 16" fill="none" stroke="#a31946" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

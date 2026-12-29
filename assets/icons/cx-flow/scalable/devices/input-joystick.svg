@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>input-joystick</title><defs><linearGradient id="iron" x2="0" y2="1"><stop offset="0" stop-color="#eef6ff"/><stop offset="0.5" stop-color="#98b2ce"/><stop offset="1" stop-color="#7386a8"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#254666">
+<path d="M2 17L4 8Q5 4 9 5H15Q19 4 20 8L22 17Q22 23 16 16H8Q2 23 2 17Z" fill="url(#iron)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M6 11H11M8.5 8.5V13.5M15 12H15.1M18 9H18.1" fill="none" stroke="#254666" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>

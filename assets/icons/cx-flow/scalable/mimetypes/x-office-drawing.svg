@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>x-office-drawing</title><defs><linearGradient id="purple" x2="0" y2="1"><stop offset="0" stop-color="#d7adff"/><stop offset="0.5" stop-color="#8856ed"/><stop offset="1" stop-color="#5632c2"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#462698"><path d="M3 16L16 3Q18 1 21 5L8 20L2 22Z" fill="url(#purple)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M4 16L17 3L21 7L8 20L3 21ZM14 6L18 10" fill="none" stroke="#462698" stroke-width="2" opacity="1"/></g>
+</g></svg>

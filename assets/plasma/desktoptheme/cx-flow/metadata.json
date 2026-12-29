@@ -1,0 +1,10 @@
+{
+  "X-Plasma-API": "5.0",
+  "KPlugin": {
+    "Name": "CX Flow · Frosted Glass",
+    "License": "MIT",
+    "Version": "1.0.0",
+    "Description": "Tanux global menu, compact Frosted Glass dock and open silhouette icons",
+    "Id": "cx-flow"
+  }
+}

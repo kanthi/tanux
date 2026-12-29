@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" stroke-linecap="round" stroke-linejoin="round">
+<title>user-trash</title><defs><linearGradient id="ocean" x2="0" y2="1"><stop offset="0" stop-color="#76f1ff"/><stop offset="0.5" stop-color="#1cacfa"/><stop offset="1" stop-color="#3252d4"/></linearGradient></defs>
+<g transform="scale(2)" fill="none"><g class="ColorScheme-Text" color="#1758aa">
+<path d="M4 6H20L18 22H6Z" fill="url(#ocean)" stroke="none" stroke-width="2" opacity=".88"/>
+<path d="M3 6H21M9 3H15M10 10V18M14 10V18" fill="none" stroke="#1758aa" stroke-width="2" opacity="1"/>
+</g>
+</g></svg>
